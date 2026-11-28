@@ -1,14 +1,19 @@
 {
-  "runId": "78e5e67b",
-  "startedAt": "2026-11-28T11:27:01.721Z",
-  "finishedAt": "2026-11-28T11:28:26.041Z",
+  "runId": "5f284259",
+  "startedAt": "2026-11-28T14:25:40.541Z",
+  "finishedAt": "2026-11-28T14:26:49.910Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
+  "afterDedup": 27,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 0,
+  "published": 0,
   "skipped": [
+    {
+      "url": "https://newsfirst.lk/2026/11/28/parliamentary-committee-to-study-black-july-tragedy",
+      "headline": "Parliamentary Committee to Study Black July",
+      "reason": "exact-duplicate-in-memory"
+    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -20,38 +25,50 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2026/11/28/tuition-classes-for-2026-g-c-e-ol-examination-prohibitied-from-december-2",
+      "headline": "2026 O/L Tuition Classes Banned from December 2",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
       "url": "https://newsfirst.lk/2026/11/27/sri-lanka-moves-up-a-tier-as-s-p-cites-stronger-finances-and-rising-reserves",
       "headline": "S&P Lifts Sri Lanka Rating",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://hirunews.lk/english/503653/at-least-six-students-killed-in-blast-beside-school-in-afghanistans-kunar",
-      "headline": "At least six students killed in blast beside school in Afghanistan’s Kunar",
-      "reason": "batch-cross-source-duplicate-of-hiru-news-en (sim=1.00)"
-    },
-    {
       "url": "https://newsfirst.lk/2026/11/27/%e2%80%9ci-don%e2%80%99t-know-i-don%e2%80%99t-remember%e2%80%9d-gota-responds-to-questions-in-court",
       "headline": "“I Don’t Know, I Don’t Remember”: Gota In Court",
-      "reason": "max-posts-per-run-reached",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 84
+    },
+    {
+      "url": "https://newsfirst.lk/2026/11/28/russia-agrees-to-facilitate-return-of-10-sri-lankan-fugitives",
+      "headline": "Russia to Help Return 10 Sri Lankan Fugitives",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 78
     },
     {
       "url": "https://newsfirst.lk/2026/11/28/43-red-notice-suspects-in-17-countries-to-be-brought-back-to-sri-lanka-says-public-security-minister",
       "headline": "43 Red-Notice Suspects to Be Repatriated",
-      "reason": "max-posts-per-run-reached",
-      "score": 82
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/27/constable-accused-of-supplying-t-56-rifle-also-linked-to-drug-trafficking",
-      "headline": "Constable Accused of Supplying T-56 Rifle",
-      "reason": "max-posts-per-run-reached",
-      "score": 75
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 78
     },
     {
       "url": "https://newsfirst.lk/2026/11/28/two-sri-lankan-workers-walking-home-killed-by-protruding-cargo-from-truck-in-south-korea",
       "headline": "2 SL Workers Killed by Protruding Cargo From Truck",
-      "reason": "max-posts-per-run-reached",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/11/28/sri-lanka-plans-major-expressway-network-expansion",
+      "headline": "Sri Lanka Plans Major Expressway Network Expansion",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
