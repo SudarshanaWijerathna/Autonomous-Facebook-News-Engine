@@ -1,17 +1,22 @@
 {
-  "runId": "bdf19878",
-  "startedAt": "2026-11-28T20:44:14.866Z",
-  "finishedAt": "2026-11-28T20:45:34.654Z",
+  "runId": "17b80452",
+  "startedAt": "2026-11-28T22:11:05.274Z",
+  "finishedAt": "2026-11-28T22:12:13.227Z",
   "shadowMode": false,
-  "discovered": 12,
-  "afterDedup": 7,
+  "discovered": 32,
+  "afterDedup": 26,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/11/28/parliamentary-committee-to-study-black-july-tragedy",
       "headline": "Parliamentary Committee to Study Black July",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/11/28/two-sri-lankan-workers-walking-home-killed-by-protruding-cargo-from-truck-in-south-korea",
+      "headline": "2 SL Workers Killed by Protruding Cargo From Truck",
       "reason": "exact-duplicate-in-memory"
     },
     {
@@ -44,19 +49,25 @@
       "url": "https://newsfirst.lk/2026/11/28/43-red-notice-suspects-in-17-countries-to-be-brought-back-to-sri-lanka-says-public-security-minister",
       "headline": "43 Red-Notice Suspects to Be Repatriated",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
+      "score": 81
     },
     {
       "url": "https://newsfirst.lk/2026/11/28/russia-agrees-to-facilitate-return-of-10-sri-lankan-fugitives",
       "headline": "Russia to Help Return 10 Sri Lankan Fugitives",
-      "reason": "score-below-threshold (73 < 75)",
-      "score": 73
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/11/28/sri-lanka-plans-major-expressway-network-expansion",
       "headline": "Sri Lanka Plans Major Expressway Network Expansion",
       "reason": "score-below-threshold (72 < 75)",
       "score": 72
+    },
+    {
+      "url": "https://newsfirst.lk/2026/11/28/suspect-shot-during-confrontation-with-police-in-eheliyagoda",
+      "headline": "Suspect Shot in Eheliyagoda Police Confrontation",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
