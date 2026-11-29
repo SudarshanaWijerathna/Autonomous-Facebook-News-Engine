@@ -1,7 +1,7 @@
 {
-  "runId": "33fde098",
-  "startedAt": "2026-11-29T18:47:30.775Z",
-  "finishedAt": "2026-11-29T18:48:36.256Z",
+  "runId": "6b1e1345",
+  "startedAt": "2026-11-29T21:08:19.014Z",
+  "finishedAt": "2026-11-29T21:09:28.571Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 29,
@@ -31,20 +31,20 @@
       "score": 85
     },
     {
-      "url": "https://newsfirst.lk/2026/11/29/coast-guard-launches-clean-up-after-oil-spill-in-trincomalee-harbour",
-      "headline": "Coast Guard Launches Clean-Up After Oil Spill i",
+      "url": "https://newsfirst.lk/2026/11/29/income-tax-return-filing-deadline-extended-to-the-14th-of-december",
+      "headline": "Income Tax Return Filing Deadline Extended",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "score": 81
     },
     {
       "url": "https://newsfirst.lk/2026/11/29/body-found-near-rathgama-playground-identified-as-former-army-officer-three-arrested-over-shooting",
       "headline": "Ex-Army Officer Found Shot Dead In Rathgama",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/11/29/gmoa-opts-out-of-planned-budget-allowance-strike",
-      "headline": "GMOA Opts Out Of Planned Budget Allowance Strike",
+      "url": "https://newsfirst.lk/2026/11/29/coast-guard-launches-clean-up-after-oil-spill-in-trincomalee-harbour",
+      "headline": "Coast Guard Launches Clean-Up After Oil Spill i",
       "reason": "score-below-threshold (74 < 75)",
       "score": 74
     },
