@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/14/president-assures-support-to-anojan-after-saudi-court-drops-death-sentence",
-    "contentHash": "e515f257431c4e93faec2b5e11501f0325ce862bc7e02fa30bb87523745f77b7",
-    "headline": "President Assures Support To Anojan",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-15T05:22:52.159Z",
-    "fbPostId": "1278802861974766_122126273043402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-10-15T05:23:48.013Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/15/sri-lanka-s-debt-crisis-nears-end-as-99-of-restructuring-is-finalized",
     "contentHash": "7df61b791e41d6cbc5ca58724365e77d340fe9901ed4375f1f3aab1a5e9397a4",
     "headline": "Sri Lanka Moves Closer to Full Debt Resolution",
@@ -2109,6 +2097,30 @@
     "category": "World",
     "score": 75,
     "addedAt": "2026-11-28T20:45:34.653Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/11/28/43-red-notice-suspects-in-17-countries-to-be-brought-back-to-sri-lanka-says-public-security-minister",
+    "contentHash": "ec28391214b3a664a61411dbb52857ea70ad7f6860b55cdac578a08c9a3a6faf",
+    "headline": "43 Red-Notice Suspects to Be Repatriated",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-11-29T08:03:54.702Z",
+    "fbPostId": "1278802861974766_122136449343402039",
+    "category": "Sri Lanka",
+    "score": 81,
+    "addedAt": "2026-11-29T08:04:49.826Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/11/28/colombo-port%e2%80%99s-east-terminal-to-begin-full-operations-by-december",
+    "contentHash": "e974336c2285fbed16bbbc60e7579219285d3c592856d23e7dacb1ecd355f608",
+    "headline": "Port East Terminal to Fully Operate by December",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-11-29T08:03:54.702Z",
+    "fbPostId": "1278802861974766_122136449445402039",
+    "category": "Business",
+    "score": 76,
+    "addedAt": "2026-11-29T08:04:55.213Z",
     "isShadow": false
   }
 ]

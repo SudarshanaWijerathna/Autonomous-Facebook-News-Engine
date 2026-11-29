@@ -1,24 +1,14 @@
 {
-  "runId": "11c44505",
-  "startedAt": "2026-11-28T22:52:38.941Z",
-  "finishedAt": "2026-11-28T22:53:50.145Z",
+  "runId": "e94cec59",
+  "startedAt": "2026-11-29T08:03:29.229Z",
+  "finishedAt": "2026-11-29T08:04:55.214Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 6,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/11/28/parliamentary-committee-to-study-black-july-tragedy",
-      "headline": "Parliamentary Committee to Study Black July",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/28/two-sri-lankan-workers-walking-home-killed-by-protruding-cargo-from-truck-in-south-korea",
-      "headline": "2 SL Workers Killed by Protruding Cargo From Truck",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -30,49 +20,27 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/11/28/tuition-classes-for-2026-g-c-e-ol-examination-prohibitied-from-december-2",
-      "headline": "2026 O/L Tuition Classes Banned from December 2",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/27/sri-lanka-moves-up-a-tier-as-s-p-cites-stronger-finances-and-rising-reserves",
-      "headline": "S&P Lifts Sri Lanka Rating",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/27/%e2%80%9ci-don%e2%80%99t-know-i-don%e2%80%99t-remember%e2%80%9d-gota-responds-to-questions-in-court",
-      "headline": "“I Don’t Know, I Don’t Remember”: Gota In Court",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/28/43-red-notice-suspects-in-17-countries-to-be-brought-back-to-sri-lanka-says-public-security-minister",
-      "headline": "43 Red-Notice Suspects to Be Repatriated",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/28/russia-agrees-to-facilitate-return-of-10-sri-lankan-fugitives",
-      "headline": "Russia to Help Return 10 Sri Lankan Fugitives",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
-    },
-    {
       "url": "https://newsfirst.lk/2026/11/28/sri-lanka-plans-major-expressway-network-expansion",
       "headline": "Sri Lanka Plans Major Expressway Network Expansion",
-      "reason": "score-below-threshold (72 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/11/28/suspect-shot-during-confrontation-with-police-in-eheliyagoda",
       "headline": "Suspect Shot in Eheliyagoda Police Confrontation",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/11/28/president-says-righteous-leadership-is-key-to-national-stability-and-progress",
+      "headline": "President: Righteous Leadership Ensures Stability",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],
