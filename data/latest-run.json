@@ -1,7 +1,7 @@
 {
-  "runId": "9e64a31f",
-  "startedAt": "2026-11-30T17:16:55.846Z",
-  "finishedAt": "2026-11-30T17:18:04.587Z",
+  "runId": "0c92c347",
+  "startedAt": "2026-11-30T23:29:39.448Z",
+  "finishedAt": "2026-11-30T23:30:50.388Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 28,
@@ -30,20 +30,20 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/11/30/sc-dismisses-fr-by-six-military-intelligence-officers",
-      "headline": "SC Dismisses FR by Military Intelligence Officers",
+      "url": "https://newsfirst.lk/2026/11/30/three-judge-bench-to-consider-namal%e2%80%99s-bail-plea",
+      "headline": "Three-Judge Bench to Consider Namal’s Bail Plea",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/11/30/three-judge-bench-to-consider-namal%e2%80%99s-bail-plea",
-      "headline": "Three-Judge Bench to Consider Namal’s Bail Plea",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
-    },
-    {
       "url": "https://newsfirst.lk/2026/11/30/strike-call-falls-flat-as-government-offices-operate-without-disruption",
       "headline": "Strike Call Fails as Gov Offices Run as Usual",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/11/30/vadivel-suresh-leaves-ciaboc-after-nearly-four-hour-statement",
+      "headline": "Vadivel Suresh Leaves CIABOC After Statement",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
