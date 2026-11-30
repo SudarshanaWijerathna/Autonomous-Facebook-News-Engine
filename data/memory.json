@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/16/court-blocks-54-individuals-includng-monks-from-remaining-at-presidential-secretariat-premises",
-    "contentHash": "524ce103eb7e7b355659216114f42bb32ac25fcd609570efd5ebf6d901c802c2",
-    "headline": "Court Isues Order Restricting Access to Prez. Sec.",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-16T12:55:10.929Z",
-    "fbPostId": "1278802861974766_122126676081402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-16T12:56:37.522Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/16/us-announces-17-million-investment-to-modernize-colombo-port",
-    "contentHash": "56fc5932a0740ffff5ae9e0cd2445ab023c155e1e719fc7aff550050b23ff524",
-    "headline": "USD 17 Mn to Modernize Colombo Port",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-16T12:55:10.929Z",
-    "fbPostId": "1278802861974766_122126676123402039",
-    "category": "Business",
-    "score": 84,
-    "addedAt": "2026-10-16T12:56:42.659Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/16/suresh-salley-produced-before-trial-at-bar",
     "contentHash": "f603893860dab3a56df1c8a9ea80c702cfa56ab90c5ccaeae71ee4ac68a59353",
     "headline": "Suresh Salley Produced Before Trial-at-Bar",
@@ -2121,6 +2097,30 @@
     "category": "Sri Lanka",
     "score": 85,
     "addedAt": "2026-11-30T09:13:27.535Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/11/30/public-servants-got-the-biggest-pay-rise-possible-says-vijitha-herath",
+    "contentHash": "5796365f28ecd28458db0f7dd536ba2253311a98032599556f0eb73d8ab8422d",
+    "headline": "Public Servants Got the Biggest Pay Rise Possible",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-11-30T13:05:51.925Z",
+    "fbPostId": "1278802861974766_122136673929402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-11-30T13:06:40.418Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/11/30/sri-lanka-a-bring-the-emerging-teams-asia-cup-crown-home-after-eight-years",
+    "contentHash": "0af4a2a0f29a3798d398f3a73c8067dfe8421c5c435c8276139d5d81c0ff9a85",
+    "headline": "SL Bring The Emerging Teams Asia Cup Crown Home",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-11-30T13:05:51.925Z",
+    "fbPostId": "1278802861974766_122136673995402039",
+    "category": "Sports",
+    "score": 85,
+    "addedAt": "2026-11-30T13:06:45.563Z",
     "isShadow": false
   }
 ]

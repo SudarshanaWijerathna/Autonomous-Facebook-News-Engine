@@ -1,7 +1,7 @@
 {
-  "runId": "96886a95",
-  "startedAt": "2026-11-30T09:12:04.490Z",
-  "finishedAt": "2026-11-30T09:13:27.536Z",
+  "runId": "830046f8",
+  "startedAt": "2026-11-30T13:05:22.949Z",
+  "finishedAt": "2026-11-30T13:06:45.565Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
@@ -20,26 +20,26 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/11/30/schools-open-hospitals-running-nationwide-strike-sees-limited-impact",
-      "headline": "Nationwide Strike Sees Limited Impact",
+      "url": "https://newsfirst.lk/2026/11/30/three-judge-bench-to-consider-namal%e2%80%99s-bail-plea",
+      "headline": "Three-Judge Bench to Consider Namal’s Bail Plea",
       "reason": "max-posts-per-run-reached",
-      "score": 76
+      "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/11/30/opposition-aligned-trade-unions-launch-strike-over-rs-25-000-allowance",
-      "headline": "Opposition-Aligned Trade Unions Launch Strike",
+      "url": "https://newsfirst.lk/2026/11/30/sc-dismisses-fr-by-six-military-intelligence-officers",
+      "headline": "SC Dismisses FR by Military Intelligence Officers",
       "reason": "max-posts-per-run-reached",
-      "score": 74
+      "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/11/30/strike-call-falls-flat-as-government-offices-operate-without-disruption",
+      "headline": "Strike Call Fails as Gov Offices Run as Usual",
+      "reason": "max-posts-per-run-reached",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/11/30/no-support-for-strikes-from-major-trade-unions",
       "headline": "No Support For Strikes From Major Trade Unions",
-      "reason": "max-posts-per-run-reached",
-      "score": 74
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/30/7-day-detention-for-suspects-in-mirissa-ice-bust",
-      "headline": "7-Day Detention for Suspects in Mirissa ICE Bust",
       "reason": "max-posts-per-run-reached",
       "score": 68
     }
