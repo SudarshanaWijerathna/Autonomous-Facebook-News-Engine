@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/15/sri-lanka-s-debt-crisis-nears-end-as-99-of-restructuring-is-finalized",
-    "contentHash": "7df61b791e41d6cbc5ca58724365e77d340fe9901ed4375f1f3aab1a5e9397a4",
-    "headline": "Sri Lanka Moves Closer to Full Debt Resolution",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-15T12:59:43.741Z",
-    "fbPostId": "1278802861974766_122126411139402039",
-    "category": "Sri Lanka",
-    "score": 88,
-    "addedAt": "2026-10-15T13:01:18.183Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/15/120-kg-of-heroin-sat-phones-and-starlink-unit-found-on-weligama-beach",
-    "contentHash": "7a778ecc0ce053b546389f708752331ddddc08ded987b9d9923369ea21618570",
-    "headline": "120 Kg of Heroin Found on Weligama Beach",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-15T12:59:43.741Z",
-    "fbPostId": "1278802861974766_122126411247402039",
-    "category": "Sri Lanka",
-    "score": 88,
-    "addedAt": "2026-10-15T13:01:24.162Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/15/heavy-rain-warnings-issued-for-multiple-provinces-in-sri-lanka",
-    "contentHash": "7cd8553f5ebe690999b26ab351d6dde7877ff28cb7ecfe7d464cd8abc3f887e7",
-    "headline": "Heavy Rain Warnings Issued for Multiple Provinces",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-16T05:14:49.718Z",
-    "fbPostId": "1278802861974766_122126622411402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-16T05:15:47.174Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/15/weather-warning-floods-and-landslides-could-increase-in-coming-months",
-    "contentHash": "146046a986e0b862589f4a5e715d6d995ec4d4b6f52156a76ab036d3ba02c22e",
-    "headline": "Floods, Landslides Could Increase in Coming Months",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-16T05:14:49.718Z",
-    "fbPostId": "1278802861974766_122126622495402039",
-    "category": "Sri Lanka",
-    "score": 81,
-    "addedAt": "2026-10-16T05:15:51.962Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/16/court-blocks-54-individuals-includng-monks-from-remaining-at-presidential-secretariat-premises",
     "contentHash": "524ce103eb7e7b355659216114f42bb32ac25fcd609570efd5ebf6d901c802c2",
     "headline": "Court Isues Order Restricting Access to Prez. Sec.",
@@ -2145,6 +2097,30 @@
     "category": "Sri Lanka",
     "score": 75,
     "addedAt": "2026-11-29T11:39:41.595Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/11/30/all-schools-will-remain-open-as-usual-today-prime-minister-dr-harini-amarasuriya",
+    "contentHash": "ac2725d7f239a4247db02c16f7697810519d2c4672fb0f5864aecf8b943e78d9",
+    "headline": "All Schools Will Remain Open As Usual Today! - PM",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-11-30T09:12:33.181Z",
+    "fbPostId": "1278802861974766_122136644907402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-11-30T09:13:22.824Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/11/29/cpc-reduces-petrol-92-price-by-rs-30",
+    "contentHash": "2bbd778d0cabe7720c2e88f9f54d896a83f840223dfafa2b2e36564f4cb60cc3",
+    "headline": "CPC Reduces Petrol 92 Price By Rs. 30",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-11-30T09:12:33.181Z",
+    "fbPostId": "1278802861974766_122136644985402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-11-30T09:13:27.535Z",
     "isShadow": false
   }
 ]
