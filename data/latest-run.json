@@ -1,7 +1,7 @@
 {
-  "runId": "1b40d750",
-  "startedAt": "2026-12-01T16:47:34.308Z",
-  "finishedAt": "2026-12-01T16:48:42.527Z",
+  "runId": "af5927c0",
+  "startedAt": "2026-12-01T20:35:53.458Z",
+  "finishedAt": "2026-12-01T20:37:03.467Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 29,
@@ -28,7 +28,7 @@
       "url": "https://newsfirst.lk/2026/12/01/free-bus-travel-for-persons-with-disabilities-on-december-3",
       "headline": "Free Bus Travel for Persons with Disabilities",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/01/construction-begins-on-38-5km-kurunegalagalewela-expressway-section",
@@ -37,26 +37,26 @@
       "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/12/01/government-targets-poverty-eradication-through-economic-empowerment-says-minister-of-rural-development",
-      "headline": "Govt. Targets Poverty Eradication",
+      "url": "https://newsfirst.lk/2026/12/01/interpol-s-silver-notice-targets-dirty-money-and-laundered-assets-worldwide",
+      "headline": "Silver Notice Helps Authorities Follow Dirty Money",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/01/bloemendhal-shooting-suspected-getaway-car-discovered",
       "headline": "Bloemendhal Shooting: Suspected Car Found",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/01/government-targets-poverty-eradication-through-economic-empowerment-says-minister-of-rural-development",
+      "headline": "Govt. Targets Poverty Eradication",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/01/restoration-of-fuel-train-continues-in-ragama",
       "headline": "Restoration Of Fuel Train Continues In Ragama",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/01/interpol-s-silver-notice-targets-dirty-money-and-laundered-assets-worldwide",
-      "headline": "Silver Notice Helps Authorities Follow Dirty Money",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
