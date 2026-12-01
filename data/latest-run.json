@@ -1,10 +1,10 @@
 {
-  "runId": "fe7492c7",
-  "startedAt": "2026-12-01T03:32:27.252Z",
-  "finishedAt": "2026-12-01T03:34:08.291Z",
+  "runId": "98cd7333",
+  "startedAt": "2026-12-01T05:57:58.185Z",
+  "finishedAt": "2026-12-01T05:59:24.025Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
+  "afterDedup": 29,
   "scored": 6,
   "selected": 2,
   "published": 2,
@@ -20,22 +20,27 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/11/30/five-killed-in-five-separate-road-accidents-across-the-country",
-      "headline": "Five killed in five separate road accidents",
-      "reason": "max-posts-per-run-reached",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/11/30/101-judges-transferred-across-sri-lanka",
+      "headline": "101 Judges Transferred Across Sri Lanka",
+      "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/11/30/vadivel-suresh-leaves-ciaboc-after-nearly-four-hour-statement",
-      "headline": "Vadivel Suresh Leaves CIABOC After Statement",
+      "url": "https://newsfirst.lk/2026/12/01/education-ministry-to-probe-complaints-over-pressure-on-teachers",
+      "headline": "Ministry Probes Pressure on Teachers",
       "reason": "max-posts-per-run-reached",
-      "score": 68
+      "score": 72
     },
     {
-      "url": "https://newsfirst.lk/2026/11/30/rathgama-shooting-second-suspect-arrested",
-      "headline": "Rathgama Shooting: Second Suspect Arrested",
+      "url": "https://newsfirst.lk/2026/12/01/electoral-systems-committee-to-submit-final-report-by-july-2027",
+      "headline": "Electoral Systems Report Due by July 2027",
       "reason": "max-posts-per-run-reached",
-      "score": 68
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/11/30/shakthi-tv-dominates-state-television-awards-2026",
+      "headline": "Shakthi TV Dominates State Television Awards 2026",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
