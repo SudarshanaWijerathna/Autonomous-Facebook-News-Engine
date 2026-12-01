@@ -2122,5 +2122,29 @@
     "score": 85,
     "addedAt": "2026-11-30T13:06:45.563Z",
     "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/11/30/sri-lanka-inflation-climbs-to-9-4-in-november",
+    "contentHash": "3c25568635b2819a32fe7e9d5c03305e9eeea81cef89e2ceb05503af81291578",
+    "headline": "Sri Lanka Inflation Climbs to 9.4% In November",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-01T03:32:58.706Z",
+    "fbPostId": "1278802861974766_122136784971402039",
+    "category": "Business",
+    "score": 85,
+    "addedAt": "2026-12-01T03:34:03.710Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/11/30/101-judges-transferred-across-sri-lanka",
+    "contentHash": "e67e0c246f4107a168b5fe9eca80ad56af86fedd4d3883c95d0a19bba9dca350",
+    "headline": "101 Judges Transferred Across Sri Lanka",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-01T03:32:58.705Z",
+    "fbPostId": "1278802861974766_122136785055402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-01T03:34:08.289Z",
+    "isShadow": false
   }
 ]

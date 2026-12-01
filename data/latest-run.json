@@ -1,13 +1,13 @@
 {
-  "runId": "0c92c347",
-  "startedAt": "2026-11-30T23:29:39.448Z",
-  "finishedAt": "2026-11-30T23:30:50.388Z",
+  "runId": "fe7492c7",
+  "startedAt": "2026-12-01T03:32:27.252Z",
+  "finishedAt": "2026-12-01T03:34:08.291Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
+  "afterDedup": 30,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,49 +20,27 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/11/30/public-servants-got-the-biggest-pay-rise-possible-says-vijitha-herath",
-      "headline": "Public Servants Got the Biggest Pay Rise Possible",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/30/sri-lanka-a-bring-the-emerging-teams-asia-cup-crown-home-after-eight-years",
-      "headline": "SL Bring The Emerging Teams Asia Cup Crown Home",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/30/three-judge-bench-to-consider-namal%e2%80%99s-bail-plea",
-      "headline": "Three-Judge Bench to Consider Namal’s Bail Plea",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "url": "https://newsfirst.lk/2026/11/30/five-killed-in-five-separate-road-accidents-across-the-country",
+      "headline": "Five killed in five separate road accidents",
+      "reason": "max-posts-per-run-reached",
       "score": 75
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/30/strike-call-falls-flat-as-government-offices-operate-without-disruption",
-      "headline": "Strike Call Fails as Gov Offices Run as Usual",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/11/30/vadivel-suresh-leaves-ciaboc-after-nearly-four-hour-statement",
       "headline": "Vadivel Suresh Leaves CIABOC After Statement",
-      "reason": "score-below-threshold (68 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/11/30/rathgama-shooting-second-suspect-arrested",
       "headline": "Rathgama Shooting: Second Suspect Arrested",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "max-posts-per-run-reached",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
       "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/30/appeal-court-fixes-january-hearing-in-wimal-contempt-case",
-      "headline": "Appeal Court Fixes January Hearing in Wimal Case",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],
