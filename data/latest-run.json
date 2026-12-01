@@ -1,13 +1,13 @@
 {
-  "runId": "362e2a33",
-  "startedAt": "2026-12-01T07:47:47.708Z",
-  "finishedAt": "2026-12-01T07:49:14.533Z",
+  "runId": "1b40d750",
+  "startedAt": "2026-12-01T16:47:34.308Z",
+  "finishedAt": "2026-12-01T16:48:42.527Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 29,
-  "scored": 5,
-  "selected": 2,
-  "published": 2,
+  "scored": 6,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,34 +20,46 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/01/114-500-dengue-cases-and-83-deaths-reported-islandwide",
-      "headline": "114,500 Dengue Cases and 83 Deaths",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/01/akd-explains-why-there-is-no-room-for-borrowed-money-to-fund-salary-and-pension-hikes",
+      "headline": "AKD Defends Salary and Pension Spending Limits",
+      "reason": "batch-cross-source-duplicate-of-news-first-en (sim=1.00)"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/01/british-envoy-hops-on-colombo-metro-bus-to-experience-the-city-like-a-local",
-      "headline": "British Envoy Hops on Colombo Metro Bus",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/01/free-bus-travel-for-persons-with-disabilities-on-december-3",
+      "headline": "Free Bus Travel for Persons with Disabilities",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/01/construction-begins-on-38-5km-kurunegalagalewela-expressway-section",
+      "headline": "Kurunegala–Galewela Expressway Construction Begins",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/01/government-targets-poverty-eradication-through-economic-empowerment-says-minister-of-rural-development",
+      "headline": "Govt. Targets Poverty Eradication",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/01/bloemendhal-shooting-suspected-getaway-car-discovered",
+      "headline": "Bloemendhal Shooting: Suspected Car Found",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/01/restoration-of-fuel-train-continues-in-ragama",
+      "headline": "Restoration Of Fuel Train Continues In Ragama",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/01/interpol-s-silver-notice-targets-dirty-money-and-laundered-assets-worldwide",
+      "headline": "Silver Notice Helps Authorities Follow Dirty Money",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/01/rohana-ambagolla-assumes-duties-as-sri-lanka-s-new-high-commissioner-to-canada",
-      "headline": "Ambagolla Assumes Duties as SL's New HC to Canada",
-      "reason": "max-posts-per-run-reached",
-      "score": 58
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/01/global-defence-bank-launched-as-other-nations-given-extra-time-to-join",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
