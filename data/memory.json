@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/16/national-hospital-informs-court-shiranthi-rajapaksa-requires-bypass-surgery",
-    "contentHash": "dfe9618be2dcf35b55bb23259800a3fb91add9be1619051c55f3a9c4565c54fb",
-    "headline": "Shiranthi Rajapaksa Needs Bypass Surgery",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-17T07:35:46.268Z",
-    "fbPostId": "1278802861974766_122126877225402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-10-17T07:36:41.369Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/18/formal-investigation-to-be-launched-into-islandwide-power-outage",
     "contentHash": "837c97a3a58df9a0973e2e1fb96e8e3e4ff765bd8eaca5cf91b562c37089476d",
     "headline": "Investigation to Be Launched Into Power Outage",
@@ -2145,6 +2133,30 @@
     "category": "Sri Lanka",
     "score": 81,
     "addedAt": "2026-12-01T05:59:24.023Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/01/sri-lanka-a-return-home-as-rising-stars-asia-cup-champions-after-eight-year-wait",
+    "contentHash": "41594edf56cc5a605af6fd5ec8a1bd7ea667389a48e75753f57055bb33e2a509",
+    "headline": "Rising Stars Asia Cup Champions Return Home",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-01T07:48:16.534Z",
+    "fbPostId": "1278802861974766_122136831813402039",
+    "category": "Sports",
+    "score": 84,
+    "addedAt": "2026-12-01T07:49:09.669Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/01/australia-imposes-us-1-000-onshore-visa-fee",
+    "contentHash": "1df582ab38aec0141fc7797128afec8bc90410fa0383305efc6ee8eec34cdd14",
+    "headline": "Australia Imposes US$1,000 Onshore Visa Fee",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-01T07:48:16.534Z",
+    "fbPostId": "1278802861974766_122136831897402039",
+    "category": "World",
+    "score": 81,
+    "addedAt": "2026-12-01T07:49:14.531Z",
     "isShadow": false
   }
 ]

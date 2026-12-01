@@ -1,11 +1,11 @@
 {
-  "runId": "98cd7333",
-  "startedAt": "2026-12-01T05:57:58.185Z",
-  "finishedAt": "2026-12-01T05:59:24.025Z",
+  "runId": "362e2a33",
+  "startedAt": "2026-12-01T07:47:47.708Z",
+  "finishedAt": "2026-12-01T07:49:14.533Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 29,
-  "scored": 6,
+  "scored": 5,
   "selected": 2,
   "published": 2,
   "skipped": [
@@ -20,25 +20,13 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/11/30/101-judges-transferred-across-sri-lanka",
-      "headline": "101 Judges Transferred Across Sri Lanka",
+      "url": "https://newsfirst.lk/2026/12/01/114-500-dengue-cases-and-83-deaths-reported-islandwide",
+      "headline": "114,500 Dengue Cases and 83 Deaths",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/01/education-ministry-to-probe-complaints-over-pressure-on-teachers",
-      "headline": "Ministry Probes Pressure on Teachers",
-      "reason": "max-posts-per-run-reached",
-      "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/01/electoral-systems-committee-to-submit-final-report-by-july-2027",
-      "headline": "Electoral Systems Report Due by July 2027",
-      "reason": "max-posts-per-run-reached",
-      "score": 65
-    },
-    {
-      "url": "https://newsfirst.lk/2026/11/30/shakthi-tv-dominates-state-television-awards-2026",
-      "headline": "Shakthi TV Dominates State Television Awards 2026",
+      "url": "https://newsfirst.lk/2026/12/01/british-envoy-hops-on-colombo-metro-bus-to-experience-the-city-like-a-local",
+      "headline": "British Envoy Hops on Colombo Metro Bus",
       "reason": "max-posts-per-run-reached",
       "score": 62
     },
@@ -47,7 +35,19 @@
       "headline": "Op Ed: What One Small Clinic Tells Us About SL",
       "reason": "max-posts-per-run-reached",
       "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/01/rohana-ambagolla-assumes-duties-as-sri-lanka-s-new-high-commissioner-to-canada",
+      "headline": "Ambagolla Assumes Duties as SL's New HC to Canada",
+      "reason": "max-posts-per-run-reached",
+      "score": 58
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/01/global-defence-bank-launched-as-other-nations-given-extra-time-to-join",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
