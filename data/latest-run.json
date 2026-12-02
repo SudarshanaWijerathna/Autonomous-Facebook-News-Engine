@@ -1,10 +1,10 @@
 {
-  "runId": "fd90df1a",
-  "startedAt": "2026-12-02T11:33:42.013Z",
-  "finishedAt": "2026-12-02T11:34:59.684Z",
+  "runId": "0fb2cc7d",
+  "startedAt": "2026-12-02T13:10:39.506Z",
+  "finishedAt": "2026-12-02T13:11:48.131Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 27,
+  "afterDedup": 28,
   "scored": 6,
   "selected": 0,
   "published": 0,
@@ -25,38 +25,21 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/02/imf-board-to-take-up-sri-lanka-s-seventh-review-today",
-      "headline": "IMF Board To Take Up Sri Lanka's Seventh Review",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/02/igp-seeks-international-support-to-arrest-41-sri-lankan-fugitives-hiding-overseas",
       "headline": "IGP Begins Talks To Bring Back 41 Criminals",
       "reason": "url-duplicate-within-batch"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/02/gmoa-launches-token-strike-in-three-provinces-over-2027-budget-demands",
-      "headline": "GMOA Launches Token Strike In Three Provinces",
+      "url": "https://newsfirst.lk/2026/12/02/patients-face-severe-disruptions-as-gmoa-strikes-across-three-provinces",
+      "headline": "Patients Face Severe Disruptions",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 81
+      "score": 85
     },
     {
       "url": "https://newsfirst.lk/2026/12/02/sri-lanka-tightens-inspections-of-imported-food-to-safeguard-public-health",
       "headline": "Sri Lanka Tightens Inspections of Imported Food",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 81
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/02/patients-face-severe-disruptions-as-gmoa-strikes-across-three-provinces",
-      "headline": "Patients Face Severe Disruptions",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 81
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/02/limited-fiscal-space-leaves-little-room-for-public-sector-salary-increases-says-advocata-ceo",
-      "headline": "Limited Fiscal Space Leaves Little Room For Public",
-      "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 76
+      "score": 82
     },
     {
       "url": "https://newsfirst.lk/2026/12/02/igp-seeks-international-support-to-arrest-41-sri-lankan-fugitives-hiding-overseas",
@@ -67,8 +50,20 @@
     {
       "url": "https://newsfirst.lk/2026/12/02/yoshitha-back-in-court-over-rs-59-million-deposits",
       "headline": "Yoshitha Back in Court Over Rs. 59 Million Deposit",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/02/police-seize-fraudulently-registered-bmw-in-kohuwala-raid",
+      "headline": "Police Seize Fraudulently Registered BMW",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
