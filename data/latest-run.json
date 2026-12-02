@@ -1,10 +1,10 @@
 {
-  "runId": "b8755793",
-  "startedAt": "2026-12-02T05:15:29.207Z",
-  "finishedAt": "2026-12-02T05:16:55.432Z",
+  "runId": "9b1869bf",
+  "startedAt": "2026-12-02T08:07:30.964Z",
+  "finishedAt": "2026-12-02T08:08:59.396Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
+  "afterDedup": 29,
   "scored": 6,
   "selected": 2,
   "published": 2,
@@ -20,26 +20,31 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/01/akd-defends-salary-and-pension-spending-limits",
-      "headline": "AKD Defends Salary and Pension Spending Limits",
-      "reason": "max-posts-per-run-reached",
-      "score": 78
+      "url": "https://newsfirst.lk/2026/12/02/igp-seeks-international-support-to-arrest-41-sri-lankan-fugitives-hiding-overseas",
+      "headline": "IGP Begins Talks To Bring Back 41 Criminals",
+      "reason": "cross-source-duplicate-of-published (sim=1.00)"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/02/legendary-investor-warren-buffett-dies-at-96",
-      "headline": "Legendary Investor, Warren Buffett, Dies at 96",
+      "url": "https://newsfirst.lk/2026/12/02/gmoa-launches-token-strike-in-three-provinces-over-2027-budget-demands",
+      "headline": "GMOA Launches Token Strike In Three Provinces",
       "reason": "max-posts-per-run-reached",
-      "score": 75
+      "score": 82
     },
     {
-      "url": "https://newsfirst.lk/2026/12/02/excise-department-makes-history-exceeds-2026-revenue-target",
-      "headline": "Excise Department Makes History",
+      "url": "https://newsfirst.lk/2026/12/02/british-icon-of-cinema-sir-michael-caine-dies-aged-93",
+      "headline": "Sir Michael Caine Dies Age 93",
       "reason": "max-posts-per-run-reached",
-      "score": 72
+      "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/02/icc-urged-to-prosecute-trump-and-rubio-for-complicity-in-israel%e2%80%99s-crimes-in-gaza",
-      "headline": "ICC Urged to Prosecute Trump for crimes in Gaza",
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/02/police-seize-fraudulently-registered-bmw-in-kohuwala-raid",
+      "headline": "Police Seize Fraudulently Registered BMW",
       "reason": "max-posts-per-run-reached",
       "score": 62
     }
