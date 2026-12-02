@@ -1,11 +1,11 @@
 {
-  "runId": "0fb2cc7d",
-  "startedAt": "2026-12-02T13:10:39.506Z",
-  "finishedAt": "2026-12-02T13:11:48.131Z",
+  "runId": "1808a825",
+  "startedAt": "2026-12-02T14:29:53.486Z",
+  "finishedAt": "2026-12-02T14:31:15.122Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 28,
-  "scored": 6,
+  "scored": 4,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -45,26 +45,25 @@
       "url": "https://newsfirst.lk/2026/12/02/igp-seeks-international-support-to-arrest-41-sri-lankan-fugitives-hiding-overseas",
       "headline": "IGP Seeks Support To Arrest 41 Sri Lankan Fugitive",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/02/yoshitha-back-in-court-over-rs-59-million-deposits",
       "headline": "Yoshitha Back in Court Over Rs. 59 Million Deposit",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
     },
     {
       "url": "https://newsfirst.lk/2026/12/02/police-seize-fraudulently-registered-bmw-in-kohuwala-raid",
-      "headline": "Police Seize Fraudulently Registered BMW",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
     }
-  ],
-  "errors": []
+  ]
 }
