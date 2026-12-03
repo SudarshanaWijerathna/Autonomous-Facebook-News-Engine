@@ -1,7 +1,7 @@
 {
-  "runId": "bb801716",
-  "startedAt": "2026-12-03T12:44:52.714Z",
-  "finishedAt": "2026-12-03T12:46:03.858Z",
+  "runId": "77020050",
+  "startedAt": "2026-12-03T17:23:15.528Z",
+  "finishedAt": "2026-12-03T17:24:46.976Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
@@ -26,16 +26,16 @@
       "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/03/police-uncover-more-property-deals-linked-to-shiran-basik",
-      "headline": "Police Uncover More Property Deals Linked To Basik",
+      "url": "https://newsfirst.lk/2026/12/03/sri-lankan-seafarer-among-crew-stranded-on-ships-seized-by-iran-for-more-than-seven-months",
+      "headline": "Sri Lankan Among Crew Stranded on Hormuz Ships",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/03/adb-approves-us-102-5-mn-for-sri-lanka-s-agriculture-sector",
-      "headline": "ADB Approves US$102.5 Mn for Agriculture Sector",
-      "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/12/03/police-uncover-more-property-deals-linked-to-shiran-basik",
+      "headline": "Police Uncover More Property Deals Linked To Basik",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/03/sri-lanka-navy-seizes-two-more-indian-fishing-boats-seven-fishermen-arrested",
@@ -50,8 +50,8 @@
       "score": 72
     },
     {
-      "url": "https://newsfirst.lk/2026/12/03/sri-lanka-france-hold-talks-on-indian-ocean-security",
-      "headline": "SL, France Hold Talks on Indian Ocean Security",
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
