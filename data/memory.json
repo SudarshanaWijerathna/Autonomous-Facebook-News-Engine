@@ -2194,5 +2194,29 @@
     "score": 76,
     "addedAt": "2026-12-03T01:47:51.654Z",
     "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/02/thunderstorms-and-heavy-rain-to-hit-sri-lanka-over-the-next-36-hours",
+    "contentHash": "1f90f2677cf293314689367a8cadb5c34620960a6adb22fb98a327f041971446",
+    "headline": "Thunderstorms and Heavy Rain to Hit Sri Lanka",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-03T05:26:13.535Z",
+    "fbPostId": "1278802861974766_122137160751402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-03T05:27:01.684Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/02/patients-face-severe-disruptions-as-gmoa-strikes-across-three-provinces",
+    "contentHash": "02fde248e9ceae195e784b7b207d49d3ed9555bc2042429536a37efa91e5e1aa",
+    "headline": "Patients Face Severe Disruptions",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-03T05:26:13.540Z",
+    "fbPostId": "1278802861974766_122137160811402039",
+    "category": "Sri Lanka",
+    "score": 84,
+    "addedAt": "2026-12-03T05:27:06.427Z",
+    "isShadow": false
   }
 ]
