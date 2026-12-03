@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/18/formal-investigation-to-be-launched-into-islandwide-power-outage",
-    "contentHash": "837c97a3a58df9a0973e2e1fb96e8e3e4ff765bd8eaca5cf91b562c37089476d",
-    "headline": "Investigation to Be Launched Into Power Outage",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-18T09:46:56.704Z",
-    "fbPostId": "1278802861974766_122127083091402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-18T09:47:49.935Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/17/islandwide-power-supply-fully-restored",
-    "contentHash": "0c762bc78abee6484127997e5b6adf7d03f7100eb4f89dbb25843b418e8f68e8",
-    "headline": "Islandwide Power Supply Fully Restored",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-18T09:46:56.704Z",
-    "fbPostId": "1278802861974766_122127083151402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-18T09:47:53.760Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/18/education-reforms-to-ease-students%e2%80%99-academic-burden-prime-minister-dr-harini-amarasuriya",
-    "contentHash": "2b129f148d1f601827916d293fce288628f5ca0a182a4bad3e3dcc71370f6f27",
-    "headline": "Education Reforms to Ease Students’ Burden- PM",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-18T12:20:43.889Z",
-    "fbPostId": "1278802861974766_122127104265402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-10-18T12:22:44.753Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/18/sri-lankan-woman-farmer-named-among-fao-100-woman-heroes",
     "contentHash": "012e3d059474d9bfec2b0a2f9a7d21a4a20b08090c2068faff4e2986f6e4c17e",
     "headline": "Manel Jayasinghe Among FAO’s 100 Women",
@@ -2205,6 +2169,30 @@
     "category": "Business",
     "score": 85,
     "addedAt": "2026-12-02T08:08:59.394Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/02/sri-lanka-tightens-inspections-of-imported-food-to-safeguard-public-health",
+    "contentHash": "4424e25dceca0486b69df0fbb4ccab0de6cd3e82eb8883a64d5726779b7655ae",
+    "headline": "Sri Lanka Tightens Inspections of Imported Food",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-03T01:46:52.675Z",
+    "fbPostId": "1278802861974766_122137139895402039",
+    "category": "Sri Lanka",
+    "score": 82,
+    "addedAt": "2026-12-03T01:47:46.147Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/02/limited-fiscal-space-leaves-little-room-for-public-sector-salary-increases-says-advocata-ceo",
+    "contentHash": "1b734af4b39fb306a4e46c0dc0403f3a1ca5a7e174b80972dfd6ae18c43a3c07",
+    "headline": "Limited Fiscal Space Leaves Little Room For Public",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-03T01:46:52.675Z",
+    "fbPostId": "1278802861974766_122137139979402039",
+    "category": "Business",
+    "score": 76,
+    "addedAt": "2026-12-03T01:47:51.654Z",
     "isShadow": false
   }
 ]
