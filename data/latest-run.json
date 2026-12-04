@@ -1,13 +1,13 @@
 {
-  "runId": "e7e43c80",
-  "startedAt": "2026-12-04T19:17:19.031Z",
-  "finishedAt": "2026-12-04T19:18:58.064Z",
+  "runId": "f9bcb09c",
+  "startedAt": "2026-12-04T21:21:37.495Z",
+  "finishedAt": "2026-12-04T21:23:33.358Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/08/20/sri-lanka-is-south-asia%e2%80%99s-most-favored-nation",
@@ -22,26 +22,20 @@
     {
       "url": "https://newsfirst.lk/2026/12/04/imf-explains-why-sri-lanka-must-end-broad-energy-subsidies-%e2%80%9csupport-should-go-to-those-who-need-it%e2%80%9d",
       "headline": "IMF Explains Why SL Must End Energy Subsidies",
-      "reason": "category-cap-reached (Business: 1/1 today)",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 85
     },
     {
       "url": "https://newsfirst.lk/2026/12/04/sri-lanka-records-highest-ever-november-tourist-arrivals",
       "headline": "SL Records Highest-Ever November Tourist Arrivals",
       "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 82
+      "score": 78
     },
     {
       "url": "https://newsfirst.lk/2026/12/04/two-ships-carrying-60-000-metric-tons-of-urea-fertilizer-arrive-from-china",
       "headline": "Urea Fertiliser Shipments Arrive from China",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/04/nugegoda-dehiwala-mount-lavinia-and-moratuwa-face-12-hour-water-cut",
-      "headline": "12-Hour Water Cut For Nugegoda, Dehiwala & More",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "score": 78
     },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
