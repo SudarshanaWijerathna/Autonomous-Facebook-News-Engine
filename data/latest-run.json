@@ -1,13 +1,13 @@
 {
-  "runId": "f5012e5d",
-  "startedAt": "2026-12-04T06:13:14.034Z",
-  "finishedAt": "2026-12-04T06:14:56.596Z",
+  "runId": "fd559f1b",
+  "startedAt": "2026-12-04T16:33:41.871Z",
+  "finishedAt": "2026-12-04T16:35:23.731Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 29,
+  "afterDedup": 30,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,33 +20,34 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/03/ex-sjb-mp-buddhika-pathirana-arrested-over-money-laundering-allegations",
-      "headline": "Ex-SJB MP Buddhika Pathirana Arrested",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/04/sri-lanka-records-highest-ever-november-tourist-arrivals",
+      "headline": "SL Records Highest-Ever November Tourist Arrivals",
+      "reason": "category-cap-reached (Business: 1/1 today)",
+      "score": 85
     },
     {
-      "url": "https://newsfirst.lk/2026/12/03/gmoa-to-launch-token-strike-across-three-provinces-tomorrow-over-unmet-demands",
-      "headline": "GMOA to Launch Token Strike Across Tomorrow",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "url": "https://newsfirst.lk/2026/12/04/imf-explains-why-sri-lanka-must-end-broad-energy-subsidies-%e2%80%9csupport-should-go-to-those-who-need-it%e2%80%9d",
+      "headline": "IMF Explains Why SL Must End Energy Subsidies",
+      "reason": "category-cap-reached (Business: 1/1 today)",
+      "score": 85
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/04/another-imf-programme-for-sri-lanka-here-are-the-three-benefits-that-matter-most",
+      "headline": "Another IMF Programme for Sri Lanka?",
+      "reason": "category-cap-reached (Business: 1/1 today)",
       "score": 82
     },
     {
-      "url": "https://newsfirst.lk/2026/12/03/us-signals-support-for-colombo-port-s-future-development-and-expansion",
-      "headline": "US Signals Support for Colombo Port's Future",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/04/two-ships-carrying-60-000-metric-tons-of-urea-fertilizer-arrive-from-china",
+      "headline": "Urea Fertiliser Shipments Arrive from China",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/04/gmoa-launches-token-strike-across-three-provinces-today-over-15-demands",
-      "headline": "GMOA Launches Token Strike Across Three Provinces",
-      "reason": "max-posts-per-run-reached",
-      "score": 76
-    },
-    {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "max-posts-per-run-reached",
-      "score": 62
+      "url": "https://newsfirst.lk/2026/12/04/ananda-palitha-further-remanded-until-11th-over-cpc-overtime-fraud-allegations",
+      "headline": "Ananda Palitha Further Remanded Until 11th",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     }
   ],
   "errors": []
