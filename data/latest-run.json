@@ -1,29 +1,23 @@
 {
-  "runId": "fd559f1b",
-  "startedAt": "2026-12-04T16:33:41.871Z",
-  "finishedAt": "2026-12-04T16:35:23.731Z",
+  "runId": "e7e43c80",
+  "startedAt": "2026-12-04T19:17:19.031Z",
+  "finishedAt": "2026-12-04T19:18:58.064Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 0,
+  "published": 0,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
-      "headline": "South Asia Emerges As Rare Coral Recovery Success",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/08/20/sri-lanka-is-south-asia%e2%80%99s-most-favored-nation",
       "headline": "Sri Lanka Is South Asia’s Most Favored Nation",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/04/sri-lanka-records-highest-ever-november-tourist-arrivals",
-      "headline": "SL Records Highest-Ever November Tourist Arrivals",
-      "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 85
+      "url": "https://newsfirst.lk/2026/12/04/imf-mission-chief-sri-lanka-must-go-beyond-recovery-to-build-a-prosperous-economy",
+      "headline": "IMF: Sri Lanka Must Go Beyond Recovery",
+      "reason": "exact-duplicate-in-memory"
     },
     {
       "url": "https://newsfirst.lk/2026/12/04/imf-explains-why-sri-lanka-must-end-broad-energy-subsidies-%e2%80%9csupport-should-go-to-those-who-need-it%e2%80%9d",
@@ -32,8 +26,8 @@
       "score": 85
     },
     {
-      "url": "https://newsfirst.lk/2026/12/04/another-imf-programme-for-sri-lanka-here-are-the-three-benefits-that-matter-most",
-      "headline": "Another IMF Programme for Sri Lanka?",
+      "url": "https://newsfirst.lk/2026/12/04/sri-lanka-records-highest-ever-november-tourist-arrivals",
+      "headline": "SL Records Highest-Ever November Tourist Arrivals",
       "reason": "category-cap-reached (Business: 1/1 today)",
       "score": 82
     },
@@ -41,13 +35,25 @@
       "url": "https://newsfirst.lk/2026/12/04/two-ships-carrying-60-000-metric-tons-of-urea-fertilizer-arrive-from-china",
       "headline": "Urea Fertiliser Shipments Arrive from China",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
+      "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/12/04/ananda-palitha-further-remanded-until-11th-over-cpc-overtime-fraud-allegations",
-      "headline": "Ananda Palitha Further Remanded Until 11th",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/04/nugegoda-dehiwala-mount-lavinia-and-moratuwa-face-12-hour-water-cut",
+      "headline": "12-Hour Water Cut For Nugegoda, Dehiwala & More",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
+      "headline": "South Asia Emerges As Rare Coral Recovery Success",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
