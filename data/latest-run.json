@@ -1,7 +1,7 @@
 {
-  "runId": "db838f3f",
-  "startedAt": "2026-12-05T21:07:23.157Z",
-  "finishedAt": "2026-12-05T21:08:29.195Z",
+  "runId": "3d8b9cc7",
+  "startedAt": "2026-12-05T22:25:14.487Z",
+  "finishedAt": "2026-12-05T22:26:23.151Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
@@ -23,25 +23,25 @@
       "url": "https://newsfirst.lk/2026/12/05/119-foreign-nationals-arrested-in-colombo-cybercrime-raid",
       "headline": "119 Foreigners Arrested in Colombo Cybercrime Raid",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
+      "score": 82
     },
     {
       "url": "https://newsfirst.lk/2026/12/05/low-pressure-system-nears-southern-coast-met-dept",
       "headline": "Low-Pressure System Nears Southern Coast: Met Dept",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/05/police-deploy-special-security-for-g-c-e-o-l-examination",
       "headline": "Police Deploy Special Security For O/L Exam",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/05/police-seize-pistol-and-ice-in-mahabage-raid",
-      "headline": "Police Seize Pistol And Ice In Mahabage Raid",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/05/9-rise-in-electricity-demand-sparks-call-for-renewable-energy-expansion",
+      "headline": "9% Power Demand Rise Spurs Renewable Energy Call",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/12/05/60-year-old-man-killed-in-mahawa-clash",
@@ -50,8 +50,8 @@
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/05/authorities-begin-clearing-kandymahiyanganayaroad-after-landlside",
-      "headline": "Road Clearing Begins After Landslide",
+      "url": "https://newsfirst.lk/2026/12/05/police-seize-pistol-and-ice-in-mahabage-raid",
+      "headline": "Police Seize Pistol And Ice In Mahabage Raid",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
