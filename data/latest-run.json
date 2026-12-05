@@ -1,13 +1,13 @@
 {
-  "runId": "c77ea7dd",
-  "startedAt": "2026-12-05T08:35:42.540Z",
-  "finishedAt": "2026-12-05T08:37:08.885Z",
+  "runId": "5204e861",
+  "startedAt": "2026-12-05T11:36:38.330Z",
+  "finishedAt": "2026-12-05T11:38:11.071Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 31,
+  "afterDedup": 30,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/08/20/sri-lanka-is-south-asia%e2%80%99s-most-favored-nation",
@@ -15,28 +15,39 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/05/landslide-disrupts-traffic-along-kandy-mahiyanganaya-road",
-      "headline": "Landslide Blocks Kandy–Mahiyanganaya Road",
-      "reason": "max-posts-per-run-reached",
-      "score": 78
+      "url": "https://newsfirst.lk/2026/12/04/%e2%80%9call-12-accused-acted-together%e2%80%9d-prosecution-makes-strong-submission-in-keheliya-case",
+      "headline": "Strong Submission Made in Keheliya Case",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/05/119-foreign-nationals-arrested-in-colombo-cybercrime-raid",
+      "headline": "119 Foreigners Arrested in Colombo Cybercrime Raid",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 81
     },
     {
       "url": "https://newsfirst.lk/2026/12/05/low-pressure-system-nears-southern-coast-met-dept",
       "headline": "Low-Pressure System Nears Southern Coast: Met Dept",
-      "reason": "max-posts-per-run-reached",
-      "score": 76
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 78
     },
     {
-      "url": "https://newsfirst.lk/2026/12/05/police-deploy-special-security-for-g-c-e-o-l-examination",
-      "headline": "Police Deploy Special Security For O/L Exam",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
+      "headline": "South Asia Emerges As Rare Coral Recovery Success",
+      "reason": "score-below-threshold (74 < 75)",
       "score": 74
     },
     {
       "url": "https://newsfirst.lk/2026/12/04/new-utility-vehicles-and-machinery-for-local-authorities-after-13-years",
       "headline": "New Utility Vehicles and Machinery",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (72 < 75)",
       "score": 72
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/05/60-year-old-man-killed-in-mahawa-clash",
+      "headline": "60-Year-Old Man Killed In Mahawa Clash",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
