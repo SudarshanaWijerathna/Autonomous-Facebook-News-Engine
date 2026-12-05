@@ -1,7 +1,7 @@
 {
-  "runId": "463b42f1",
-  "startedAt": "2026-12-05T14:37:12.603Z",
-  "finishedAt": "2026-12-05T14:38:27.238Z",
+  "runId": "fcf91fa6",
+  "startedAt": "2026-12-05T16:43:15.357Z",
+  "finishedAt": "2026-12-05T16:44:29.608Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
@@ -26,10 +26,16 @@
       "score": 78
     },
     {
+      "url": "https://newsfirst.lk/2026/12/05/9-rise-in-electricity-demand-sparks-call-for-renewable-energy-expansion",
+      "headline": "9% Power Demand Rise Spurs Renewable Energy Call",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/05/low-pressure-system-nears-southern-coast-met-dept",
       "headline": "Low-Pressure System Nears Southern Coast: Met Dept",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/05/police-deploy-special-security-for-g-c-e-o-l-examination",
@@ -38,22 +44,16 @@
       "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/04/new-utility-vehicles-and-machinery-for-local-authorities-after-13-years",
-      "headline": "New Utility Vehicles and Machinery",
-      "reason": "score-below-threshold (73 < 75)",
-      "score": 73
+      "url": "https://newsfirst.lk/2026/12/05/rumesh-tharanga-sets-new-meet-record-at-50th-national-games-2026",
+      "headline": "Rumesh Tharanga Sets New Meet Record",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/12/05/60-year-old-man-killed-in-mahawa-clash",
       "headline": "60-Year-Old Man Killed In Mahawa Clash",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/05/police-seize-pistol-and-ice-in-mahabage-raid",
-      "headline": "Police Seize Pistol And Ice In Mahabage Raid",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
     }
   ],
   "errors": []
