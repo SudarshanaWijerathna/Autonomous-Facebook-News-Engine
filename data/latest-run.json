@@ -1,14 +1,19 @@
 {
-  "runId": "1aae70d4",
-  "startedAt": "2026-12-06T14:36:35.893Z",
-  "finishedAt": "2026-12-06T14:37:54.548Z",
+  "runId": "2f4ea337",
+  "startedAt": "2026-12-06T16:44:21.102Z",
+  "finishedAt": "2026-12-06T16:45:40.152Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 29,
+  "afterDedup": 28,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 0,
+  "published": 0,
   "skipped": [
+    {
+      "url": "https://newsfirst.lk/2026/12/06/anojan-sivarasa-returns-to-sl-saudi-arabia%e2%80%99s-sc-overturns-death-sentence",
+      "headline": "Anojan Sivarasa Returns To Sri Lanka",
+      "reason": "exact-duplicate-in-memory"
+    },
     {
       "url": "https://newsfirst.lk/2026/12/06/sri-lanka-wins-bronze-makes-historic-breakthrough-at-lifesaving-world-championships",
       "headline": "Sri Lanka Lifesaving Secures Bronze After 12 Years",
@@ -53,6 +58,12 @@
       "headline": "An​​ojan Sivarasa Returns to Sri Lanka Today",
       "reason": "score-below-threshold (65 < 75)",
       "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
