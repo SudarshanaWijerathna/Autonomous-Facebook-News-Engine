@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/21/norochcholai-to-add-300-mw-to-grid-today-as-power-cuts-continue",
-    "contentHash": "5cf1fb26a72525d6861bb2f18c124191a3c5cb4e03d59c9a7dae19fd0e1cc3bb",
-    "headline": "Norochcholai to Add 300 MW to Grid Today",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-21T13:20:33.022Z",
-    "fbPostId": "1278802861974766_122128105749402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-21T13:21:34.577Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/21/supreme-court-issues-open-warrant-premalal-jayasekara",
-    "contentHash": "d72fbe31ffcedab35b4064ca56693d7ff1f45d9e75df3bce6c1b6d76c20a53a6",
-    "headline": "SC Issues Open Warrant Premalal Jayasekara",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-21T13:20:33.020Z",
-    "fbPostId": "1278802861974766_122128105827402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-21T13:21:39.335Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/21/court-rejects-gotabaya-rajapaksa%e2%80%99s-travel-request-over-date-discrepancy",
-    "contentHash": "7838b0ec92128fb37003984eddb5030c66525200230da8005046efea566f835d",
-    "headline": "Court Rejects Gotabaya Rajapaksa’s Travel Request",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-21T17:54:21.446Z",
-    "fbPostId": "1278802861974766_122128143255402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-21T17:55:19.987Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/21/wheat-flour-prices-rise-by-rs-13-bread-prices-may-follow",
-    "contentHash": "8b32464367f606941e01cc173c4f01d86e2494f6c96a5bf36ac0cd8b8724c0f6",
-    "headline": "Wheat Flour Prices Rise by Rs. 13/-",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-21T17:54:21.447Z",
-    "fbPostId": "1278802861974766_122128143327402039",
-    "category": "Business",
-    "score": 81,
-    "addedAt": "2026-10-21T17:55:24.703Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/21/army-informant-identified-sarah-jasmine-before-attacks",
-    "contentHash": "c683bdd192a74bd956ce251d0ff7f4cdfb649a4af7ec240a044757d94c84708e",
-    "headline": "Informant Identified Sarah Jasmine Before Attacks",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-22T05:33:36.940Z",
-    "fbPostId": "1278802861974766_122128223397402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-22T05:34:34.059Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/21/t-56-killers-crash-shoot-a-lorry-driver-steal-a-bike-and-vanish",
-    "contentHash": "4a76ac605e32d3cde55f2f57171f4f0286f59f58cd3788b68c8afbc7d5feb6f8",
-    "headline": "Three Gunmen, One T-56, and a Trail of Chaos",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-22T05:33:36.940Z",
-    "fbPostId": "1278802861974766_122128223469402039",
-    "category": "Sri Lanka",
-    "score": 78,
-    "addedAt": "2026-10-22T05:34:39.380Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/22/websites-taken-down-worldwide-as-critical-cyber-security-update-issued",
     "contentHash": "cafbc8ee789691183cf26263baff25cb7bfee1374df4c7e86597a3662dc5fc94",
     "headline": "Websites Taken Down:Critical Cyber-Security Update",
@@ -2253,6 +2181,30 @@
     "category": "Sri Lanka",
     "score": 82,
     "addedAt": "2026-12-05T11:38:11.070Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/05/over-1-000-foreign-nationals-arrested-six-countries-identified-in-cybercrime-investigations",
+    "contentHash": "064720418bba74786b12fe9b1c2160f30116476f544af064b70435f2473c2de6",
+    "headline": "Cybercrime Crackdown:Over 1000 Foreigners Arrested",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-06T08:20:58.573Z",
+    "fbPostId": "1278802861974766_122137923981402039",
+    "category": "Sri Lanka",
+    "score": 88,
+    "addedAt": "2026-12-06T08:21:45.272Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/05/119-foreign-nationals-arrested-in-colombo-cybercrime-raid",
+    "contentHash": "fafb3a55fccb21e4d009ccb9496959718bebcca8c4af30082006606b79ed47dd",
+    "headline": "119 Foreigners Arrested in Colombo Cybercrime Raid",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-06T08:20:58.573Z",
+    "fbPostId": "1278802861974766_122137924059402039",
+    "category": "Sri Lanka",
+    "score": 81,
+    "addedAt": "2026-12-06T08:21:49.894Z",
     "isShadow": false
   }
 ]
