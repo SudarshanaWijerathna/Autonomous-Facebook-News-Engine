@@ -1,7 +1,7 @@
 {
-  "runId": "6ac112c5",
-  "startedAt": "2026-12-06T08:20:26.026Z",
-  "finishedAt": "2026-12-06T08:21:49.895Z",
+  "runId": "62c252e9",
+  "startedAt": "2026-12-06T11:30:40.716Z",
+  "finishedAt": "2026-12-06T11:32:10.773Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 31,
@@ -18,12 +18,6 @@
       "url": "https://newsfirst.lk/2026/12/06/119-foreign-nationals-remanded-over-cybercrime-in-colombo",
       "headline": "119 Foreign Nationals Remanded Over Cybercrime",
       "reason": "max-posts-per-run-reached",
-      "score": 78
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/05/rumesh-tharanga-sets-new-meet-record-at-50th-national-games-2026",
-      "headline": "Rumesh Tharanga Sets New Meet Record",
-      "reason": "max-posts-per-run-reached",
       "score": 75
     },
     {
@@ -31,6 +25,12 @@
       "headline": "Two Arrested Over Fatal Shooting in Matara",
       "reason": "max-posts-per-run-reached",
       "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/06/an%e2%80%8b%e2%80%8bojan-sivarasa-returns-to-sri-lanka-today",
+      "headline": "An​​ojan Sivarasa Returns to Sri Lanka Today",
+      "reason": "max-posts-per-run-reached",
+      "score": 65
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
