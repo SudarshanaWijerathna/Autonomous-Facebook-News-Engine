@@ -1,7 +1,7 @@
 {
-  "runId": "1ab7c2e6",
-  "startedAt": "2026-12-06T22:25:13.393Z",
-  "finishedAt": "2026-12-06T22:26:20.085Z",
+  "runId": "c03c7854",
+  "startedAt": "2026-12-06T23:28:41.775Z",
+  "finishedAt": "2026-12-06T23:29:50.172Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
@@ -26,12 +26,6 @@
       "score": 78
     },
     {
-      "url": "https://newsfirst.lk/2026/12/06/lisath-weerasinghe-becomes-first-ever-sri-lankan-lifesaving-athelete-to-qualify-among-world-s-top-eight-finalists-in-the-90m-sprint-open-event",
-      "headline": "Sri Lanka’s Lisath Breaks Into World Top Eight",
-      "reason": "category-cap-reached (Sports: 2/2 today)",
-      "score": 78
-    },
-    {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
@@ -41,13 +35,19 @@
       "url": "https://newsfirst.lk/2026/12/06/five-inmates-escape-from-agunakolapelessa-prison-one-arrested",
       "headline": "Five Inmates Escape from Agunakolapelessa Prison",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/06/two-arrested-over-fatal-shooting-in-matara",
       "headline": "Two Arrested Over Fatal Shooting in Matara",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/06/australia-tour-of-sri-lanka-2026-sri-lanka-names-women-s-squad-for-odi-series-against-australia",
+      "headline": "SL Names Women's Squad for ODI Series Against AUS",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/06/an%e2%80%8b%e2%80%8bojan-sivarasa-returns-to-sri-lanka-today",
