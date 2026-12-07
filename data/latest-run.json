@@ -1,30 +1,28 @@
 {
-  "runId": "b30e4db7",
-  "startedAt": "2026-12-07T12:50:24.808Z",
-  "finishedAt": "2026-12-07T12:52:24.375Z",
+  "runId": "21007d6d",
+  "startedAt": "2026-12-07T17:24:47.956Z",
+  "finishedAt": "2026-12-07T17:26:38.930Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 31,
-  "scored": 6,
+  "afterDedup": 29,
+  "scored": 4,
   "selected": 2,
   "published": 2,
   "skipped": [
     {
-      "url": "https://newsfirst.lk/2026/08/20/sri-lanka-is-south-asia%e2%80%99s-most-favored-nation",
-      "headline": "Sri Lanka Is South Asia’s Most Favored Nation",
+      "url": "https://newsfirst.lk/2026/12/07/sri-lanka-makes-history-with-first-ever-election-to-un-world-food-programme-board",
+      "headline": "Sri Lanka Makes History At WFP",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/07/tourists-keep-coming-remittances-grow-reserves-strengthen-to-7-1-billion",
-      "headline": "Tourists Coming, Remittances Grow, Reserves Strong",
-      "reason": "max-posts-per-run-reached",
-      "score": 81
+      "url": "https://newsfirst.lk/2026/12/07/sri-lanka-s-lisath-indusara-wins-historic-bronze-at-under-19-junior-lifesaving-world-championships",
+      "headline": "Sri Lanka's Lisath Indusara Wins Historic Bronze",
+      "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/07/air-quality-drops-again-across-several-regions",
-      "headline": "Air Quality Drops Again Across Several Regions",
-      "reason": "max-posts-per-run-reached",
-      "score": 76
+      "url": "https://newsfirst.lk/2026/08/20/sri-lanka-is-south-asia%e2%80%99s-most-favored-nation",
+      "headline": "Sri Lanka Is South Asia’s Most Favored Nation",
+      "reason": "exact-duplicate-in-memory"
     },
     {
       "url": "https://newsfirst.lk/2026/12/07/cid-freezes-buddhika-pathirana-s-assets",
@@ -33,11 +31,22 @@
       "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/07/police-urge-caution-over-firework-use-during-upcoming-festive-season",
-      "headline": "Police Urge Caution Over Firework Use",
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
       "reason": "max-posts-per-run-reached",
-      "score": 65
+      "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/07/tourists-keep-coming-remittances-grow-reserves-strengthen-to-7-1-billion",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/07/police-urge-caution-over-firework-use-during-upcoming-festive-season",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
