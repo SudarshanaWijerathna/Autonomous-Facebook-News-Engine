@@ -1,89 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/22/websites-taken-down-worldwide-as-critical-cyber-security-update-issued",
-    "contentHash": "cafbc8ee789691183cf26263baff25cb7bfee1374df4c7e86597a3662dc5fc94",
-    "headline": "Websites Taken Down:Critical Cyber-Security Update",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-22T15:25:37.951Z",
-    "fbPostId": "1278802861974766_122128384677402039",
-    "category": "AI & Tech",
-    "score": 85,
-    "addedAt": "2026-10-22T15:30:31.371Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/22/weather-warning-issued-as-torrential-rain-targets-western-province",
-    "contentHash": "b6596d9d1f971c3cf4b6337bbff43289a4fba9b6087dc924c209531981567f5f",
-    "headline": "Torrential Rain Targets Western Province",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-22T15:25:37.951Z",
-    "fbPostId": "1278802861974766_122128384749402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-22T15:30:36.716Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/22/heavy-rains-lash-several-provinces-spill-gates-of-deduru-oya-opened-and-flood-warning-issued-in-several-areas-amid-heavy-showers",
-    "contentHash": "4ca71bdf113eec8d0c7fb1721d37e1421952031dabe8abfd67b7a24bfb2109c2",
-    "headline": "Spill Gates of Deduru Oya Opened",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-22T17:51:01.795Z",
-    "fbPostId": "1278802861974766_122128406277402039",
-    "category": "Breaking",
-    "score": 85,
-    "addedAt": "2026-10-22T17:52:23.938Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/22/reserves-surge-from-crisis-era-us-1-8-bn-to-us-6-9-bn",
-    "contentHash": "b76bd3dc4a6878af134951043760a8a2735f7b417004dbcf3adab0b073f5b3f9",
-    "headline": "Reserves Surge from Crisis-Era",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-22T19:19:49.074Z",
-    "fbPostId": "1278802861974766_122128415565402039",
-    "category": "Business",
-    "score": 85,
-    "addedAt": "2026-10-22T19:21:12.605Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/22/norochcholai-power-plant%e2%80%99s-second-power-generating-unit-reconnected-to-national-grid",
-    "contentHash": "894203d890d692f390cbef68cc9f022ae0bd6a754d1ca588f8b9285ac0503c1c",
-    "headline": "Norochcholai Power Plant 2nd Power Unit Connected",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-23T05:32:09.310Z",
-    "fbPostId": "1278802861974766_122128481679402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-10-23T05:33:04.691Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/22/heavy-rains-flood-colombo-roads-major-traffic-chaos-reported",
-    "contentHash": "651c1e63d95f7ce78269a3c7b38c869011456953b541fff3e0ba9431859ceb01",
-    "headline": "Heavy Rains Flood Colombo Roads, Traffic Reported",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-23T05:32:09.309Z",
-    "fbPostId": "1278802861974766_122128481763402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-10-23T05:33:09.109Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://hirunews.lk/english/495776/450-get-anti-rabies-vaccine-after-consuming-milk-from-suspected-rabid-cow",
-    "contentHash": "0c77297db5edb2a8dabc6bd54c43c611ec0516e5b2bd91c6363288843c42dec8",
-    "headline": "450 get anti-rabies vaccine after consuming milk from suspected rabid cow",
-    "sourceId": "hiru-news-en",
-    "publishedAt": "2026-10-23T10:22:34.826Z",
-    "fbPostId": "1278802861974766_122128514739402039",
-    "category": "Sri Lanka",
-    "score": 78,
-    "addedAt": "2026-10-23T10:23:46.755Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/23/government-eyes-closure-and-merger-of-institutions-in-state-sector-reform",
     "contentHash": "c4482faddd488f9ade266e2a3ff6134b3821e77bb28e3e1fc07f3f60cbf330f7",
     "headline": "Government Eyes Closure and Merger of Institutions",
@@ -2241,6 +2157,30 @@
     "category": "Sri Lanka",
     "score": 85,
     "addedAt": "2026-12-06T14:37:54.547Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/07/sri-lanka-makes-history-with-first-ever-election-to-un-world-food-programme-board",
+    "contentHash": "fff8f591244b3fac8c03192e4ed03228fa1c9e5460b3f76c8edae6005edfdd82",
+    "headline": "Sri Lanka Makes History At WFP",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-07T12:50:48.701Z",
+    "fbPostId": "1278802861974766_122138096019402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-07T12:52:19.187Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/07/sri-lanka-s-lisath-indusara-wins-historic-bronze-at-under-19-junior-lifesaving-world-championships",
+    "contentHash": "dc58aaf9f5c66662bf06a1e8ba883172cc8f825f7b88f74bfcbc1726891c66ca",
+    "headline": "Sri Lanka's Lisath Indusara Wins Historic Bronze",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-07T12:50:48.701Z",
+    "fbPostId": "1278802861974766_122138096085402039",
+    "category": "Sports",
+    "score": 85,
+    "addedAt": "2026-12-07T12:52:24.373Z",
     "isShadow": false
   }
 ]

@@ -1,59 +1,42 @@
 {
-  "runId": "c03c7854",
-  "startedAt": "2026-12-06T23:28:41.775Z",
-  "finishedAt": "2026-12-06T23:29:50.172Z",
+  "runId": "b30e4db7",
+  "startedAt": "2026-12-07T12:50:24.808Z",
+  "finishedAt": "2026-12-07T12:52:24.375Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
+  "afterDedup": 31,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/12/06/anojan-sivarasa-returns-to-sl-saudi-arabia%e2%80%99s-sc-overturns-death-sentence",
-      "headline": "Anojan Sivarasa Returns To Sri Lanka",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/08/20/sri-lanka-is-south-asia%e2%80%99s-most-favored-nation",
       "headline": "Sri Lanka Is South Asia’s Most Favored Nation",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/06/119-foreign-nationals-remanded-over-cybercrime-in-colombo",
-      "headline": "119 Foreign Nationals Remanded Over Cybercrime",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
+      "url": "https://newsfirst.lk/2026/12/07/tourists-keep-coming-remittances-grow-reserves-strengthen-to-7-1-billion",
+      "headline": "Tourists Coming, Remittances Grow, Reserves Strong",
+      "reason": "max-posts-per-run-reached",
+      "score": 81
     },
     {
-      "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
-      "headline": "South Asia Emerges As Rare Coral Recovery Success",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "url": "https://newsfirst.lk/2026/12/07/air-quality-drops-again-across-several-regions",
+      "headline": "Air Quality Drops Again Across Several Regions",
+      "reason": "max-posts-per-run-reached",
       "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/06/five-inmates-escape-from-agunakolapelessa-prison-one-arrested",
-      "headline": "Five Inmates Escape from Agunakolapelessa Prison",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "url": "https://newsfirst.lk/2026/12/07/cid-freezes-buddhika-pathirana-s-assets",
+      "headline": "CID Freezes Buddhika Pathirana's Assets",
+      "reason": "max-posts-per-run-reached",
       "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/06/two-arrested-over-fatal-shooting-in-matara",
-      "headline": "Two Arrested Over Fatal Shooting in Matara",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/06/australia-tour-of-sri-lanka-2026-sri-lanka-names-women-s-squad-for-odi-series-against-australia",
-      "headline": "SL Names Women's Squad for ODI Series Against AUS",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/06/an%e2%80%8b%e2%80%8bojan-sivarasa-returns-to-sri-lanka-today",
-      "headline": "An​​ojan Sivarasa Returns to Sri Lanka Today",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "url": "https://newsfirst.lk/2026/12/07/police-urge-caution-over-firework-use-during-upcoming-festive-season",
+      "headline": "Police Urge Caution Over Firework Use",
+      "reason": "max-posts-per-run-reached",
+      "score": 65
     }
   ],
   "errors": []
