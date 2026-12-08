@@ -1,7 +1,7 @@
 {
-  "runId": "63a224b4",
-  "startedAt": "2026-12-08T14:00:09.250Z",
-  "finishedAt": "2026-12-08T14:01:47.419Z",
+  "runId": "89ff675c",
+  "startedAt": "2026-12-08T19:56:01.515Z",
+  "finishedAt": "2026-12-08T19:58:05.854Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
@@ -20,40 +20,40 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/08/sri-lanka-faces-heavy-rain-strong-winds-and-possible-cyclone",
-      "headline": "Sri Lanka Faces Heavy Rain, Strong Winds",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 88
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/08/army-comes-to-the-rescue-as-heavy-rains-block-roads-for-2026-o-l-candidates",
-      "headline": "Army Comes to Rescue as Heavy Rains Block Roads",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 88
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/08/long-list-of-allegedly-buried-investigations-reopened",
-      "headline": "Long List of Allegedly Buried Inquiries Reoped",
+      "url": "https://newsfirst.lk/2026/12/08/once-in-a-generation-cyclone-dance-extraordinary-twin-cyclones-spinning-below-sri-lanka",
+      "headline": "Extraordinary Twin Cyclones Spinning Below SL",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 85
     },
     {
-      "url": "https://newsfirst.lk/2026/12/08/gmoa-strike-disrupts-hospital-services-across-three-provinces",
-      "headline": "GMOA Strike Disrupts Hospital Services",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
+      "url": "https://newsfirst.lk/2026/12/08/sri-lanka-teams-returns-home-with-historic-carrom-world-title-and-men-s-team-silver",
+      "headline": "SL Teams Returns Home with Historic Carrom Wins",
+      "reason": "category-cap-reached (Sports: 2/2 today)",
+      "score": 83
     },
     {
-      "url": "https://newsfirst.lk/2026/12/08/case-against-rakitha-rajapakshe-and-two-others-to-resume-in-march",
-      "headline": "Case Against Rakitha Rajapakshe to Resume in March",
+      "url": "https://newsfirst.lk/2026/12/08/are-we-supposed-to-die-without-medicine-patients-slam-doctors-strike",
+      "headline": "Patients Slam Doctors' Strike",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 81
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/08/nishantha-wickremesinghe-faces-indictment-as-ciaboc-concludes-probe",
+      "headline": "Nishantha Wickremesinghe Faces Indictment",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/08/kowsalya-narenthiran-to-enter-parliament-as-ramanathan-archchuna%e2%80%99s-replacement",
+      "headline": "Kowsalya Narenthiran To Replace Archchuna’",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/08/major-road-closure-between-padeniya-and-daladagama",
+      "headline": "Major Road Closure Between Padeniya and Daladagama",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
     }
   ],
   "errors": []
