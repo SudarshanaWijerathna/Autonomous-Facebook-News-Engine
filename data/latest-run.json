@@ -1,11 +1,11 @@
 {
-  "runId": "bbf1f417",
-  "startedAt": "2026-12-07T21:14:29.389Z",
-  "finishedAt": "2026-12-07T21:16:32.497Z",
+  "runId": "3a7fa577",
+  "startedAt": "2026-12-07T23:54:53.374Z",
+  "finishedAt": "2026-12-07T23:56:18.403Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 27,
-  "scored": 5,
+  "afterDedup": 26,
+  "scored": 6,
   "selected": 1,
   "published": 1,
   "skipped": [
@@ -35,35 +35,40 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2026/12/07/tourists-keep-coming-remittances-grow-reserves-strengthen-to-7-1-billion",
+      "headline": "Tourists Coming, Remittances Grow, Reserves Strong",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
+      "headline": "South Asia Emerges As Rare Coral Recovery Success",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 78
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/07/cid-freezes-buddhika-pathirana-s-assets",
       "headline": "CID Freezes Buddhika Pathirana's Assets",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
-      "headline": "South Asia Emerges As Rare Coral Recovery Success",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/07/%e2%80%98deegawapiya-is-important-to-me%e2%80%99-sajith-clashes-with-deputy-speaker",
       "headline": "Sajith Clashes With Deputy Speaker On Deegavapiya",
-      "reason": "score-below-threshold (73 < 75)",
-      "score": 73
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/12/07/police-urge-caution-over-firework-use-during-upcoming-festive-season",
       "headline": "Police Urge Caution Over Firework Use",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
-    }
-  ],
-  "errors": [
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
-  ]
+  ],
+  "errors": []
 }
