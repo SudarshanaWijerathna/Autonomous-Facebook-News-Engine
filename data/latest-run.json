@@ -1,7 +1,7 @@
 {
-  "runId": "89ff675c",
-  "startedAt": "2026-12-08T19:56:01.515Z",
-  "finishedAt": "2026-12-08T19:58:05.854Z",
+  "runId": "03ba0574",
+  "startedAt": "2026-12-08T21:59:20.377Z",
+  "finishedAt": "2026-12-08T22:00:35.823Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
@@ -29,29 +29,29 @@
       "url": "https://newsfirst.lk/2026/12/08/sri-lanka-teams-returns-home-with-historic-carrom-world-title-and-men-s-team-silver",
       "headline": "SL Teams Returns Home with Historic Carrom Wins",
       "reason": "category-cap-reached (Sports: 2/2 today)",
-      "score": 83
+      "score": 85
     },
     {
       "url": "https://newsfirst.lk/2026/12/08/are-we-supposed-to-die-without-medicine-patients-slam-doctors-strike",
       "headline": "Patients Slam Doctors' Strike",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 81
+      "score": 85
     },
     {
       "url": "https://newsfirst.lk/2026/12/08/nishantha-wickremesinghe-faces-indictment-as-ciaboc-concludes-probe",
       "headline": "Nishantha Wickremesinghe Faces Indictment",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/08/kowsalya-narenthiran-to-enter-parliament-as-ramanathan-archchuna%e2%80%99s-replacement",
-      "headline": "Kowsalya Narenthiran To Replace Archchuna’",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/08/major-road-closure-between-padeniya-and-daladagama",
       "headline": "Major Road Closure Between Padeniya and Daladagama",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/08/case-against-rakitha-rajapakshe-and-two-others-to-resume-in-march",
+      "headline": "Case Against Rakitha Rajapakshe to Resume in March",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     }
