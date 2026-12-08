@@ -1,24 +1,14 @@
 {
-  "runId": "7fb2b26b",
-  "startedAt": "2026-12-08T05:43:36.134Z",
-  "finishedAt": "2026-12-08T05:45:40.679Z",
+  "runId": "8ca2e201",
+  "startedAt": "2026-12-08T11:26:10.815Z",
+  "finishedAt": "2026-12-08T11:27:19.556Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 24,
+  "afterDedup": 30,
   "scored": 6,
   "selected": 0,
   "published": 0,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/12/08/2026-g-c-e-o-l-examination-begins-today-across-3-519-centres",
-      "headline": "2026 G.C.E. O/L Examination Begins Today",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/07/flood-alert-three-areas-at-risk-as-amban-ganga-water-levels-set-to-rise",
-      "headline": "3 Areas at Risk as Amban Ganga Water Levels Rise",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -30,40 +20,26 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/07/sri-lanka-cricket-elections-expected-within-three-months-under-new-cricket-reforms",
-      "headline": "SLC Elections Expected Within Three Months",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/08/police-activate-emergency-response-measures-as-heavy-rains-continue",
+      "headline": "Police Activate Emergency Response",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 88
     },
     {
-      "url": "https://newsfirst.lk/2026/12/07/sri-lanka-makes-history-with-first-ever-election-to-un-world-food-programme-board",
-      "headline": "Sri Lanka Makes History At WFP",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/08/sri-lanka-faces-heavy-rain-strong-winds-and-possible-cyclone",
+      "headline": "Sri Lanka Faces Heavy Rain, Strong Winds",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 88
     },
     {
-      "url": "https://newsfirst.lk/2026/12/07/sri-lanka-s-lisath-indusara-wins-historic-bronze-at-under-19-junior-lifesaving-world-championships",
-      "headline": "Sri Lanka's Lisath Indusara Wins Historic Bronze",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/08/retired-navy-officer-arrested-over-2010-abduction-and-murder",
+      "headline": "Retired Navy Officer Arrested Over 2010 Abduction",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/12/07/sri-lanka-braces-for-rough-seas-and-strong-winds-as-weather-system-moves-closer",
-      "headline": "Sri Lanka Braces for Rough Seas and Strong Winds",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/08/minister-and-archaeology-officials-to-inspect-deegavapi-stupa-following-partial-collapse",
-      "headline": "Officials to Inspect Deegavapi Stupa",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/07/president-appoints-new-acting-president-of-court-of-appeal",
-      "headline": "President Appoints New Acting Appeal Court Chief",
-      "reason": "score-below-threshold (73 < 75)",
-      "score": 73
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/07/%e2%80%98deegawapiya-is-important-to-me%e2%80%99-sajith-clashes-with-deputy-speaker",
-      "headline": "Sajith Clashes With Deputy Speaker On Deegavapiya",
+      "url": "https://newsfirst.lk/2026/12/08/two-bodies-found-with-cut-injuries-in-separate-ambalangoda-incidents",
+      "headline": "Two Bodies Found With Cut Injuries",
       "reason": "score-below-threshold (73 < 75)",
       "score": 73
     },
@@ -74,16 +50,10 @@
       "score": 62
     },
     {
-      "url": "https://hirunews.lk/english/505715/china-set-to-become-third-largest-country-holder-of-official-gold-reserves",
-      "headline": "China set to become third-largest country holder of official gold reserves",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://hirunews.lk/english/505630/norways-towering-queen-of-the-forest-comes-to-london-for-christmas",
-      "headline": "Norway’s towering ‘queen of the forest’ comes to London for Christmas",
-      "reason": "score-below-threshold (42 < 75)",
-      "score": 42
+      "url": "https://newsfirst.lk/2026/12/08/special-commemorative-stamp-to-mark-state-mortgage-bank%e2%80%99s-95th-anniversary",
+      "headline": "Commemorative Stamp to Mark State Mortgage Bank",
+      "reason": "score-below-threshold (48 < 75)",
+      "score": 48
     }
   ],
   "errors": []
