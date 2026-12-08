@@ -1,17 +1,22 @@
 {
-  "runId": "3a7fa577",
-  "startedAt": "2026-12-07T23:54:53.374Z",
-  "finishedAt": "2026-12-07T23:56:18.403Z",
+  "runId": "bf3daa12",
+  "startedAt": "2026-12-08T02:46:18.886Z",
+  "finishedAt": "2026-12-08T02:48:06.697Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 26,
-  "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "afterDedup": 27,
+  "scored": 4,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
-      "url": "https://newsfirst.lk/2026/12/07/sri-lanka-makes-history-with-first-ever-election-to-un-world-food-programme-board",
-      "headline": "Sri Lanka Makes History At WFP",
+      "url": "https://newsfirst.lk/2026/12/07/sri-lanka-cricket-elections-expected-within-three-months-under-new-cricket-reforms",
+      "headline": "SLC Elections Expected Within Three Months",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/08/20/sri-lanka-is-south-asia%e2%80%99s-most-favored-nation",
+      "headline": "Sri Lanka Is South Asia’s Most Favored Nation",
       "reason": "exact-duplicate-in-memory"
     },
     {
@@ -25,50 +30,33 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/08/20/sri-lanka-is-south-asia%e2%80%99s-most-favored-nation",
-      "headline": "Sri Lanka Is South Asia’s Most Favored Nation",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/07/air-quality-drops-again-across-several-regions",
       "headline": "Air Quality Drops Again Across Several Regions",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/07/tourists-keep-coming-remittances-grow-reserves-strengthen-to-7-1-billion",
-      "headline": "Tourists Coming, Remittances Grow, Reserves Strong",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/07/sri-lanka-s-sacred-deegawapiya-stupa-damaged-after-torrential-rain-archaeology-officials-rush-to-investigate",
+      "headline": "Sacred Deegawapiya Stupa Damaged After Rainfall",
+      "reason": "max-posts-per-run-reached",
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/07/cid-freezes-buddhika-pathirana-s-assets",
-      "headline": "CID Freezes Buddhika Pathirana's Assets",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/07/%e2%80%98deegawapiya-is-important-to-me%e2%80%99-sajith-clashes-with-deputy-speaker",
-      "headline": "Sajith Clashes With Deputy Speaker On Deegavapiya",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/07/police-urge-caution-over-firework-use-during-upcoming-festive-season",
-      "headline": "Police Urge Caution Over Firework Use",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "max-posts-per-run-reached",
+      "score": 74
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/07/president-appoints-new-acting-president-of-court-of-appeal",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }

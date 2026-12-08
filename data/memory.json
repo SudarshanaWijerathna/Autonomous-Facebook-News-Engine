@@ -2230,5 +2230,29 @@
     "score": 75,
     "addedAt": "2026-12-07T23:56:18.402Z",
     "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/07/sanga-opens-up-on-sri-lanka-s-world-cup-plans",
+    "contentHash": "9f0dad31acd3cbc171a528c0cf4bc4feded85d84dccb0d8ebb46bd07d61cb63f",
+    "headline": "Sanga Opens Up on Sri Lanka's World Cup Plans",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-08T02:46:48.150Z",
+    "fbPostId": "1278802861974766_122138179749402039",
+    "category": "Sports",
+    "score": 81,
+    "addedAt": "2026-12-08T02:48:01.253Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/07/flood-alert-three-areas-at-risk-as-amban-ganga-water-levels-set-to-rise",
+    "contentHash": "b6debdc31b59e1bfd5882177d008ca6aacd6f34c8eebc6a3a093a935c72a0f66",
+    "headline": "3 Areas at Risk as Amban Ganga Water Levels Rise",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-08T02:46:48.150Z",
+    "fbPostId": "1278802861974766_122138179815402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-08T02:48:06.695Z",
+    "isShadow": false
   }
 ]
