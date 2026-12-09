@@ -1,13 +1,13 @@
 {
-  "runId": "f4dcf318",
-  "startedAt": "2026-12-09T02:48:12.181Z",
-  "finishedAt": "2026-12-09T02:49:32.788Z",
+  "runId": "a5f0562d",
+  "startedAt": "2026-12-09T12:07:15.317Z",
+  "finishedAt": "2026-12-09T12:08:48.447Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 29,
+  "afterDedup": 30,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,33 +20,34 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/08/important-notice-for-o-l-students-exams-scheduled-for-december-9-and-10-postponed",
-      "headline": "O/L Exams Scheduled for December 9 & 10 Postponed",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/08/41-major-reservoirs-spill-public-urged-to-remain-vigilant",
-      "headline": "41 Major Reservoirs Spill Across Sri Lanka",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/09/former-sri-lanka-navy-commander-admiral-piyal-de-silva-passes-away",
+      "headline": "Former Navy Commander Admiral Piyal De Silva Dies",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 85
     },
     {
-      "url": "https://newsfirst.lk/2026/12/08/sri-lanka-teams-returns-home-with-historic-carrom-world-title-and-men-s-team-silver",
-      "headline": "SL Teams Returns Home with Historic Carrom Wins",
-      "reason": "max-posts-per-run-reached",
-      "score": 82
+      "url": "https://newsfirst.lk/2026/12/09/former-sri-lankan-minister-felix-perera-dies-at-81",
+      "headline": "Former Sri Lankan Minister Felix Perera Dies at 81",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/08/are-we-supposed-to-die-without-medicine-patients-slam-doctors-strike",
-      "headline": "Patients Slam Doctors' Strike",
-      "reason": "max-posts-per-run-reached",
-      "score": 81
+      "url": "https://newsfirst.lk/2026/12/09/family-dispute-turns-deadly-23-year-old-woman-murdered-in-meegahatenna",
+      "headline": "23-Year-Old Woman Murdered in Meegahatenna",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/o-l-examination-papers-secure-despite-postponement-examinations-department-assures",
-      "headline": "O/L Examination Papers Secured",
-      "reason": "max-posts-per-run-reached",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/12/09/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks",
+      "headline": "Australia latest victim in AI-fuelled hacks",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/09/houthi-projectile-hits-riyadh-s-kingdom-tower-injuring-at-least-13-saudi-officials-say",
+      "headline": "Houthi projectile hits Riyadh's Kingdom Tower",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
