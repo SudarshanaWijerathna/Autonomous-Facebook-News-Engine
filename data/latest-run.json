@@ -1,13 +1,13 @@
 {
-  "runId": "a5f0562d",
-  "startedAt": "2026-12-09T12:07:15.317Z",
-  "finishedAt": "2026-12-09T12:08:48.447Z",
+  "runId": "271ec7cd",
+  "startedAt": "2026-12-09T16:03:43.431Z",
+  "finishedAt": "2026-12-09T16:06:50.545Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
-  "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "scored": 4,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,35 +20,40 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/former-sri-lanka-navy-commander-admiral-piyal-de-silva-passes-away",
-      "headline": "Former Navy Commander Admiral Piyal De Silva Dies",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/09/former-sri-lankan-minister-felix-perera-dies-at-81",
-      "headline": "Former Sri Lankan Minister Felix Perera Dies at 81",
+      "url": "https://newsfirst.lk/2026/12/09/ranil-wickremesinghe-s-case-to-be-taken-up-on-january-6",
+      "headline": "Ranil Wickremesinghe's Case to Be Taken Up on 6Jan",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/family-dispute-turns-deadly-23-year-old-woman-murdered-in-meegahatenna",
-      "headline": "23-Year-Old Woman Murdered in Meegahatenna",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/09/know-about-a-bribery-case-here-s-how-to-report-it-online",
+      "headline": "A Bribery Case? Here's How to Report It Online",
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
       "url": "https://newsfirst.lk/2026/12/09/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks",
       "headline": "Australia latest victim in AI-fuelled hacks",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "score-below-threshold (63 < 75)",
+      "score": 63
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/houthi-projectile-hits-riyadh-s-kingdom-tower-injuring-at-least-13-saudi-officials-say",
-      "headline": "Houthi projectile hits Riyadh's Kingdom Tower",
+      "url": "https://newsfirst.lk/2026/12/09/japan-s-two-largest-airlines-report-malfunctions-at-airports-causing-dozens-of-cancellations",
+      "headline": "Japan's Two Largest Airlines Report Malfunctions",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/09/former-sri-lankan-minister-felix-perera-dies-at-81",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/09/sri-lanka-floods-tourists-urged-to-call-free-1912-hotline-for-emergency-assistance",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
