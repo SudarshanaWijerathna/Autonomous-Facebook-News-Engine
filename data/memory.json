@@ -2254,5 +2254,29 @@
     "score": 85,
     "addedAt": "2026-12-09T01:23:05.268Z",
     "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/08/mahaweli-river-water-levels-rise-rapidly-major-flood-risk-within-48-hours",
+    "contentHash": "d70d0f93069deb04176ff931e94093b9749a99048dd64f64194c3abbb4350c5a",
+    "headline": "Mahaweli River Water Levels Rise Rapidly",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-09T02:48:38.442Z",
+    "fbPostId": "1278802861974766_122138350563402039",
+    "category": "Sri Lanka",
+    "score": 88,
+    "addedAt": "2026-12-09T02:49:27.604Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/08/cyclonic-storm-%e2%80%98kaani%e2%80%99-forms-south-of-sri-lanka-expected-to-intensify-further",
+    "contentHash": "5e2e8771a6c3c81e8321e0c95d73369c7ec088a5bdb99988d0a67961f82b33e9",
+    "headline": "Cyclone 'Kaani’ Forms South of Sri Lanka",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-09T02:48:38.441Z",
+    "fbPostId": "1278802861974766_122138350623402039",
+    "category": "Breaking",
+    "score": 88,
+    "addedAt": "2026-12-09T02:49:32.787Z",
+    "isShadow": false
   }
 ]
