@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/23/government-eyes-closure-and-merger-of-institutions-in-state-sector-reform",
-    "contentHash": "c4482faddd488f9ade266e2a3ff6134b3821e77bb28e3e1fc07f3f60cbf330f7",
-    "headline": "Government Eyes Closure and Merger of Institutions",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-24T05:10:57.028Z",
-    "fbPostId": "1278802861974766_122128655667402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-24T05:12:03.687Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/23/grades-2-and-6-next-in-sri-lanka%e2%80%99s-education-revolution",
-    "contentHash": "215ffb53971d83d40c6a493879021ff6525d5617a6334e60e72ed1a94bcf36dd",
-    "headline": "Gr. 2, 6 Next in Sri Lanka’s Education Revolution",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-24T05:10:57.029Z",
-    "fbPostId": "1278802861974766_122128655769402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-10-24T05:12:12.254Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/24/low-pressure-system-in-bay-of-bengal-likely-to-develop-into-depression-today-met-department-warns",
-    "contentHash": "ec9c7a30791a0ab4d3f5082441fa2ff114a431e0de503f1f7aa6cf150fd3d666",
-    "headline": "Low-Pressure System to Develop into Depression",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-24T09:43:30.741Z",
-    "fbPostId": "1278802861974766_122128681011402039",
-    "category": "Sri Lanka",
-    "score": 81,
-    "addedAt": "2026-10-24T09:44:39.876Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://hirunews.lk/english/496018/the-hidden-40-per-barrel-cost-driving-oil-prices-higher",
-    "contentHash": "e7a5e2becfb8affc6323c40698ca234d4cd27e170fa8da1b705dcb88ece0d3b3",
-    "headline": "The hidden $40-per-barrel cost driving oil prices higher",
-    "sourceId": "hiru-news-en",
-    "publishedAt": "2026-10-24T12:22:33.850Z",
-    "fbPostId": "1278802861974766_122128698243402039",
-    "category": "Business",
-    "score": 76,
-    "addedAt": "2026-10-24T12:23:59.590Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/24/over-475kg-of-ice-and-heroin-seized-off-matara-coast",
     "contentHash": "7364dc936ecfe4795427794cd2c3b62565d83756081b5549be5d7bde7d6bfccc",
     "headline": "Over 475kg of ICE and Heroin Seized",
@@ -2277,6 +2229,30 @@
     "category": "Sri Lanka",
     "score": 76,
     "addedAt": "2026-12-08T04:33:07.097Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/08/important-notice-for-o-l-students-exams-scheduled-for-december-9-and-10-postponed",
+    "contentHash": "3bf4dfd5c277673b548bdea4095b58e1d5a8718b552295717573724778d4491f",
+    "headline": "O/L Exams Scheduled for December 9 & 10 Postponed",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-09T01:22:08.330Z",
+    "fbPostId": "1278802861974766_122138340777402039",
+    "category": "Breaking",
+    "score": 93,
+    "addedAt": "2026-12-09T01:23:00.163Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/08/once-in-a-generation-cyclone-dance-extraordinary-twin-cyclones-spinning-below-sri-lanka",
+    "contentHash": "a39f17c49f3e2ae78a8e8afc7a080afcd07665bb46dde4a075456b3d4555afe3",
+    "headline": "Extraordinary Twin Cyclones Spinning Below SL",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-09T01:22:08.332Z",
+    "fbPostId": "1278802861974766_122138340861402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-09T01:23:05.268Z",
     "isShadow": false
   }
 ]

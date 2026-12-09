@@ -1,13 +1,13 @@
 {
-  "runId": "83386b11",
-  "startedAt": "2026-12-08T23:54:17.763Z",
-  "finishedAt": "2026-12-08T23:55:32.857Z",
+  "runId": "759d3935",
+  "startedAt": "2026-12-09T01:21:42.052Z",
+  "finishedAt": "2026-12-09T01:23:05.270Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,39 +20,27 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/08/once-in-a-generation-cyclone-dance-extraordinary-twin-cyclones-spinning-below-sri-lanka",
-      "headline": "Extraordinary Twin Cyclones Spinning Below SL",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/08/important-notice-for-o-l-students-exams-scheduled-for-december-9-and-10-postponed",
-      "headline": "O/L Exams Scheduled for December 9 & 10 Postponed",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/08/are-we-supposed-to-die-without-medicine-patients-slam-doctors-strike",
       "headline": "Patients Slam Doctors' Strike",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 81
+      "reason": "max-posts-per-run-reached",
+      "score": 82
     },
     {
       "url": "https://newsfirst.lk/2026/12/08/nishantha-wickremesinghe-faces-indictment-as-ciaboc-concludes-probe",
       "headline": "Nishantha Wickremesinghe Faces Indictment",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/08/major-road-closure-between-padeniya-and-daladagama",
-      "headline": "Major Road Closure Between Padeniya and Daladagama",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "max-posts-per-run-reached",
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/08/case-against-rakitha-rajapakshe-and-two-others-to-resume-in-march",
       "headline": "Case Against Rakitha Rajapakshe to Resume in March",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/08/major-road-closure-between-padeniya-and-daladagama",
+      "headline": "Major Road Closure Between Padeniya and Daladagama",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],
