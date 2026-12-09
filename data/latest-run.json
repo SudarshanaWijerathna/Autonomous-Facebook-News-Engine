@@ -1,7 +1,7 @@
 {
-  "runId": "03ba0574",
-  "startedAt": "2026-12-08T21:59:20.377Z",
-  "finishedAt": "2026-12-08T22:00:35.823Z",
+  "runId": "83386b11",
+  "startedAt": "2026-12-08T23:54:17.763Z",
+  "finishedAt": "2026-12-08T23:55:32.857Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
@@ -26,16 +26,16 @@
       "score": 85
     },
     {
-      "url": "https://newsfirst.lk/2026/12/08/sri-lanka-teams-returns-home-with-historic-carrom-world-title-and-men-s-team-silver",
-      "headline": "SL Teams Returns Home with Historic Carrom Wins",
-      "reason": "category-cap-reached (Sports: 2/2 today)",
+      "url": "https://newsfirst.lk/2026/12/08/important-notice-for-o-l-students-exams-scheduled-for-december-9-and-10-postponed",
+      "headline": "O/L Exams Scheduled for December 9 & 10 Postponed",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 85
     },
     {
       "url": "https://newsfirst.lk/2026/12/08/are-we-supposed-to-die-without-medicine-patients-slam-doctors-strike",
       "headline": "Patients Slam Doctors' Strike",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
+      "score": 81
     },
     {
       "url": "https://newsfirst.lk/2026/12/08/nishantha-wickremesinghe-faces-indictment-as-ciaboc-concludes-probe",
@@ -46,14 +46,14 @@
     {
       "url": "https://newsfirst.lk/2026/12/08/major-road-closure-between-padeniya-and-daladagama",
       "headline": "Major Road Closure Between Padeniya and Daladagama",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/08/case-against-rakitha-rajapakshe-and-two-others-to-resume-in-march",
       "headline": "Case Against Rakitha Rajapakshe to Resume in March",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
