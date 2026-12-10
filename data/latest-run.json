@@ -1,10 +1,10 @@
 {
-  "runId": "ba44fda0",
-  "startedAt": "2026-12-10T03:55:27.300Z",
-  "finishedAt": "2026-12-10T03:56:42.154Z",
+  "runId": "4d1a26d2",
+  "startedAt": "2026-12-10T05:50:45.694Z",
+  "finishedAt": "2026-12-10T05:52:08.027Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 29,
+  "afterDedup": 30,
   "scored": 6,
   "selected": 1,
   "published": 1,
@@ -20,33 +20,28 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/former-sri-lankan-minister-felix-perera-dies-at-81",
-      "headline": "Former Sri Lankan Minister Felix Perera Dies at 81",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/09/former-sri-lanka-navy-commander-admiral-piyal-de-silva-passes-away",
       "headline": "Former Navy Commander Admiral Piyal De Silva Dies",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 81
+      "score": 85
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/09/akd-compares-sri-lanka-s-corruption-to-a-deadly-hydra-monster",
+      "headline": "AKD Compares Sri Lanka's Corruption to Hydra",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 78
     },
     {
       "url": "https://newsfirst.lk/2026/12/09/ranil-wickremesinghe-s-case-to-be-taken-up-on-january-6",
       "headline": "Ranil Wickremesinghe's Case to Be Taken Up on 6Jan",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/09/mystery-vessel-found-washed-ashore-in-vakarai-no-crew-on-board",
       "headline": "Mystery Vessel Found Washed Ashore in Vakarai",
       "reason": "score-below-threshold (72 < 75)",
       "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/09/iran-in-public-shutdown-over-flu-outbreak-and-gas-shortages",
-      "headline": "Iran in Public Shutdown Over Flu Outbreak",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
