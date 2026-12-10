@@ -1,10 +1,10 @@
 {
-  "runId": "f2d35717",
-  "startedAt": "2026-12-10T07:00:12.046Z",
-  "finishedAt": "2026-12-10T07:01:22.561Z",
+  "runId": "aba05c9e",
+  "startedAt": "2026-12-10T14:54:31.246Z",
+  "finishedAt": "2026-12-10T14:56:18.189Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
+  "afterDedup": 30,
   "scored": 5,
   "selected": 0,
   "published": 0,
@@ -20,38 +20,28 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/apparel-industry-under-threat-joint-oppo-warns-of-job-losses-and-international-pressure",
-      "headline": "Apparel Industry Under Threat?",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/09/your-number-stays-even-if-your-network-changes-here-s-how-it-s-going-to-work",
-      "headline": "Change Your Network, Not Your Number",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/09/akd-compares-sri-lanka-s-corruption-to-a-deadly-hydra-monster",
-      "headline": "AKD Compares Sri Lanka's Corruption to Hydra",
+      "url": "https://newsfirst.lk/2026/12/10/sri-lanka-signs-digital-id-deal-with-india-s-infosys-to-cover-17-5-million-citizens",
+      "headline": "Sri Lanka Signs Digital ID with India's Infosys",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 82
+      "score": 88
     },
     {
-      "url": "https://newsfirst.lk/2026/12/10/water-seepage-identified-as-cause-of-deegavapi-stupa-collapse",
-      "headline": "Water Seepage Caused Deegavapi Stupa Collapse",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/12/10/us-trains-sri-lankan-officials-to-crack-down-on-drug-smuggling-through-colombo-port",
+      "headline": "US Trains SL Officials to Crack Down on Drugs",
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/dian-gomes-re-elected-to-iba-board-for-third-consecutive-term",
-      "headline": "Dian Gomes Re-Elected to IBA Board",
+      "url": "https://newsfirst.lk/2026/12/10/brother-arrested-after-46-year-old-man-beaten-to-death-in-sri-lanka-village",
+      "headline": "Brother Arrested Over Man’s Fatal Assault",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/10/kerosene-leaks-from-tourist-boats-threaten-madu-river-ecosystem",
-      "headline": "Tourist Boats Threaten Madu River Ecosystem",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/10/air-force-officer-receives-prestigious-cism-knight-medal-for-global-sports-contributions",
+      "headline": "Air Force Officer Receives CISM Knight Medal",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
@@ -62,7 +52,7 @@
   ],
   "errors": [
     {
-      "url": "https://newsfirst.lk/2026/12/10/heavy-rains-to-ease-as-cyclone-kaani-moves-away-from-sri-lanka",
+      "url": "https://newsfirst.lk/2026/12/10/water-seepage-identified-as-cause-of-deegavapi-stupa-collapse",
       "stage": "score",
       "message": "Gemini scoring failed after retries"
     }
