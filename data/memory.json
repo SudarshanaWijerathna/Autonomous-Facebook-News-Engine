@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/25/sri-lanka-welcomes-over-1-8m-tourists-as-revenue-hits-2-24-billion-through-september",
-    "contentHash": "c08f0eae808c75973db9995afc07cb95cda513e9e5a228b11a937d4aedef4052",
-    "headline": "SL Tourism Hits 1.8M Arrivals, $2.24B Revenue",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-25T18:30:55.904Z",
-    "fbPostId": "1278802861974766_122129144301402039",
-    "category": "Business",
-    "score": 85,
-    "addedAt": "2026-10-25T18:31:55.963Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/25/sri-lanka%e2%80%99s-tavi-samaraweera-wins-fifth-world-youth-gold-medal-of-2026-in-italy",
-    "contentHash": "cee502f5d3b04fd1d05354ee125d43c3bf278cc05a5b06429f027c044a68750f",
-    "headline": "Sri Lanka’s Samaraweera Wins 5th 2026 Youth Gold",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-25T18:30:55.904Z",
-    "fbPostId": "1278802861974766_122129144385402039",
-    "category": "Sports",
-    "score": 85,
-    "addedAt": "2026-10-25T18:32:01.499Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/26/deep-depression-formed-in-bay-of-bengal-rainfall-above-100mm-forecast-across-several-areas",
     "contentHash": "40206a08ff1034728341dd0f2897de7e0004ae5a0946bf49c4858fd4d1f0b036",
     "headline": "Deep Depression Formed in Bay of Bengal",
@@ -2253,6 +2229,30 @@
     "category": "Sri Lanka",
     "score": 88,
     "addedAt": "2026-12-09T12:08:48.446Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/09/sri-lanka-floods-tourists-urged-to-call-free-1912-hotline-for-emergency-assistance",
+    "contentHash": "70a390f174ed29153ff4e736a9f8f7beb4d4cff9ae66bf5a3cbeee74855793b9",
+    "headline": "Tourists Urged to Call Free 1912 Hotline for Help",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-10T01:00:05.604Z",
+    "fbPostId": "1278802861974766_122138512281402039",
+    "category": "Sri Lanka",
+    "score": 88,
+    "addedAt": "2026-12-10T01:01:00.677Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/09/former-sri-lankan-minister-felix-perera-dies-at-81",
+    "contentHash": "4170c0f99f75dd1d429bf76ba1697491d561a611f312b169f4d9798bc83e7105",
+    "headline": "Former Sri Lankan Minister Felix Perera Dies at 81",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-10T01:00:05.604Z",
+    "fbPostId": "1278802861974766_122138512341402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-10T01:01:06.073Z",
     "isShadow": false
   }
 ]
