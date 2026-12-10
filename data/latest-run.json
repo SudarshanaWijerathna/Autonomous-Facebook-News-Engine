@@ -1,13 +1,13 @@
 {
-  "runId": "4d1a26d2",
-  "startedAt": "2026-12-10T05:50:45.694Z",
-  "finishedAt": "2026-12-10T05:52:08.027Z",
+  "runId": "f2d35717",
+  "startedAt": "2026-12-10T07:00:12.046Z",
+  "finishedAt": "2026-12-10T07:01:22.561Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
-  "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "afterDedup": 28,
+  "scored": 5,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,28 +20,38 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/former-sri-lanka-navy-commander-admiral-piyal-de-silva-passes-away",
-      "headline": "Former Navy Commander Admiral Piyal De Silva Dies",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
+      "url": "https://newsfirst.lk/2026/12/09/apparel-industry-under-threat-joint-oppo-warns-of-job-losses-and-international-pressure",
+      "headline": "Apparel Industry Under Threat?",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/09/your-number-stays-even-if-your-network-changes-here-s-how-it-s-going-to-work",
+      "headline": "Change Your Network, Not Your Number",
+      "reason": "exact-duplicate-in-memory"
     },
     {
       "url": "https://newsfirst.lk/2026/12/09/akd-compares-sri-lanka-s-corruption-to-a-deadly-hydra-monster",
       "headline": "AKD Compares Sri Lanka's Corruption to Hydra",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
+      "score": 82
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/ranil-wickremesinghe-s-case-to-be-taken-up-on-january-6",
-      "headline": "Ranil Wickremesinghe's Case to Be Taken Up on 6Jan",
+      "url": "https://newsfirst.lk/2026/12/10/water-seepage-identified-as-cause-of-deegavapi-stupa-collapse",
+      "headline": "Water Seepage Caused Deegavapi Stupa Collapse",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/12/09/mystery-vessel-found-washed-ashore-in-vakarai-no-crew-on-board",
-      "headline": "Mystery Vessel Found Washed Ashore in Vakarai",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
+      "url": "https://newsfirst.lk/2026/12/09/dian-gomes-re-elected-to-iba-board-for-third-consecutive-term",
+      "headline": "Dian Gomes Re-Elected to IBA Board",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/10/kerosene-leaks-from-tourist-boats-threaten-madu-river-ecosystem",
+      "headline": "Tourist Boats Threaten Madu River Ecosystem",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
@@ -50,5 +60,11 @@
       "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/10/heavy-rains-to-ease-as-cyclone-kaani-moves-away-from-sri-lanka",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
