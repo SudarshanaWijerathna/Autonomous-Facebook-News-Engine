@@ -1,10 +1,10 @@
 {
-  "runId": "d996bde3",
-  "startedAt": "2026-12-11T06:23:15.261Z",
-  "finishedAt": "2026-12-11T06:24:23.883Z",
+  "runId": "fce86fc8",
+  "startedAt": "2026-12-11T07:42:44.237Z",
+  "finishedAt": "2026-12-11T07:43:57.167Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
+  "afterDedup": 29,
   "scored": 6,
   "selected": 0,
   "published": 0,
@@ -25,19 +25,14 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/10/o-l-examinations-to-resume-tomorrow-after-two-day-weather-related-suspension",
-      "headline": "O/L Exams Resume Tomorrow After Weather Suspension",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/10/can-court-keep-namal-behind-bars-defense-prosecution-clash-in-court",
       "headline": "Can the Court Keep Namal Rajapaksa Behind Bars?",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 85
     },
     {
-      "url": "https://newsfirst.lk/2026/12/11/g-c-e-o-l-examination-resumes-today-after-two-day-suspension",
-      "headline": "G.C.E. O/L Examination Resumes Today",
+      "url": "https://newsfirst.lk/2026/12/10/no-certificates-yet-second-place-stunning-testimony-in-yoshitha-s-navy-recruitment-case",
+      "headline": "No Certificates, Yet Second Place For Yoshitha!",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 76
     },
@@ -48,16 +43,16 @@
       "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/11/lidar-technology-for-future-development-work-at-deegavapi-stupa",
-      "headline": "LiDAR Tech for Deegavapi Stupa",
-      "reason": "score-below-threshold (63 < 75)",
-      "score": 63
+      "url": "https://newsfirst.lk/2026/12/11/sri-lankan-nationals-in-maldives-moved-to-safety-amid-cyclone-kaani",
+      "headline": "Sri Lankan Nationals in Maldives Moved to Safety",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
-      "url": "https://newsfirst.lk/2026/12/10/sri-lanka-and-indonesia-renew-search-and-rescue-pact",
-      "headline": "Sri Lanka, Indonesia Renew Search and Rescue Pact",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "url": "https://newsfirst.lk/2026/12/11/sri-lanka-plans-to-bring-eight-more-passenger-drones-next-year",
+      "headline": "SL Plans to Bring Eight More Passenger Drones",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
