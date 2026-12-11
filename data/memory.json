@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/27/red-notice-suspect-in-triple-murder-case-brought-back-to-sri-lanka",
-    "contentHash": "9142e7f3467653374591fab94ccd762b205c398b04ef608d37641bb72dad2e69",
-    "headline": "'Achini' Brought Back to SL Over Triple Murder",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-27T05:47:09.979Z",
-    "fbPostId": "1278802861974766_122129651637402039",
-    "category": "Sri Lanka",
-    "score": 81,
-    "addedAt": "2026-10-27T05:48:05.678Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/26/sri-lanka-earns-us-13-6-bn-in-exports-in-just-nine-months",
-    "contentHash": "dbef4f8280ce33e7838d610a72c47ecfc43b08d1092f93ecf6ed25a1218b7fa5",
-    "headline": "Sri Lanka Earns US$13.6 Bn in Exports in 9 Months",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-27T05:47:09.980Z",
-    "fbPostId": "1278802861974766_122129651721402039",
-    "category": "Business",
-    "score": 78,
-    "addedAt": "2026-10-27T05:48:11.028Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/27/thousands-impacted-as-heavy-rains-batter-12-districts-across-sri-lanka",
-    "contentHash": "6181f5b36020c47837c3d1f6d37e7fdcf7d364d2935e08060e2099f7fb9ab9ec",
-    "headline": "Thousands Impacted As Heavy Rains Batter Sri Lanka",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-27T08:44:39.888Z",
-    "fbPostId": "1278802861974766_122129672349402039",
-    "category": "Sri Lanka",
-    "score": 90,
-    "addedAt": "2026-10-27T08:45:39.313Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/27/namal-rajapaksa-produced-before-hulftsdorp-magistrate%e2%80%99s-court",
-    "contentHash": "4b86325b4477e2a522b151cd90f3e685722606740559e22e76501c898a6e892a",
-    "headline": "Namal Rajapaksa Produced Before Court",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-27T08:44:39.888Z",
-    "fbPostId": "1278802861974766_122129672427402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-27T08:45:43.897Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/27/sri-lanka%e2%80%99s-bowlers-bundle-pakistan-out-for-110",
-    "contentHash": "7880b9f8347a0392e015d707fb44d591af2cc0fdd39e83b0df10e47334993d4b",
-    "headline": "Sri Lanka’s Bowlers Bundle Pakistan Out For 110",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-27T13:50:46.404Z",
-    "fbPostId": "1278802861974766_122129711709402039",
-    "category": "Sports",
-    "score": 85,
-    "addedAt": "2026-10-27T13:51:44.088Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/27/madushanka-wrecks-pakistan-kamindu-finishes-the-job",
     "contentHash": "a7409e0bbea3686e2b93d81d297cbdf22347022410db38410418f1ef484e1959",
     "headline": "Sri Lanka Crush Pakistan By 8 Wickets",
@@ -2277,6 +2217,18 @@
     "category": "Sri Lanka",
     "score": 84,
     "addedAt": "2026-12-11T03:41:46.144Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/11/asia-rugby-u19-men%e2%80%99s-championship-kicks-off-in-colombo-today",
+    "contentHash": "bd039e379bd67f48fd89b340af6915b25ed9559156bae819d976cbb50ac56e08",
+    "headline": "U19 Asia Rugby Championship Begins Today",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-11T15:55:21.040Z",
+    "fbPostId": "1278802861974766_122138761959402039",
+    "category": "Sports",
+    "score": 75,
+    "addedAt": "2026-12-11T15:56:41.958Z",
     "isShadow": false
   }
 ]
