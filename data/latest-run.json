@@ -1,13 +1,13 @@
 {
-  "runId": "c176a9cb",
-  "startedAt": "2026-12-12T17:50:03.251Z",
-  "finishedAt": "2026-12-12T17:51:08.770Z",
+  "runId": "691a21b3",
+  "startedAt": "2026-12-12T20:56:44.479Z",
+  "finishedAt": "2026-12-12T20:58:00.330Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,22 +20,16 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/12/government-plans-6-000-jobs-to-support-drug-rehabilitation-efforts",
-      "headline": "6,000 Jobs for Rehabilitated Drug Users",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/12/drug-haul-worth-rs-280-mn-seized-at-katunayake-airport",
       "headline": "Rs. 280 Mn Drug Haul Seized at BIA",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
+      "score": 78
     },
     {
       "url": "https://newsfirst.lk/2026/12/12/rainfall-expected-in-central-uva-and-eastern-provinces-met-dep",
       "headline": "Rainfall Expected in Several parts of SL",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
       "url": "https://newsfirst.lk/2026/12/12/trade-ministry-expenditure-head-passed-in-parliament",
@@ -44,8 +38,8 @@
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/12/man-dies-after-falling-into-sea-at-port-city",
-      "headline": "Man Dies After Falling Into Sea at Port City",
+      "url": "https://newsfirst.lk/2026/12/12/microfinance-and-credit-regulatory-authority-act-to-be-ammended-in-2027",
+      "headline": "Microfinance Act to be ammended in 2027",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
