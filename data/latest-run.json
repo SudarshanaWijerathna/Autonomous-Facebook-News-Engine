@@ -1,11 +1,11 @@
 {
-  "runId": "49fb5105",
-  "startedAt": "2026-12-12T07:46:12.958Z",
-  "finishedAt": "2026-12-12T07:47:27.989Z",
+  "runId": "edea20c0",
+  "startedAt": "2026-12-12T08:52:20.907Z",
+  "finishedAt": "2026-12-12T08:53:30.102Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 28,
-  "scored": 5,
+  "scored": 6,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -42,29 +42,29 @@
       "score": 76
     },
     {
+      "url": "https://newsfirst.lk/2026/12/12/government-plans-6-000-jobs-to-support-drug-rehabilitation-efforts",
+      "headline": "6,000 Jobs for Rehabilitated Drug Users",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/11/president-inspects-restoration-work-of-historic-deeghavapi-stupa",
       "headline": "President Inspects Deeghavapi Restoration",
       "reason": "score-below-threshold (65 < 75)",
       "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "url": "https://newsfirst.lk/2026/12/12/trade-ministry-expenditure-head-passed-in-parliament",
+      "headline": "Trade Ministry Expenditure Head Passed",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/12/man-dies-after-falling-into-sea-at-port-city",
-      "headline": "Man Dies After Falling Into Sea at Port City",
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/12/trade-ministry-expenditure-head-passed-in-parliament",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
