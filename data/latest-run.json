@@ -1,10 +1,10 @@
 {
-  "runId": "209e5526",
-  "startedAt": "2026-12-12T15:10:14.398Z",
-  "finishedAt": "2026-12-12T15:11:26.702Z",
+  "runId": "c176a9cb",
+  "startedAt": "2026-12-12T17:50:03.251Z",
+  "finishedAt": "2026-12-12T17:51:08.770Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
+  "afterDedup": 30,
   "scored": 6,
   "selected": 0,
   "published": 0,
@@ -20,38 +20,28 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/12/tin-requirement-restricted-to-selected-groups",
-      "headline": "TIN Requirement Restricted to Selected Groups",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/11/researcher-says-a-sri-lankan-deportation-system-was-wide-open-slcert-responds-to-claims",
-      "headline": "Deportation System Was Wide Open, SLCERT Responds",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/12/sri-lanka-welcomes-over-2-15-million-tourists-so-far-in-2026",
-      "headline": "Sri Lanka Welcomes Over 2.15 Million Tourists",
+      "url": "https://newsfirst.lk/2026/12/12/government-plans-6-000-jobs-to-support-drug-rehabilitation-efforts",
+      "headline": "6,000 Jobs for Rehabilitated Drug Users",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 81
+      "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/12/bus-catches-fire-on-southern-expressway-between-kottawa-and-galanigama",
-      "headline": "Bus Catches Fire On Southern Expressway",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/12/microfinance-and-credit-regulatory-authority-act-to-be-ammended-in-2027",
-      "headline": "Microfinance Act to be ammended in 2027",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/12/drug-haul-worth-rs-280-mn-seized-at-katunayake-airport",
+      "headline": "Rs. 280 Mn Drug Haul Seized at BIA",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/12/rainfall-expected-in-central-uva-and-eastern-provinces-met-dep",
       "headline": "Rainfall Expected in Several parts of SL",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/12/trade-ministry-expenditure-head-passed-in-parliament",
+      "headline": "Trade Ministry Expenditure Head Passed",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/12/man-dies-after-falling-into-sea-at-port-city",
