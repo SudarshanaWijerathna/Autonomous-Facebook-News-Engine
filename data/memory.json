@@ -2242,5 +2242,29 @@
     "score": 76,
     "addedAt": "2026-12-12T03:33:01.828Z",
     "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/12/tin-requirement-restricted-to-selected-groups",
+    "contentHash": "4eb621b678f744e8ab2d0485842cc13fed8f22cff550b9fc919551a185dd6c5c",
+    "headline": "TIN Requirement Restricted to Selected Groups",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-12T06:21:14.264Z",
+    "fbPostId": "1278802861974766_122138842353402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-12T06:22:05.637Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/11/over-75-000-tourists-arrive-in-sri-lanka-during-first-nine-days-of-december",
+    "contentHash": "331826a74a771c619edb8bc5a27b1d4d3706877be6b3a5bea5dbc91a40bd2173",
+    "headline": "Over 75,000 Tourists Visit SL in 9 Days",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-12T06:21:14.264Z",
+    "fbPostId": "1278802861974766_122138842497402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-12T06:22:11.204Z",
+    "isShadow": false
   }
 ]
