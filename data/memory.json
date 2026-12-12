@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/27/madushanka-wrecks-pakistan-kamindu-finishes-the-job",
-    "contentHash": "a7409e0bbea3686e2b93d81d297cbdf22347022410db38410418f1ef484e1959",
-    "headline": "Sri Lanka Crush Pakistan By 8 Wickets",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-27T18:32:58.029Z",
-    "fbPostId": "1278802861974766_122129754429402039",
-    "category": "Sports",
-    "score": 84,
-    "addedAt": "2026-10-27T18:33:57.612Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/27/sri-lanka%e2%80%99s-tax-burden-may-ease-but-only-after-revenue-reaches-a-safer-level",
     "contentHash": "0f813a4e550972b673b429e74757a7db6d7de1a142cacfd3765259f25cb3770c",
     "headline": "\"Sri Lanka’s Tax Burden May Ease\"",
@@ -2229,6 +2217,30 @@
     "category": "Sports",
     "score": 75,
     "addedAt": "2026-12-11T15:56:41.958Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/11/researcher-says-a-sri-lankan-deportation-system-was-wide-open-slcert-responds-to-claims",
+    "contentHash": "c3e66670abaa4af6382b591ebff7aa9058a48469127d3e9c377cdf5951753f8f",
+    "headline": "Deportation System Was Wide Open, SLCERT Responds",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-12T03:32:10.027Z",
+    "fbPostId": "1278802861974766_122138826147402039",
+    "category": "AI & Tech",
+    "score": 78,
+    "addedAt": "2026-12-12T03:32:55.806Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/11/tourist-activities-restricted-at-yala-and-kumana-national-parks-due-to-adverse-weather",
+    "contentHash": "aacad09adf9847a452fcc98522c5faf973c42ae4de4ec2df1617aae962968f9b",
+    "headline": "Tourist Activities Restricted at Yala and Kumana",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-12T03:32:10.028Z",
+    "fbPostId": "1278802861974766_122138826231402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-12T03:33:01.828Z",
     "isShadow": false
   }
 ]

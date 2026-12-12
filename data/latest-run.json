@@ -1,13 +1,13 @@
 {
-  "runId": "62003bfc",
-  "startedAt": "2026-12-11T22:14:25.912Z",
-  "finishedAt": "2026-12-11T22:15:32.994Z",
+  "runId": "16425aa2",
+  "startedAt": "2026-12-12T03:31:43.085Z",
+  "finishedAt": "2026-12-12T03:33:01.830Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 29,
+  "afterDedup": 30,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,45 +20,28 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/11/asia-rugby-u19-men%e2%80%99s-championship-kicks-off-in-colombo-today",
-      "headline": "U19 Asia Rugby Championship Begins Today",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/11/japanese-court-orders-government-to-compensate-sri-lankan-family",
       "headline": "Japan Court Orders SL Family Compensation",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/11/navy-seizes-indian-fishing-trawler-and-11-fishermen-in-sri-lankan-waters-south-of-mannar",
-      "headline": "Navy seizes Indian fishing trawler",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "reason": "max-posts-per-run-reached",
       "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/12/11/organized-criminal-arrested-upon-return-from-dubai",
-      "headline": "Organized Criminal Arrested",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/11/sri-lanka-plans-to-bring-eight-more-passenger-drones-next-year",
-      "headline": "SL Plans to Bring Eight More Passenger Drones",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
+      "url": "https://newsfirst.lk/2026/12/11/over-75-000-tourists-arrive-in-sri-lanka-during-first-nine-days-of-december",
+      "headline": "Over 75,000 Tourists Visit SL in 9 Days",
+      "reason": "max-posts-per-run-reached",
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/11/mp-chamara-sampath-dassanayake-granted-bail",
       "headline": "MP Chamara Sampath Dassanayake Granted Bail",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "max-posts-per-run-reached",
+      "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "url": "https://newsfirst.lk/2026/12/11/ananda-palitha-released-on-bail",
+      "headline": "Ananda Palitha Released on Bail",
+      "reason": "max-posts-per-run-reached",
+      "score": 68
     }
   ],
   "errors": []
