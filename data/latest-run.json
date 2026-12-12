@@ -1,14 +1,19 @@
 {
-  "runId": "691a21b3",
-  "startedAt": "2026-12-12T20:56:44.479Z",
-  "finishedAt": "2026-12-12T20:58:00.330Z",
+  "runId": "a736be8a",
+  "startedAt": "2026-12-12T23:33:48.852Z",
+  "finishedAt": "2026-12-12T23:34:41.153Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
+  "afterDedup": 29,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 0,
+  "published": 0,
   "skipped": [
+    {
+      "url": "https://newsfirst.lk/2026/12/12/sri-lanka-s-workers-remittances-hit-record-us-8-28-billion-in-11-months",
+      "headline": "Sri Lanka's Remittances Hit Record High",
+      "reason": "exact-duplicate-in-memory"
+    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -20,16 +25,22 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2026/12/12/government-plans-6-000-jobs-to-support-drug-rehabilitation-efforts",
+      "headline": "6,000 Jobs for Rehabilitated Drug Users",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/12/drug-haul-worth-rs-280-mn-seized-at-katunayake-airport",
       "headline": "Rs. 280 Mn Drug Haul Seized at BIA",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/12/rainfall-expected-in-central-uva-and-eastern-provinces-met-dep",
       "headline": "Rainfall Expected in Several parts of SL",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/12/trade-ministry-expenditure-head-passed-in-parliament",
