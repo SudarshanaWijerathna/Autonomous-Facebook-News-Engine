@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/29/stroke-strikes-60-000-sri-lankans-every-year-claims-4-000-lives",
-    "contentHash": "395a26820856299efaa747ec2e4624d4bc406051a71208452ce0658d122174c6",
-    "headline": "Stroke Remains One of Sri Lanka's Deadliest Threat",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-29T17:00:28.146Z",
-    "fbPostId": "1278802861974766_122130287259402039",
-    "category": "Sri Lanka",
-    "score": 78,
-    "addedAt": "2026-10-29T17:03:53.127Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/30/tin-requirement-for-all-financial-transactions-comes-into-effect-november-2",
     "contentHash": "80ee4a65fafab3204f37f4619b0ac01f8f952157657dabd741f285602e163b76",
     "headline": "TIN Requirement for All Financial Transactions",
@@ -2265,6 +2253,18 @@
     "category": "AI & Tech",
     "score": 78,
     "addedAt": "2026-12-13T06:57:51.265Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/13/sri-lanka%e2%80%99s-digital-frontline-how-safe-is-our-data",
+    "contentHash": "f1064890d17354b7a4c0629c41eeba19cd7b01746d5f12403067ba05623cdf41",
+    "headline": "SL’s Digital Frontline, How Safe Is Our Data?",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-13T20:12:14.382Z",
+    "fbPostId": "1278802861974766_122139084435402039",
+    "category": "AI & Tech",
+    "score": 75,
+    "addedAt": "2026-12-13T20:13:19.255Z",
     "isShadow": false
   }
 ]
