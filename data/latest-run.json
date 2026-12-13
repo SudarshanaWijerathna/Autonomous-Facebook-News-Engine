@@ -1,13 +1,13 @@
 {
-  "runId": "31bb017d",
-  "startedAt": "2026-12-13T02:08:05.859Z",
-  "finishedAt": "2026-12-13T02:09:37.104Z",
+  "runId": "ade0a888",
+  "startedAt": "2026-12-13T06:01:08.936Z",
+  "finishedAt": "2026-12-13T06:02:39.033Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
-  "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "afterDedup": 28,
+  "scored": 5,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,29 +20,45 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/12/sri-lanka-welcomes-over-2-15-million-tourists-so-far-in-2026",
-      "headline": "Sri Lanka Welcomes Over 2.15 Million Tourists",
-      "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 85
+      "url": "https://newsfirst.lk/2026/12/12/sri-lanka-s-workers-remittances-hit-record-us-8-28-billion-in-11-months",
+      "headline": "Sri Lanka's Remittances Hit Record High",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/12/drug-haul-worth-rs-280-mn-seized-at-katunayake-airport",
+      "headline": "Rs. 280 Mn Drug Haul Seized at BIA",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/13/g-c-e-a-l-examination-2026-results-expected-within-next-two-weeks",
+      "headline": "2026 A/L Results Expected Within Two Weeks",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 81
     },
     {
       "url": "https://newsfirst.lk/2026/12/12/sri-lanka-and-brazil-sign-mou-to-boost-agriculture-and-livestock-sectors",
       "headline": "Sri Lanka and Brazil Sign MoU to Boost Agriculture",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (68 < 75)",
       "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/12/man-dies-after-falling-into-sea-at-port-city",
-      "headline": "Man Dies After Falling Into Sea at Port City",
-      "reason": "max-posts-per-run-reached",
-      "score": 65
     },
     {
       "url": "https://newsfirst.lk/2026/12/12/microfinance-and-credit-regulatory-authority-act-to-be-ammended-in-2027",
       "headline": "Microfinance Act to be ammended in 2027",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/12/sri-lanka-cert-launches-probe-into-immigration-data-exposure-claims",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
