@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/28/gota-in-court-over-overseas-treatment-request",
-    "contentHash": "c6f621e188a56e06b1f4e2916700b08c036418f2ccd379cead342f28e7c0b529",
-    "headline": "Gota in Court Over Overseas Treatment Request",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-29T06:36:08.617Z",
-    "fbPostId": "1278802861974766_122130200139402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-10-29T06:37:04.082Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/28/hrcsl-summons-homagama-police-officers-over-custody-death-probe",
-    "contentHash": "6663bcfad7a55533a0f595d8c3efe1b2550d7e542fcc84029e3ddbd9b84502b0",
-    "headline": "HRCSL Summons Homagama Police Officers",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-29T06:36:08.617Z",
-    "fbPostId": "1278802861974766_122130200199402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-10-29T06:37:07.636Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/29/stroke-strikes-60-000-sri-lankans-every-year-claims-4-000-lives",
     "contentHash": "395a26820856299efaa747ec2e4624d4bc406051a71208452ce0658d122174c6",
     "headline": "Stroke Remains One of Sri Lanka's Deadliest Threat",
@@ -2277,6 +2253,18 @@
     "category": "Sri Lanka",
     "score": 85,
     "addedAt": "2026-12-13T06:02:39.032Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/12/sri-lanka-cert-launches-probe-into-immigration-data-exposure-claims",
+    "contentHash": "8c1f9b2cdd42f8bf389f3f77e30bbda25ffaee3743599d788820db81b435b422",
+    "headline": "SL CERT Launches Probe Into Immigration Data",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-13T06:57:00.555Z",
+    "fbPostId": "1278802861974766_122138992545402039",
+    "category": "AI & Tech",
+    "score": 78,
+    "addedAt": "2026-12-13T06:57:51.265Z",
     "isShadow": false
   }
 ]

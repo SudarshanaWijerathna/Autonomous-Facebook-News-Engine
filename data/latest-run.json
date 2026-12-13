@@ -1,14 +1,19 @@
 {
-  "runId": "ade0a888",
-  "startedAt": "2026-12-13T06:01:08.936Z",
-  "finishedAt": "2026-12-13T06:02:39.033Z",
+  "runId": "4c5049ab",
+  "startedAt": "2026-12-13T06:56:32.369Z",
+  "finishedAt": "2026-12-13T06:57:51.266Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
-  "scored": 5,
+  "afterDedup": 27,
+  "scored": 6,
   "selected": 1,
   "published": 1,
   "skipped": [
+    {
+      "url": "https://newsfirst.lk/2026/12/12/sri-lanka-intensifies-crackdown-on-cybercrime-over-1-450-foreign-nationals-arrested",
+      "headline": "Sri Lanka Intensifies Crackdown on Cybercrime",
+      "reason": "exact-duplicate-in-memory"
+    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -36,6 +41,12 @@
       "score": 81
     },
     {
+      "url": "https://newsfirst.lk/2026/12/13/monsoon-winds-drive-plastic-waste-to-sri-lanka-s-eastern-coast",
+      "headline": "Monsoon Winds Bring Plastic Waste to East Coast",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/12/sri-lanka-and-brazil-sign-mou-to-boost-agriculture-and-livestock-sectors",
       "headline": "Sri Lanka and Brazil Sign MoU to Boost Agriculture",
       "reason": "score-below-threshold (68 < 75)",
@@ -44,8 +55,8 @@
     {
       "url": "https://newsfirst.lk/2026/12/12/microfinance-and-credit-regulatory-authority-act-to-be-ammended-in-2027",
       "headline": "Microfinance Act to be ammended in 2027",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
@@ -54,11 +65,5 @@
       "score": 62
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/12/sri-lanka-cert-launches-probe-into-immigration-data-exposure-claims",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
