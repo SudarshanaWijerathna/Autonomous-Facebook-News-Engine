@@ -2266,5 +2266,29 @@
     "score": 75,
     "addedAt": "2026-12-13T20:13:19.255Z",
     "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/13/sri-lanka-chase-down-341-to-secure-six-wicket-win-over-india",
+    "contentHash": "9dc6534ed3dd65987945fda3274fb10c7008f1908fefa34180f047e1647888d3",
+    "headline": "Sri Lanka Beat India By Six Wickets In 1st ODI",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-14T07:05:59.312Z",
+    "fbPostId": "1278802861974766_122139138009402039",
+    "category": "Sports",
+    "score": 88,
+    "addedAt": "2026-12-14T07:06:50.082Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/14/the-vote-for-the-third-reading-of-2027-budget-scheduled-for-today",
+    "contentHash": "abd85baf044bdc82ee3d4e775194f6b1aef22efb0c34676a3fa5837699189bbe",
+    "headline": "Third Reading Vote of 2027 Budget, Today",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-14T07:05:59.311Z",
+    "fbPostId": "1278802861974766_122139138093402039",
+    "category": "Sri Lanka",
+    "score": 88,
+    "addedAt": "2026-12-14T07:06:54.818Z",
+    "isShadow": false
   }
 ]
