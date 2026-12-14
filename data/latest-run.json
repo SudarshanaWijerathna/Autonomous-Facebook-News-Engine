@@ -1,14 +1,19 @@
 {
-  "runId": "3ac88877",
-  "startedAt": "2026-12-13T20:11:44.987Z",
-  "finishedAt": "2026-12-13T20:13:19.256Z",
+  "runId": "431410c7",
+  "startedAt": "2026-12-14T02:03:47.875Z",
+  "finishedAt": "2026-12-14T02:05:02.141Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
+  "afterDedup": 27,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 0,
+  "published": 0,
   "skipped": [
+    {
+      "url": "https://newsfirst.lk/2026/12/13/sri-lanka%e2%80%99s-digital-frontline-how-safe-is-our-data",
+      "headline": "SL’s Digital Frontline, How Safe Is Our Data?",
+      "reason": "exact-duplicate-in-memory"
+    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -32,8 +37,8 @@
     {
       "url": "https://newsfirst.lk/2026/12/12/one-code-is-all-it-takes-cyber-expert-warns-against-sharing-otps-and-passwords",
       "headline": "Cyber Expert Warns of Online Scams",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
       "url": "https://newsfirst.lk/2026/12/13/monsoon-winds-drive-plastic-waste-to-sri-lanka-s-eastern-coast",
@@ -44,6 +49,12 @@
     {
       "url": "https://newsfirst.lk/2026/12/12/bus-catches-fire-on-southern-expressway-between-kottawa-and-galanigama",
       "headline": "Bus Catches Fire On Southern Expressway",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/13/new-metro-bus-service-between-biyagama-and-ratmalana-to-begin-today",
+      "headline": "Biyagama-Ratmalana Metro Bus Service Starts Today",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
