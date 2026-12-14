@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/30/tin-requirement-for-all-financial-transactions-comes-into-effect-november-2",
-    "contentHash": "80ee4a65fafab3204f37f4619b0ac01f8f952157657dabd741f285602e163b76",
-    "headline": "TIN Requirement for All Financial Transactions",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-30T14:44:06.934Z",
-    "fbPostId": "1278802861974766_122130575919402039",
-    "category": "Sri Lanka",
-    "score": 88,
-    "addedAt": "2026-10-30T14:45:17.287Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/30/slbfe-announces-government-only-recruitment-for-israel-jobs-from-january-2027",
-    "contentHash": "b9902fae4d4a5e7e4ba15a5f21bcb99bcda54cda454696b2172754d5ed0f0947",
-    "headline": "SLBFE Announces Government-Only Recruitment",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-30T14:44:06.934Z",
-    "fbPostId": "1278802861974766_122130575997402039",
-    "category": "Sri Lanka",
-    "score": 81,
-    "addedAt": "2026-10-30T14:45:21.776Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/29/third-suspect-arrested-over-soysapura-restaurant-owner%e2%80%99s-murder",
     "contentHash": "0138e7d350c38516e08031dee02dad7ecc71eff208a2868e49f7c9d9ce04c927",
     "headline": "3rd Suspect Arrested Over Soysapura Murder",
@@ -2289,6 +2265,30 @@
     "category": "Sri Lanka",
     "score": 88,
     "addedAt": "2026-12-14T07:06:54.818Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/14/dengue-cases-surge-over-4-700-reported-in-december",
+    "contentHash": "7231b659b4573182fc46a3b33672c18f2222d5e7d44b62f77ec7b1188fbdfead",
+    "headline": "Dengue Cases Surge: Over 4,700 Reported in Dec",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-14T15:00:17.257Z",
+    "fbPostId": "1278802861974766_122139210705402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-14T15:01:30.721Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/14/arjun-aloysius-arrested-by-ciaboc-over-alleged-bribery-to-excise-officials",
+    "contentHash": "aea9a1b9006a6c327abfc4b6fad09dca6622497a9d40cc489798adfc506accb2",
+    "headline": "Arjun Aloysius Arrested by CIABOC",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-14T15:00:17.251Z",
+    "fbPostId": "1278802861974766_122139210771402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-14T15:01:35.208Z",
     "isShadow": false
   }
 ]
