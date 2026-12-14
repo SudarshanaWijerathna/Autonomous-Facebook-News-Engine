@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/29/third-suspect-arrested-over-soysapura-restaurant-owner%e2%80%99s-murder",
-    "contentHash": "0138e7d350c38516e08031dee02dad7ecc71eff208a2868e49f7c9d9ce04c927",
-    "headline": "3rd Suspect Arrested Over Soysapura Murder",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-30T16:45:29.877Z",
-    "fbPostId": "1278802861974766_122130591687402039",
-    "category": "Sri Lanka",
-    "score": 68,
-    "addedAt": "2026-10-30T16:46:39.726Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/29/president-directs-sports-ministry-to-develop-plans-to-produce-international-level-athletes-and-build-a-healthier-nation",
-    "contentHash": "40681a043548914da035acfc800927c4a081f3f931e6fc5aad7c32557ec07af5",
-    "headline": "President Directs Sports Ministry to Develop Plans",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-30T16:45:29.876Z",
-    "fbPostId": "1278802861974766_122130591777402039",
-    "category": "Sports",
-    "score": 65,
-    "addedAt": "2026-10-30T16:46:44.422Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/30/2026-voters-register-certified-17-64-million-eligible-to-vote",
     "contentHash": "ef98df087b65be11fd66b40d02f1d1952ab8a2f064cd6c6aa831466b9ad8e8fb",
     "headline": "2026 Voters' Register Certified",
@@ -2289,6 +2265,30 @@
     "category": "Sri Lanka",
     "score": 85,
     "addedAt": "2026-12-14T15:01:35.208Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/14/records-tumble-in-visakhapatnam-mendis-and-rathnayake-script-historic-341-chase-to-stun-india-and-vault-sri-lanka-to-6th",
+    "contentHash": "14d58a174d799eeb70f67c750cff390305c197cf7ab673cffda0c3a4be32a0b5",
+    "headline": "Records Tumble in Visakhapatnam",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-14T18:43:05.824Z",
+    "fbPostId": "1278802861974766_122139246783402039",
+    "category": "Sports",
+    "score": 85,
+    "addedAt": "2026-12-14T18:44:17.301Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/14/major-meta-outage-disrupts-whatsapp-instagram-and-facebook-worldwide",
+    "contentHash": "132550aa6aab73e3d48626ca3201efe29d115d165240f495105d4680f59fc6d1",
+    "headline": "Major Meta Outage Worldwide",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-14T18:43:05.824Z",
+    "fbPostId": "1278802861974766_122139246873402039",
+    "category": "AI & Tech",
+    "score": 81,
+    "addedAt": "2026-12-14T18:44:22.491Z",
     "isShadow": false
   }
 ]
