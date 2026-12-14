@@ -1,13 +1,13 @@
 {
-  "runId": "58ee8d4a",
-  "startedAt": "2026-12-14T18:42:38.496Z",
-  "finishedAt": "2026-12-14T18:44:22.493Z",
+  "runId": "e483244e",
+  "startedAt": "2026-12-14T23:07:45.733Z",
+  "finishedAt": "2026-12-14T23:09:01.178Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
+  "afterDedup": 26,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/14/arjun-aloysius-arrested-by-ciaboc-over-alleged-bribery-to-excise-officials",
@@ -25,6 +25,16 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2026/12/14/records-tumble-in-visakhapatnam-mendis-and-rathnayake-script-historic-341-chase-to-stun-india-and-vault-sri-lanka-to-6th",
+      "headline": "Records Tumble in Visakhapatnam",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/14/major-meta-outage-disrupts-whatsapp-instagram-and-facebook-worldwide",
+      "headline": "Major Meta Outage Worldwide",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/14/dengue-cases-surge-over-4-700-reported-in-december",
       "headline": "Dengue Cases Surge: Over 4,700 Reported in Dec",
       "reason": "exact-duplicate-in-memory"
@@ -32,25 +42,37 @@
     {
       "url": "https://newsfirst.lk/2026/12/14/colombo-high-court-issues-notice-on-namal-rajapaksa%e2%80%99s-bail-revision-petition-in-krrish-case",
       "headline": "Namal’s Krrish Bail Appeal: Court Issues Notice",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (72 < 75)",
       "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/14/drones-and-lidar-technology-to-assess-damage-at-deegavapi-stupa",
-      "headline": "Modern Tech To Assess Damage at Deegavapi Stupa",
-      "reason": "max-posts-per-run-reached",
-      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/14/stf-nabs-suspect-with-over-1kg-of-kush-narcotics",
       "headline": "STF Nabs Suspect With Over 1kg Of Kush Narcotics",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/14/pillayan-further-remanded-over-multiple-murder-cases",
+      "headline": "Pillayan Further Remanded",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/14/drones-and-lidar-technology-to-assess-damage-at-deegavapi-stupa",
+      "headline": "Modern Tech To Assess Damage at Deegavapi Stupa",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
       "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/14/former-timber-corporation-chairman-siripala-amarasinghe-released-on-bail",
+      "headline": "Siripala Amarasinghe Released On Bail",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
   ],
