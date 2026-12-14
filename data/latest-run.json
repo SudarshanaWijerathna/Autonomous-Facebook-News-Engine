@@ -1,19 +1,14 @@
 {
-  "runId": "431410c7",
-  "startedAt": "2026-12-14T02:03:47.875Z",
-  "finishedAt": "2026-12-14T02:05:02.141Z",
+  "runId": "ef1799e1",
+  "startedAt": "2026-12-14T05:47:50.195Z",
+  "finishedAt": "2026-12-14T05:51:04.031Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 27,
+  "afterDedup": 29,
   "scored": 6,
-  "selected": 0,
+  "selected": 2,
   "published": 0,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/12/13/sri-lanka%e2%80%99s-digital-frontline-how-safe-is-our-data",
-      "headline": "SL’s Digital Frontline, How Safe Is Our Data?",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -25,51 +20,45 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/12/sri-lanka-intensifies-crackdown-on-cybercrime-over-1-450-foreign-nationals-arrested",
-      "headline": "Sri Lanka Intensifies Crackdown on Cybercrime",
+      "url": "https://newsfirst.lk/2026/12/13/sri-lanka%e2%80%99s-digital-frontline-how-safe-is-our-data",
+      "headline": "SL’s Digital Frontline, How Safe Is Our Data?",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/12/sri-lanka-cert-launches-probe-into-immigration-data-exposure-claims",
-      "headline": "SL CERT Launches Probe Into Immigration Data",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/14/the-vote-for-the-third-reading-of-2027-budget-scheduled-for-today",
+      "headline": "Third Reading Vote of 2027 Budget, Today",
+      "reason": "max-posts-per-run-reached",
+      "score": 85
     },
     {
-      "url": "https://newsfirst.lk/2026/12/12/one-code-is-all-it-takes-cyber-expert-warns-against-sharing-otps-and-passwords",
-      "headline": "Cyber Expert Warns of Online Scams",
-      "reason": "score-below-threshold (74 < 75)",
+      "url": "https://newsfirst.lk/2026/12/13/cybersecurity-probe-no-evidence-of-passport-database-breach-so-far-says-sri-lanka-cert",
+      "headline": "No Evidence of Passport Database Breach So Far",
+      "reason": "max-posts-per-run-reached",
       "score": 74
     },
     {
       "url": "https://newsfirst.lk/2026/12/13/monsoon-winds-drive-plastic-waste-to-sri-lanka-s-eastern-coast",
       "headline": "Monsoon Winds Bring Plastic Waste to East Coast",
-      "reason": "score-below-threshold (72 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/12/bus-catches-fire-on-southern-expressway-between-kottawa-and-galanigama",
-      "headline": "Bus Catches Fire On Southern Expressway",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/13/new-metro-bus-service-between-biyagama-and-ratmalana-to-begin-today",
-      "headline": "Biyagama-Ratmalana Metro Bus Service Starts Today",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/13/sri-lanka-reaffirms-support-for-maldives-amid-cyclone-kaani",
-      "headline": "Sri Lanka Backs Maldives Amid Cyclone",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
       "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/13/sri-lanka-chase-down-341-to-secure-six-wicket-win-over-india",
+      "stage": "story-processing",
+      "message": "All 3 publish attempts failed. Last error: Facebook API error (code 2): An unexpected error has occurred. Please retry your request later."
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/14/income-tax-filing-deadline-expires-today",
+      "stage": "story-processing",
+      "message": "All 3 publish attempts failed. Last error: Facebook API error (code 2): An unexpected error has occurred. Please retry your request later."
+    }
+  ]
 }
