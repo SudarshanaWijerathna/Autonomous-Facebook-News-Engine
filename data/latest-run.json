@@ -1,14 +1,19 @@
 {
-  "runId": "8a3abd6a",
-  "startedAt": "2026-12-15T07:49:39.987Z",
-  "finishedAt": "2026-12-15T07:51:17.252Z",
+  "runId": "895ea044",
+  "startedAt": "2026-12-15T10:32:36.217Z",
+  "finishedAt": "2026-12-15T10:34:04.768Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
-  "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "afterDedup": 28,
+  "scored": 5,
+  "selected": 1,
+  "published": 1,
   "skipped": [
+    {
+      "url": "https://newsfirst.lk/2026/12/15/18th-imf-bailout-or-economic-independence-sri-lanka-president-sets-14-day-countdown",
+      "headline": "Pres. Announces 14-Day Countdown on IMF Decision",
+      "reason": "exact-duplicate-in-memory"
+    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -20,29 +25,40 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/14/appropriation-bill-2027-passed-with-a-majority-of-99-votes",
-      "headline": "Appropriation Bill Passed with a Majority Votes",
-      "reason": "max-posts-per-run-reached",
-      "score": 81
+      "url": "https://newsfirst.lk/2026/12/15/2027-appropriation-bill-enacted-following-parliamentary-approval",
+      "headline": "2027 Appropriation Bill Enacted",
+      "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/14/high-court-issues-notices-on-namal-rajapaksa-s-bail-petition-case-fixed-for-january-20",
-      "headline": "HC Issues Notices on Namal's Bail Petition",
-      "reason": "max-posts-per-run-reached",
-      "score": 76
+      "url": "https://newsfirst.lk/2026/12/14/appropriation-bill-2027-passed-with-a-majority-of-99-votes",
+      "headline": "Appropriation Bill Passed with a Majority Votes",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 81
     },
     {
       "url": "https://newsfirst.lk/2026/12/15/us-clinton-school-highlights-gammadda-partnership-in-rural-healthcare-research",
       "headline": "US Clinton School Highlights Gammadda Partnership",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/15/sri-lankan-troops-honoured-for-their-contribution-to-the-success-of-operation-%e2%80%98lion%e2%80%99s-claw%e2%80%99-in-haiti",
       "headline": "Sri Lankan Troops Honoured in Haiti",
-      "reason": "max-posts-per-run-reached",
-      "score": 67
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/15/engineers-to-inspect-water-leak-at-rajanganaya-reservoir-today",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
