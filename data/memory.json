@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/30/2026-voters-register-certified-17-64-million-eligible-to-vote",
-    "contentHash": "ef98df087b65be11fd66b40d02f1d1952ab8a2f064cd6c6aa831466b9ad8e8fb",
-    "headline": "2026 Voters' Register Certified",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-31T06:25:47.643Z",
-    "fbPostId": "1278802861974766_122130692223402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-10-31T06:26:38.525Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/30/bread-and-bakery-product-prices-increased-by-rs-5",
-    "contentHash": "999b900e06d8a4590f7213518a98399093398443cc760d6942dd35072b5afa4a",
-    "headline": "Bread and Bakery Product Prices Increased by Rs. 5",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-31T06:25:47.644Z",
-    "fbPostId": "1278802861974766_122130692301402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-10-31T06:26:43.030Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/30/ciaboc-files-revision-application-to-overturn-order-granting-bail-to-rakhitha-rajapaksa",
     "contentHash": "d29f135bb90093e684b21df89ca05297b40de1c222f0f153de17ddc727d38842",
     "headline": "CIABOC Seeks to Overturn Bail For Rakitha, Charith",
@@ -2289,6 +2265,30 @@
     "category": "AI & Tech",
     "score": 81,
     "addedAt": "2026-12-14T18:44:22.491Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/15/18th-imf-bailout-or-economic-independence-sri-lanka-president-sets-14-day-countdown",
+    "contentHash": "6e3445fd3a699c1e5a550e467c277a6a4d4de51fc38f182f2c99e4364c3f1a92",
+    "headline": "Pres. Announces 14-Day Countdown on IMF Decision",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-15T07:50:10.050Z",
+    "fbPostId": "1278802861974766_122139333129402039",
+    "category": "Sri Lanka",
+    "score": 86,
+    "addedAt": "2026-12-15T07:51:12.843Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/15/2027-appropriation-bill-enacted-following-parliamentary-approval",
+    "contentHash": "96e1e8a66942043ebd640cd6ef3356d46288ce448269fa0a442202eca38b571c",
+    "headline": "2027 Appropriation Bill Enacted",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-15T07:50:10.051Z",
+    "fbPostId": "1278802861974766_122139333207402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-15T07:51:17.250Z",
     "isShadow": false
   }
 ]
