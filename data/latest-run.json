@@ -1,11 +1,11 @@
 {
-  "runId": "b4b3c819",
-  "startedAt": "2026-12-15T19:53:55.508Z",
-  "finishedAt": "2026-12-15T19:55:22.434Z",
+  "runId": "3b8b0b58",
+  "startedAt": "2026-12-15T22:45:29.082Z",
+  "finishedAt": "2026-12-15T22:46:37.860Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 29,
-  "scored": 5,
+  "scored": 6,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -25,6 +25,12 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2026/12/15/vijitha-heads-to-russia-to-meet-lavrov-during-visit",
+      "headline": "Vijitha Heads To Russia; To Meet Lavrov",
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/15/malaysian-passenger-arrested-with-rs-174-9m-worth-of-kush",
       "headline": "Passenger Arrested With Rs. 174.9M Worth of Kush",
       "reason": "score-below-threshold (74 < 75)",
@@ -37,16 +43,16 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/15/siriliya-saviya-case-seetha-kalyani-seeks-to-provide-a-statement-voluntarily",
-      "headline": "Seetha Kalyani Seeks to provide a Statement",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/15/us-clinton-school-highlights-gammadda-partnership-in-rural-healthcare-research",
       "headline": "US Clinton School Highlights Gammadda Partnership",
       "reason": "score-below-threshold (67 < 75)",
       "score": 67
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/15/siriliya-saviya-case-seetha-kalyani-seeks-to-provide-a-statement-voluntarily",
+      "headline": "Seetha Kalyani Seeks to provide a Statement",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
@@ -55,11 +61,5 @@
       "score": 62
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/15/vijitha-heads-to-russia-to-meet-lavrov-during-visit",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
