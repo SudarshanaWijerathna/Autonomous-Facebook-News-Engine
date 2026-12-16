@@ -1,13 +1,13 @@
 {
-  "runId": "83697025",
-  "startedAt": "2026-12-16T11:58:08.173Z",
-  "finishedAt": "2026-12-16T11:59:50.824Z",
+  "runId": "eb8488f5",
+  "startedAt": "2026-12-16T14:00:15.851Z",
+  "finishedAt": "2026-12-16T14:02:02.104Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
-  "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "scored": 2,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,35 +20,38 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/16/1-400-shops-face-legal-action-caa-launches-islandwide-raids",
-      "headline": "1,400 Shops Face Legal Action",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
+      "url": "https://newsfirst.lk/2026/12/16/sri-lanka-and-china-hold-talks-on-maritime-cooperation",
+      "headline": "Sri Lanka and China Talks on Maritime Cooperation",
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/16/construction-begins-on-rs-4-87-billion-new-kelaniya-railway-bridge",
-      "headline": "Rs. 4.87 Billion New Kelaniya Railway Bridge",
-      "reason": "score-below-threshold (73 < 75)",
-      "score": 73
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/16/special-metro-bus-service-launched-between-makumbura-and-colombo-for-festive-season",
-      "headline": "Special Metro Bus Service for Festive Season",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
-    },
-    {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/16/south-african-envoy-bids-farewell-to-pm-bilateral-ties-discussed",
-      "headline": "South African Envoy Bids Farewell to PM",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
+      "url": "https://newsfirst.lk/2026/12/16/8-000-police-officers-to-be-deployed-for-festive-season-traffic-operations",
+      "headline": "8,000 Police Officers for Festive Season Traffic",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/16/tax-return-grace-period-ends-inland-revenue-urges-tax-payers-to-submit-returns",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/16/severe-lightning-warning-issued-for-several-districts",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/16/sergey-lavrov-to-host-vijitha-herath-in-moscow-tomorrow-17",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/16/sri-lanka-showcases-its-mice-tourism-potential-at-meet-global-mice-congress-2026-in-moscow",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
