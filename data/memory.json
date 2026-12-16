@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/30/ciaboc-files-revision-application-to-overturn-order-granting-bail-to-rakhitha-rajapaksa",
-    "contentHash": "d29f135bb90093e684b21df89ca05297b40de1c222f0f153de17ddc727d38842",
-    "headline": "CIABOC Seeks to Overturn Bail For Rakitha, Charith",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-31T14:08:14.960Z",
-    "fbPostId": "1278802861974766_122130760047402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-10-31T14:09:12.202Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/10/31/three-new-airlines-to-resume-flights-to-sri-lanka-for-european-winter-season",
-    "contentHash": "74d64acfae162f07140d2a4a39de3ac96062754c5a986f68f4256c62ac49cd9d",
-    "headline": "Three New Airlines to Resume Flights to Sri Lanka",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-10-31T15:48:26.740Z",
-    "fbPostId": "1278802861974766_122130850233402039",
-    "category": "Business",
-    "score": 74,
-    "addedAt": "2026-10-31T15:49:25.600Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/01/dengue-cases-rise-in-seven-provinces",
     "contentHash": "8971a90e19e2e5cc274e9ec04baefeac3bccb4e161c3f32345ecc0a8a7bc0f83",
     "headline": "Dengue Cases Rise in Seven Provinces",
@@ -2301,6 +2277,18 @@
     "category": "Sri Lanka",
     "score": 85,
     "addedAt": "2026-12-15T10:34:04.767Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/15/malaysian-passenger-arrested-with-rs-174-9m-worth-of-kush",
+    "contentHash": "bac860ad530cf1289931868097821042dfc2cb4e5b4934901dd7925b533cb652",
+    "headline": "Passenger Arrested With Rs. 174.9M Worth of Kush",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-16T01:27:12.917Z",
+    "fbPostId": "1278802861974766_122139586155402039",
+    "category": "Sri Lanka",
+    "score": 75,
+    "addedAt": "2026-12-16T01:28:19.966Z",
     "isShadow": false
   }
 ]
