@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/01/dengue-cases-rise-in-seven-provinces",
-    "contentHash": "8971a90e19e2e5cc274e9ec04baefeac3bccb4e161c3f32345ecc0a8a7bc0f83",
-    "headline": "Dengue Cases Rise in Seven Provinces",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-01T06:58:48.380Z",
-    "fbPostId": "1278802861974766_122130947697402039",
-    "category": "Sri Lanka",
-    "score": 82,
-    "addedAt": "2026-11-01T06:59:41.886Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/01/depression-in-bay-of-bengal-expected-to-intensify-into-a-deep-depression",
-    "contentHash": "976da45982163702a7c13a9f435e4070d7b48c5e0c2c81eacbc9f0cc582053e6",
-    "headline": "Deep Depression Expected in the Bay of Bengal",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-01T06:58:48.380Z",
-    "fbPostId": "1278802861974766_122130947763402039",
-    "category": "Sri Lanka",
-    "score": 81,
-    "addedAt": "2026-11-01T06:59:45.649Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/10/31/president-pledges-further-tax-reductions-in-upcoming-budget",
     "contentHash": "d62e6aa1cdce9d21047020718a2e370ef94a5940361d2284251bb5f73ba2070b",
     "headline": "Pres. Pledges Tax Reductions In Upcoming Budget",
@@ -2325,6 +2301,18 @@
     "category": "Sri Lanka",
     "score": 85,
     "addedAt": "2026-12-16T04:49:45.932Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/16/ten-sri-lankan-cricketers-at-ipl-2027-auction-in-goa",
+    "contentHash": "d95d17b0d76888c9369bc15410d5cf1872447592db38c9c58dd23d0679699cc6",
+    "headline": "Ten Sri Lankan Cricketers at IPL 2027 Auction",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-16T07:25:55.646Z",
+    "fbPostId": "1278802861974766_122139620379402039",
+    "category": "Sports",
+    "score": 76,
+    "addedAt": "2026-12-16T07:27:00.156Z",
     "isShadow": false
   }
 ]
