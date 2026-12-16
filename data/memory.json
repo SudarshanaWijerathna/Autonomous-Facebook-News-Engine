@@ -2290,5 +2290,29 @@
     "score": 75,
     "addedAt": "2026-12-16T01:28:19.966Z",
     "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/15/former-state-minister-dr-nalaka-godahewa-arrested-by-ciaboc",
+    "contentHash": "d426bbd0fd4c48df055e36aa0cdef7c32a384babba1db7d5403ec94285b63a41",
+    "headline": "Dr. Nalaka Godahewa Arrested by CIABOC",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-16T03:21:53.292Z",
+    "fbPostId": "1278802861974766_122139598005402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-16T03:22:50.308Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/15/sri-lanka-q3-2026-gdp-rises-2-6-slowing-from-5-3-a-year-earlier",
+    "contentHash": "1a67848540dba2ad30cebc240432acc341867d4f6b439bede947a49c290073f1",
+    "headline": "SL Q3 2026 GDP Rises 2.6%, Slowing From 5.3%",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-16T03:21:53.291Z",
+    "fbPostId": "1278802861974766_122139598089402039",
+    "category": "Business",
+    "score": 85,
+    "addedAt": "2026-12-16T03:22:55.469Z",
+    "isShadow": false
   }
 ]

@@ -1,19 +1,14 @@
 {
-  "runId": "eafd1c55",
-  "startedAt": "2026-12-16T01:26:43.120Z",
-  "finishedAt": "2026-12-16T01:28:19.967Z",
+  "runId": "74acda23",
+  "startedAt": "2026-12-16T03:21:31.664Z",
+  "finishedAt": "2026-12-16T03:22:55.470Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 29,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 2,
+  "published": 2,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/12/15/18th-imf-bailout-or-economic-independence-sri-lanka-president-sets-14-day-countdown",
-      "headline": "Pres. Announces 14-Day Countdown on IMF Decision",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -25,33 +20,32 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/15/vijitha-heads-to-russia-to-meet-lavrov-during-visit",
-      "headline": "Vijitha Heads To Russia; To Meet Lavrov",
-      "reason": "score-below-threshold (74 < 75)",
+      "url": "https://newsfirst.lk/2026/12/15/18th-imf-bailout-or-economic-independence-sri-lanka-president-sets-14-day-countdown",
+      "headline": "Pres. Announces 14-Day Countdown on IMF Decision",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/15/arjun-aloysius-and-two-others-remanded-until-december-29-in-rs-21-million-bribery-case",
+      "headline": "Aloysius and Two Others Remanded in Bribery Case",
+      "reason": "max-posts-per-run-reached",
       "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/15/sri-lankan-troops-honoured-for-their-contribution-to-the-success-of-operation-%e2%80%98lion%e2%80%99s-claw%e2%80%99-in-haiti",
-      "headline": "Sri Lankan Troops Honoured in Haiti",
-      "reason": "score-below-threshold (68 < 75)",
+      "url": "https://newsfirst.lk/2026/12/15/namal-rajapaksa-and-janaki-siriwardena-further-remanded-until-december-29",
+      "headline": "Namal and Janaki Further Remanded Until Dec 29",
+      "reason": "max-posts-per-run-reached",
       "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/15/siriliya-saviya-case-seetha-kalyani-seeks-to-provide-a-statement-voluntarily",
       "headline": "Seetha Kalyani Seeks to provide a Statement",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/15/us-clinton-school-highlights-gammadda-partnership-in-rural-healthcare-research",
-      "headline": "US Clinton School Highlights Gammadda Partnership",
-      "reason": "score-below-threshold (62 < 75)",
+      "url": "https://newsfirst.lk/2026/12/15/unidentified-woman%e2%80%99s-body-found-in-mahaweli-river-at-pallekele",
+      "headline": "Unidentified Woman’s Body Found in Mahaweli River",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],
