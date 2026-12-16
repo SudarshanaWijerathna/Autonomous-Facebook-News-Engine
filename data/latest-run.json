@@ -1,13 +1,13 @@
 {
-  "runId": "b397764a",
-  "startedAt": "2026-12-16T07:25:27.385Z",
-  "finishedAt": "2026-12-16T07:27:00.158Z",
+  "runId": "04c15635",
+  "startedAt": "2026-12-16T08:06:08.594Z",
+  "finishedAt": "2026-12-16T08:07:40.794Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
+  "afterDedup": 29,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,16 +20,21 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/16/construction-begins-on-rs-4-87-billion-new-kelaniya-railway-bridge",
-      "headline": "Rs. 4.87 Billion New Kelaniya Railway Bridge",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
+      "url": "https://newsfirst.lk/2026/12/16/ten-sri-lankan-cricketers-at-ipl-2027-auction-in-goa",
+      "headline": "Ten Sri Lankan Cricketers at IPL 2027 Auction",
+      "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/16/rainfall-above-50mm-expected-in-several-districts",
-      "headline": "Rainfall Above 50mm Expected in Several Districts",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
+      "url": "https://newsfirst.lk/2026/12/16/2022-sovereign-bond-default-hamilton-reserve-bank-secures-us-370m-summary-judgment-against-sri-lanka",
+      "headline": "2022 Bond Default: Sri Lanka to Pay US$370M",
+      "reason": "category-cap-reached (Business: 1/1 today)",
+      "score": 85
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/16/undefined",
+      "headline": "Compensation for Rain-Damaged Crops",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/12/16/vijitha-herath-arrives-in-moscow-for-three-day-visit",
@@ -38,16 +43,22 @@
       "score": 72
     },
     {
-      "url": "https://newsfirst.lk/2026/12/16/reconstruction-of-old-induruwa-railway-bridge-begins-on-coastal-line",
-      "headline": "Reconstruction of Old Induruwa Bridge Begins",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/16/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war",
+      "headline": "Zelenskiy Offers to Step Down if Russia Ends War",
+      "reason": "score-below-threshold (67 < 75)",
+      "score": 67
     },
     {
-      "url": "https://newsfirst.lk/2026/12/16/undefined",
-      "headline": "Compensation for Rain-Damaged Crops",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "url": "https://newsfirst.lk/2026/12/16/reconstruction-of-old-induruwa-railway-bridge-begins-on-coastal-line",
+      "headline": "Reconstruction of Old Induruwa Bridge Begins",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
