@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/10/31/president-pledges-further-tax-reductions-in-upcoming-budget",
-    "contentHash": "d62e6aa1cdce9d21047020718a2e370ef94a5940361d2284251bb5f73ba2070b",
-    "headline": "Pres. Pledges Tax Reductions In Upcoming Budget",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-01T11:57:11.255Z",
-    "fbPostId": "1278802861974766_122131001289402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-01T11:58:02.096Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/01/human-rights-commission-investigates-custodial-death-at-kobeigane-police-station",
     "contentHash": "4bea08cdbb872d70b5f8ce04ba2479d41ec4f876807afd9e703f4d37a376a5bd",
     "headline": "HRCSL Investigates Custodial Death At Kobeigane",
@@ -2313,6 +2301,18 @@
     "category": "Sports",
     "score": 76,
     "addedAt": "2026-12-16T07:27:00.156Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/16/sri-lanka-vs-india-2nd-odi-to-be-kicked-off-in-bangaluru-today",
+    "contentHash": "d730357e442a237361cd0e8814e9d090272b2faaeadb41064b7fd5036c200d45",
+    "headline": "Sri Lanka vs. India: 2nd ODI Today",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-16T11:58:36.167Z",
+    "fbPostId": "1278802861974766_122139653085402039",
+    "category": "Sports",
+    "score": 81,
+    "addedAt": "2026-12-16T11:59:50.823Z",
     "isShadow": false
   }
 ]

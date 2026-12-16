@@ -1,13 +1,13 @@
 {
-  "runId": "04c15635",
-  "startedAt": "2026-12-16T08:06:08.594Z",
-  "finishedAt": "2026-12-16T08:07:40.794Z",
+  "runId": "83697025",
+  "startedAt": "2026-12-16T11:58:08.173Z",
+  "finishedAt": "2026-12-16T11:59:50.824Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 29,
+  "afterDedup": 30,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,45 +20,34 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/16/ten-sri-lankan-cricketers-at-ipl-2027-auction-in-goa",
-      "headline": "Ten Sri Lankan Cricketers at IPL 2027 Auction",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/16/1-400-shops-face-legal-action-caa-launches-islandwide-raids",
+      "headline": "1,400 Shops Face Legal Action",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/16/2022-sovereign-bond-default-hamilton-reserve-bank-secures-us-370m-summary-judgment-against-sri-lanka",
-      "headline": "2022 Bond Default: Sri Lanka to Pay US$370M",
-      "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 85
+      "url": "https://newsfirst.lk/2026/12/16/construction-begins-on-rs-4-87-billion-new-kelaniya-railway-bridge",
+      "headline": "Rs. 4.87 Billion New Kelaniya Railway Bridge",
+      "reason": "score-below-threshold (73 < 75)",
+      "score": 73
     },
     {
-      "url": "https://newsfirst.lk/2026/12/16/undefined",
-      "headline": "Compensation for Rain-Damaged Crops",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/16/vijitha-herath-arrives-in-moscow-for-three-day-visit",
-      "headline": "Foreign Minister Vijitha Herath Arrives in Moscow",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/16/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war",
-      "headline": "Zelenskiy Offers to Step Down if Russia Ends War",
+      "url": "https://newsfirst.lk/2026/12/16/special-metro-bus-service-launched-between-makumbura-and-colombo-for-festive-season",
+      "headline": "Special Metro Bus Service for Festive Season",
       "reason": "score-below-threshold (67 < 75)",
       "score": 67
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/16/reconstruction-of-old-induruwa-railway-bridge-begins-on-coastal-line",
-      "headline": "Reconstruction of Old Induruwa Bridge Begins",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
       "headline": "Op Ed: What One Small Clinic Tells Us About SL",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/16/south-african-envoy-bids-farewell-to-pm-bilateral-ties-discussed",
+      "headline": "South African Envoy Bids Farewell to PM",
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     }
   ],
   "errors": []
