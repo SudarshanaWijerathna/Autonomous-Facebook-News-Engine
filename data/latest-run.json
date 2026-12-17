@@ -1,13 +1,13 @@
 {
-  "runId": "81fae19e",
-  "startedAt": "2026-12-17T06:44:41.627Z",
-  "finishedAt": "2026-12-17T06:46:12.442Z",
+  "runId": "972c8170",
+  "startedAt": "2026-12-17T09:22:39.822Z",
+  "finishedAt": "2026-12-17T09:23:57.848Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
@@ -20,28 +20,40 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/17/italy-joins-global-crackdown-on-children-s-social-media-use",
-      "headline": "Italy Joins on Children's Social Ban",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/17/wind-turbine-tower-collapses-in-norochcholai-three-workers-injured",
+      "headline": "Wind Turbine Tower Collapses In Norochcholai",
+      "reason": "score-below-threshold (73 < 75)",
+      "score": 73
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/17/suspect-arrested-with-9kg-of-ice-and-cocaine-in-gonapola",
+      "headline": "Suspect Arrested With 9kg of Ice and Cocaine",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/17/two-arrested-with-nearly-rs-30-million-at-aparekka-interchange",
+      "headline": "Two Arrested With Rs. 30 Mn at Aparekka",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/17/indian-naval-ship-ins-jamuna-arrives-in-colombo-for-official-visit",
+      "headline": "Indian Naval Ship INS Jamuna Arrives in Colombo",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/17/us-senate-passes-chinese-car-ban-through-at-least-2042",
+      "headline": "US Senate passes Chinese car ban",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/17/trump-vetoes-new-epstein-files-bill-setting-up-override-vote-thursday",
-      "headline": "Trump Vetoes New Epstein Files Bill",
-      "reason": "max-posts-per-run-reached",
-      "score": 52
     },
     {
       "url": "https://newsfirst.lk/2026/12/17/philippines-vp-duterte-faces-make-or-break-ruling-in-impeachment-trial",
       "headline": "Philippines VP Duterte faces impeachment trial",
-      "reason": "max-posts-per-run-reached",
-      "score": 48
+      "reason": "score-below-threshold (45 < 75)",
+      "score": 45
     }
   ],
   "errors": []
