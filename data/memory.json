@@ -2314,5 +2314,29 @@
     "score": 81,
     "addedAt": "2026-12-16T11:59:50.823Z",
     "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/17/eu-india-sign-mother-of-all-trade-deals",
+    "contentHash": "d48ada03004ce71160db43a33f322fd2c815304aaae298cb8f2c4d2500b7371e",
+    "headline": "EU, India Sign 'Mother of all Trade Deals'",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-17T06:45:10.663Z",
+    "fbPostId": "1278802861974766_122139789675402039",
+    "category": "World",
+    "score": 75,
+    "addedAt": "2026-12-17T06:46:07.701Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/17/special-investigation-into-tremors-reported-from-two-areas-within-two-weeks",
+    "contentHash": "4388420dc905dd9c092b1f7532b76d6fd8376f66413c657f27698896639e7a2a",
+    "headline": "Special Probe Into Tremors in Two Areas",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-17T06:45:10.663Z",
+    "fbPostId": "1278802861974766_122139789771402039",
+    "category": "Sri Lanka",
+    "score": 75,
+    "addedAt": "2026-12-17T06:46:12.440Z",
+    "isShadow": false
   }
 ]
