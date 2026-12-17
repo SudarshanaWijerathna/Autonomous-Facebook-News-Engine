@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/01/human-rights-commission-investigates-custodial-death-at-kobeigane-police-station",
-    "contentHash": "4bea08cdbb872d70b5f8ce04ba2479d41ec4f876807afd9e703f4d37a376a5bd",
-    "headline": "HRCSL Investigates Custodial Death At Kobeigane",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-02T06:57:45.079Z",
-    "fbPostId": "1278802861974766_122131146759402039",
-    "category": "Sri Lanka",
-    "score": 78,
-    "addedAt": "2026-11-02T06:58:39.660Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/02/ceypetco-and-lanka-ioc-increase-fuel-prices",
     "contentHash": "91ba0ed6f24cf9aeea64ab3662fa6b5c5416f7b4aa7ca55cb9de0e9ac07b051f",
     "headline": "Ceypetco and Lanka IOC Increase Fuel Prices",
@@ -2337,6 +2325,18 @@
     "category": "Sri Lanka",
     "score": 75,
     "addedAt": "2026-12-17T06:46:12.440Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/17/former-siriliya-saviya-treasurer-arrested-by-ciaboc-over-rs-10m-hospital-ct-scanner-probe",
+    "contentHash": "29650d776a18c05228c7bfed67eb2744d851ec6bd21c30f07b06b9988da735b7",
+    "headline": "Former Siriliya Saviya Treasurer Arrested",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-17T11:51:17.837Z",
+    "fbPostId": "1278802861974766_122139862935402039",
+    "category": "Sri Lanka",
+    "score": 78,
+    "addedAt": "2026-12-17T11:54:32.129Z",
     "isShadow": false
   }
 ]
