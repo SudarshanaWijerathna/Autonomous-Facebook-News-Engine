@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/02/heavy-showers-and-thundershowers-expected-in-several-areas-this-afternoon",
-    "contentHash": "cd98207e25add4ecb97e9b7302f66aae0ef93f875d9cf26d172d217c204e37ed",
-    "headline": "Heavy Showers and Thundershowers Expected",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-02T17:38:04.156Z",
-    "fbPostId": "1278802861974766_122131240821402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-11-02T17:42:06.596Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/03/northern-line-train-services-suspended-following-deduru-oya-overflow",
     "contentHash": "36196c8ed7ddbded68a11ce4d03cf135fca631a5789a34f65db7fbefa78e300b",
     "headline": "Northern Line Train Services Suspended",
@@ -2325,6 +2313,18 @@
     "category": "Sri Lanka",
     "score": 75,
     "addedAt": "2026-12-17T16:47:16.279Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/18/heavy-showers-above-75mm-expected-in-several-areas",
+    "contentHash": "b8f779b5513062f06a91cd06d7ad7dcdc034a00e9bd450e11440103e133e20af",
+    "headline": "Heavy Showers Above 75mm Expected",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-18T06:00:13.667Z",
+    "fbPostId": "1278802861974766_122140016901402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-18T06:01:12.705Z",
     "isShadow": false
   }
 ]

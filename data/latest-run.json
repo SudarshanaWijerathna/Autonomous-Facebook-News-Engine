@@ -1,19 +1,14 @@
 {
-  "runId": "79a6eba9",
-  "startedAt": "2026-12-17T21:23:03.672Z",
-  "finishedAt": "2026-12-17T21:24:21.190Z",
+  "runId": "e89bdbd4",
+  "startedAt": "2026-12-18T05:59:47.373Z",
+  "finishedAt": "2026-12-18T06:01:12.707Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
+  "afterDedup": 30,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 1,
+  "published": 1,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/12/17/former-siriliya-saviya-treasurer-arrested-by-ciaboc-over-rs-10m-hospital-ct-scanner-probe",
-      "headline": "Former Siriliya Saviya Treasurer Arrested",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
       "headline": "South Asia Emerges As Rare Coral Recovery Success",
@@ -25,45 +20,34 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/17/wind-turbine-tower-collapses-in-norochcholai-three-workers-injured",
-      "headline": "Wind Turbine Tower Collapses In Norochcholai",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/17/sri-lanka-to-gift-original-sri-maha-bodhi-sapling-as-diplomacy-with-russia-turns-70",
-      "headline": "SL to Gift Sri Maha Bodhi Sapling to Russia",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/17/president-calls-for-productive-use-of-government-lands-in-colombo",
-      "headline": "President Pushes for Better Use of State Lands",
+      "url": "https://newsfirst.lk/2026/12/18/dmt-opens-special-unit-to-assist-vehicle-registration-applicants",
+      "headline": "DMT Opens Special Unit",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/17/rainfall-expected-to-increase-across-several-areas-from-tomorrow",
-      "headline": "Rainfall to Increase in Several Areas Tomorrow",
+      "url": "https://newsfirst.lk/2026/12/18/deeghavapi-stupa-collapse-experts-to-discuss-restoration",
+      "headline": "Deeghavapi Stupa Collapse: Experts To Discuss",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/17/colombo-high-court-sentences-man-to-life-imprisonment-over-11-4g-heroin-trafficking",
-      "headline": "Life Imprisonment In 11.4g Heroin Case",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/17/us-senate-passes-chinese-car-ban-through-at-least-2042",
-      "headline": "US Senate passes Chinese car ban",
+      "url": "https://newsfirst.lk/2026/12/18/trump%e2%80%99s-veto-overturned-us-congress-clears-way-for-further-release-of-epstein-files",
+      "headline": "Trump’s Veto Overturned By US Congress",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/17/wellawatte-railway-station-modernisation-begins-under-dream-destination",
-      "headline": "Wellawatte Railway Station Modernisation Begins",
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/18/at-least-13-killed-by-mudslide-in-peruvian-andes",
+      "headline": "At Least 13 Killed by Mudslide in Peruvian Andes",
+      "reason": "score-below-threshold (45 < 75)",
+      "score": 45
     }
   ],
   "errors": []
