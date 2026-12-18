@@ -1,11 +1,11 @@
 {
-  "runId": "839027aa",
-  "startedAt": "2026-12-18T16:24:11.284Z",
-  "finishedAt": "2026-12-18T16:26:08.866Z",
+  "runId": "f05e1a26",
+  "startedAt": "2026-12-18T17:58:07.968Z",
+  "finishedAt": "2026-12-18T17:59:58.036Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 30,
-  "scored": 4,
+  "scored": 6,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -20,12 +20,6 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/18/sri-lanka-to-compile-separate-electoral-register-for-citizens-living-abroad",
-      "headline": "Electoral Register for Citizens Living Abroad",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 82
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/18/pm-calls-for-evidence-based-national-approach-to-child-online-safety",
       "headline": "PM Calls for Evidence-Based Online Child Safety",
       "reason": "score-below-threshold (74 < 75)",
@@ -34,26 +28,33 @@
     {
       "url": "https://newsfirst.lk/2026/12/18/discussion-on-implementing-pucsl-recommendations-on-solar-power-curtailment",
       "headline": "Discussion on Implementing PUCSL Recommendations",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
       "url": "https://newsfirst.lk/2026/12/18/jaffna-to-seek-one-day-national-identity-card-service",
       "headline": "Jaffna to Seek One-Day NIC Service",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    }
-  ],
-  "errors": [
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
     {
-      "url": "https://newsfirst.lk/2026/12/18/mrcc-colombo-coordinates-rescue-of-23-crew-members-from-fire-hit-oil-chemical-tanker",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
+      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/18/research-must-deliver-tangible-benefits-to-society-prime-minister",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
+      "headline": "Research Must Deliver Tangible Benefits - PM",
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     }
-  ]
+  ],
+  "errors": []
 }
