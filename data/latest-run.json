@@ -1,53 +1,37 @@
 {
-  "runId": "e89bdbd4",
-  "startedAt": "2026-12-18T05:59:47.373Z",
-  "finishedAt": "2026-12-18T06:01:12.707Z",
+  "runId": "243c09ca",
+  "startedAt": "2026-12-18T09:15:09.246Z",
+  "finishedAt": "2026-12-18T09:17:01.415Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
+  "afterDedup": 32,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
-      "url": "https://newsfirst.lk/2026/09/02/south-asia-emerges-as-rare-coral-recovery-success-story",
-      "headline": "South Asia Emerges As Rare Coral Recovery Success",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/18/sri-lanka-and-china-hold-inaugural-dialogue-on-maritime-cooperation-in-colombo",
+      "headline": "SL, China Launch Maritime Dialogue in Colombo",
+      "reason": "max-posts-per-run-reached",
+      "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/08/20/sri-lanka-is-south-asia%e2%80%99s-most-favored-nation",
-      "headline": "Sri Lanka Is South Asia’s Most Favored Nation",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/18/dmt-opens-special-unit-to-assist-vehicle-registration-applicants",
-      "headline": "DMT Opens Special Unit",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/18/deeghavapi-stupa-collapse-experts-to-discuss-restoration",
-      "headline": "Deeghavapi Stupa Collapse: Experts To Discuss",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/18/trump%e2%80%99s-veto-overturned-us-congress-clears-way-for-further-release-of-epstein-files",
-      "headline": "Trump’s Veto Overturned By US Congress",
-      "reason": "score-below-threshold (62 < 75)",
+      "url": "https://newsfirst.lk/2026/12/18/research-must-deliver-tangible-benefits-to-society-prime-minister",
+      "headline": "Research Must Deliver Tangible Benefits - PM",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
-      "headline": "Crypto Thefts Soar Past $9bn to New High",
-      "reason": "score-below-threshold (62 < 75)",
+      "url": "https://newsfirst.lk/2026/12/18/jaffna-to-seek-one-day-national-identity-card-service",
+      "headline": "Jaffna to Seek One-Day NIC Service",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/18/at-least-13-killed-by-mudslide-in-peruvian-andes",
-      "headline": "At Least 13 Killed by Mudslide in Peruvian Andes",
-      "reason": "score-below-threshold (45 < 75)",
-      "score": 45
+      "url": "https://newsfirst.lk/2026/12/18/sri-lanka-police-urges-drivers-to-follow-road-rules-during-festive-season",
+      "headline": "SL Police Urges Drivers to Follow Road Rules",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     }
   ],
   "errors": []
