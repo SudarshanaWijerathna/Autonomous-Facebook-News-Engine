@@ -1,7 +1,7 @@
 {
-  "runId": "583d0026",
-  "startedAt": "2026-12-19T15:31:34.804Z",
-  "finishedAt": "2026-12-19T15:32:52.335Z",
+  "runId": "24c9e165",
+  "startedAt": "2026-12-19T17:27:12.740Z",
+  "finishedAt": "2026-12-19T17:28:23.159Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 28,
@@ -30,20 +30,14 @@
       "reason": "batch-cross-source-duplicate-of-hiru-news-en (sim=1.00)"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/one-person-shot-dead-at-galle-railway-station-restaurent",
-      "headline": "One Person Shot At Galle Railway Station",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 81
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/19/deegavapi-maha-seya-collapse-president-orders-expedited-restoration",
       "headline": "Deegavapi: President Orders Swift Restoration",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/government-to-intensify-crackdown-on-drug-trafficking-and-organised-crime-in-2027",
-      "headline": "Drug And Crime Crackdown To Intensify In 2027",
+      "url": "https://newsfirst.lk/2026/12/19/president-discusses-doctors%e2%80%99-allowances-vehicle-permits-with-gmoa",
+      "headline": "President AKD Meets GMOA",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 76
     },
@@ -60,10 +54,16 @@
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
       "reason": "score-below-threshold (62 < 65)",
       "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (48 < 65)",
+      "score": 48
     }
   ],
   "errors": []
