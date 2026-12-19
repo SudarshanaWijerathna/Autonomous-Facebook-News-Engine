@@ -1,14 +1,19 @@
 {
-  "runId": "0df117e7",
-  "startedAt": "2026-12-19T08:56:53.488Z",
-  "finishedAt": "2026-12-19T08:58:14.412Z",
+  "runId": "b7290cd3",
+  "startedAt": "2026-12-19T10:55:42.264Z",
+  "finishedAt": "2026-12-19T10:56:56.156Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
+  "afterDedup": 28,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 0,
+  "published": 0,
   "skipped": [
+    {
+      "url": "https://newsfirst.lk/2026/12/19/s-f-jagath-brought-back-to-sri-lanka-from-dubai",
+      "headline": "S.F. Jagath Brought Back To Sri Lanka",
+      "reason": "exact-duplicate-in-memory"
+    },
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
       "headline": "Sri Lanka Tourist Arrivals Hit Record in 2026",
@@ -17,37 +22,48 @@
     {
       "url": "https://newsfirst.lk/2026/12/19/s-f-jagath-brought-back-to-sri-lanka-from-dubai",
       "headline": "S.F. Jagath Brought Back To Sri Lanka From Dubai",
-      "reason": "url-duplicate-within-batch"
+      "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/government-to-intensify-crackdown-on-drug-trafficking-and-organised-crime-in-2027",
-      "headline": "Drug And Crime Crackdown To Intensify In 2027",
+      "url": "https://hirunews.lk/english/508315/france-faces-fresh-protests-amid-christmas-shopping-rush",
+      "headline": "France faces fresh protests amid Christmas shopping rush",
+      "reason": "batch-cross-source-duplicate-of-hiru-news-en (sim=1.00)"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deegavapi-maha-seya-collapse-president-orders-expedited-restoration",
+      "headline": "Deegavapi: President Orders Swift Restoration",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/six-arrested-with-suspected-drugs-off-dondra-coast",
-      "headline": "Six Arrested With Drugs Off Dondra Coast",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
+      "url": "https://newsfirst.lk/2026/12/19/president-discusses-doctors%e2%80%99-allowances-vehicle-permits-with-gmoa",
+      "headline": "President AKD Meets GMOA",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
     },
     {
-      "url": "https://newsfirst.lk/2026/09/03/op-ed-what-one-small-clinic-tells-us-about-sri-lanka-s-future",
-      "headline": "Op Ed: What One Small Clinic Tells Us About SL",
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/19/man-dies-in-house-fire-in-negombo",
+      "headline": "Man Dies In House Fire In Negombo",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/magnitude-7-2-earthquake-strikes-off-hokkaido-no-damage-reported",
       "headline": "Magnitude 7.2 Earthquake Strikes Off Hokkaido",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (45 < 75)",
-      "score": 45
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     }
   ],
   "errors": []
