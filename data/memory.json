@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/03/northern-line-train-services-suspended-following-deduru-oya-overflow",
-    "contentHash": "36196c8ed7ddbded68a11ce4d03cf135fca631a5789a34f65db7fbefa78e300b",
-    "headline": "Northern Line Train Services Suspended",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-03T15:40:27.086Z",
-    "fbPostId": "1278802861974766_122131388871402039",
-    "category": "Sri Lanka",
-    "score": 81,
-    "addedAt": "2026-11-03T15:43:00.822Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/03/key-representative-of-dubai-based-crime-syndicate-arrested-in-wellampitiya-with-over-1kg-of-ice",
-    "contentHash": "4aa9399f9299b0ae5f3193803a302e6bc722a483e1f26a541ded3b0140db5e05",
-    "headline": "Dubai-Based Crime Syndicate Arrested",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-03T15:40:27.086Z",
-    "fbPostId": "1278802861974766_122131388973402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-11-03T15:43:06.154Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/03/cabinet-approves-contract-to-upgrade-kolonnawa-substation-for-100-mwh-battery-storage-system",
-    "contentHash": "2164fa7be7d65c2d0e848f0d855bd54d56c70c77dbfbc339c179aa58e956756e",
-    "headline": "Contract to Dev BESS in Kolonnawa Substation",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-03T21:10:16.546Z",
-    "fbPostId": "1278802861974766_122131443561402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-11-03T21:11:13.791Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/03/sri-lanka%e2%80%99s-biggest-economic-challenge-may-not-be-debt-but-ageing",
-    "contentHash": "0dde03e2c75789a1b0d80f55c9803d82a8be3df04bb98cebdd7dca5d40625334",
-    "headline": "Population Shift Could Reshape the Economy",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-03T22:24:08.213Z",
-    "fbPostId": "1278802861974766_122131451967402039",
-    "category": "Business",
-    "score": 82,
-    "addedAt": "2026-11-03T22:25:38.369Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/04/landslides-disrupt-nanu-oyabadulla-train-services",
     "contentHash": "6e147a9d08fa498103b7e7fc67876dd802986734de169b5b42c71741c536bdef",
     "headline": "Landslides Disrupt Nanu Oya–Badulla Train Services",
@@ -2373,6 +2325,30 @@
     "category": "Business",
     "score": 85,
     "addedAt": "2026-12-18T14:36:02.005Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/18/diana-gamage-sentenced-to-one-year-in-prison-over-forged-birth-certificate",
+    "contentHash": "2ade43aee0852ca96093035f439f0ace20d31f76f51440581a0d739aa1649606",
+    "headline": "Diana Gamage Sentenced to One Year in Prison",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-19T05:49:13.585Z",
+    "fbPostId": "1278802861974766_122140258635402039",
+    "category": "Sri Lanka",
+    "score": 88,
+    "addedAt": "2026-12-19T05:50:06.617Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/19/police-urge-firearm-owners-to-renew-licences-or-surrender-weapons",
+    "contentHash": "95998c4403ff4f5eeb0074d25a9b0c8eec09a094e4b941ffe0030f5161dcbb62",
+    "headline": "Police Urge Firearm Licence Renewals or Surrender",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-19T05:49:13.585Z",
+    "fbPostId": "1278802861974766_122140258713402039",
+    "category": "Sri Lanka",
+    "score": 75,
+    "addedAt": "2026-12-19T05:50:11.584Z",
     "isShadow": false
   }
 ]
