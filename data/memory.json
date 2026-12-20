@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/05/education-ministry-issues-new-circular-on-school-timetables-under-new-education-reforms",
-    "contentHash": "28104896ae5209215910997312ee269d4cd562bfd48514f645eb471a2dcca62f",
-    "headline": "Education Ministry Issues New Circular",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-05T10:28:52.416Z",
-    "fbPostId": "1278802861974766_122131719363402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-05T10:30:36.382Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/05/sri-lanka-delays-mandatory-tin-certificate-rule-until-april-2027",
     "contentHash": "f9143ea1559d450ef0d9bd2b3794a505de23044de76891062dbc0fdf99bf9eb0",
     "headline": "Sri Lanka Delays Mandatory TIN Certificate Rule",
@@ -2361,6 +2349,30 @@
     "category": "Sri Lanka",
     "score": 78,
     "addedAt": "2026-12-20T09:06:10.083Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/20/army-lieutenant-colonel-arrested-over-alleged-links-to-easter-sunday-attacks",
+    "contentHash": "24ad6565a488c8f9ba50e8aac20ae6d106797a9d66b230e00a3a03fd3923c1ea",
+    "headline": "Lieutenant Colonel Arrested Over Easter Attack",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-20T11:00:22.044Z",
+    "fbPostId": "1278802861974766_122140590765402039",
+    "category": "Breaking",
+    "score": 93,
+    "addedAt": "2026-12-20T11:01:24.119Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/20/red-marine-warning-issued-over-low-pressure-area-in-bay-of-bengal",
+    "contentHash": "21f6c4de9c59982516f30d5b72387817e39f4abc92018d6b1b3a2373a9bb4baf",
+    "headline": "Red Marine Warning Issued Over Bay Of Bengal",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-20T11:00:22.044Z",
+    "fbPostId": "1278802861974766_122140590825402039",
+    "category": "Sri Lanka",
+    "score": 81,
+    "addedAt": "2026-12-20T11:01:28.484Z",
     "isShadow": false
   }
 ]

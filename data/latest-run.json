@@ -1,13 +1,13 @@
 {
-  "runId": "76d14528",
-  "startedAt": "2026-12-20T09:04:49.440Z",
-  "finishedAt": "2026-12-20T09:06:10.084Z",
+  "runId": "02101f1f",
+  "startedAt": "2026-12-20T10:59:56.667Z",
+  "finishedAt": "2026-12-20T11:01:28.486Z",
   "shadowMode": false,
-  "discovered": 32,
-  "afterDedup": 31,
+  "discovered": 12,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,33 +15,32 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/20/a-society%e2%80%99s-values-are-reflected-in-how-it-respects-protects-and-creates-opportunities-for-children-pm",
-      "headline": "PM Speaks Regarding Oppurtunities for the Youth",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/20/low-pressure-system-near-sri-lanka-heavy-rainfall-expected-in-several-areas",
+      "headline": "Heavy Rainfall Expected In Several Areas",
+      "reason": "exact-duplicate-in-memory"
     },
     {
       "url": "https://newsfirst.lk/2026/12/20/police-step-up-security-ahead-of-christmas-and-new-year-festivities",
       "headline": "Police Step Up Security Ahead Of Festive Season",
-      "reason": "score-below-threshold (68 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/20/foreign-minister-vijitha-herath-visits-st-petersburg-to-strengthen-bilateral-and-city-to-city-cooperation",
       "headline": "Vijitha Herath Visits St. Petersburg",
-      "reason": "score-below-threshold (68 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/20/us-secretary-of-state-marco-rubio-orders-deportation-of-somali-refugees-without-permanent-residency-in-us",
       "headline": "Marco Rubio Orders Deportation Of Somali Refugees",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],
