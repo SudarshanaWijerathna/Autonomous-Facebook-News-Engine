@@ -1,10 +1,10 @@
 {
-  "runId": "55b274bd",
-  "startedAt": "2026-12-20T15:44:14.917Z",
-  "finishedAt": "2026-12-20T15:45:32.466Z",
+  "runId": "2ba5ba7f",
+  "startedAt": "2026-12-20T20:36:54.452Z",
+  "finishedAt": "2026-12-20T20:38:04.381Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 30,
+  "afterDedup": 29,
   "scored": 6,
   "selected": 0,
   "published": 0,
@@ -12,6 +12,11 @@
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
       "headline": "Sri Lanka Tourist Arrivals Hit Record in 2026",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/20/red-marine-warning-issued-over-low-pressure-area-in-bay-of-bengal",
+      "headline": "Red Marine Warning Issued Over Bay Of Bengal",
       "reason": "exact-duplicate-in-memory"
     },
     {
@@ -26,22 +31,22 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/20/can-christmas-decorations-on-your-vehicle-get-you-into-trouble",
-      "headline": "Can Christmas Car Decor Get You In Trouble?",
+      "url": "https://newsfirst.lk/2026/12/20/three-indian-fishermen-held-with-over-two-tonnes-of-beedi-leaves",
+      "headline": "Indian Fishermen Held With Beedi Leaves",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/20/inside-the-battle-for-t20-supremacy-how-the-iplpsl-rivalry-entered-a-new-era",
-      "headline": "Inside the Battle for T20 Supremacy",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/20/a-society%e2%80%99s-values-are-reflected-in-how-it-respects-protects-and-creates-opportunities-for-children-pm",
-      "headline": "PM Speaks Regarding Oppurtunities for the Youth",
+      "url": "https://newsfirst.lk/2026/12/20/19-arrested-in-udawalawe-hotel-raid",
+      "headline": "19 Arrested In Udawalawe Hotel Raid",
       "reason": "score-below-threshold (65 < 75)",
       "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
@@ -52,8 +57,8 @@
     {
       "url": "https://newsfirst.lk/2026/12/20/240-outstanding-a-l-students-honoured-in-north-central-province",
       "headline": "240 Students Honoured In North Central Province",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "score-below-threshold (58 < 75)",
+      "score": 58
     }
   ],
   "errors": []
