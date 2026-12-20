@@ -1,45 +1,39 @@
 {
-  "runId": "db44b21b",
-  "startedAt": "2026-12-19T20:23:06.851Z",
-  "finishedAt": "2026-12-19T20:24:12.583Z",
+  "runId": "9d883ece",
+  "startedAt": "2026-12-20T05:45:41.746Z",
+  "finishedAt": "2026-12-20T05:47:01.348Z",
   "shadowMode": false,
-  "discovered": 12,
-  "afterDedup": 10,
+  "discovered": 32,
+  "afterDedup": 30,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 1,
+  "published": 1,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/12/19/s-f-jagath-brought-back-to-sri-lanka-from-dubai",
-      "headline": "S.F. Jagath Brought Back To Sri Lanka",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
       "headline": "Sri Lanka Tourist Arrivals Hit Record in 2026",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deegavapi-maha-seya-collapse-president-orders-expedited-restoration",
-      "headline": "Deegavapi: President Orders Swift Restoration",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "url": "https://hirunews.lk/english/508388/yemens-houthis-say-they-hit-power-stations-in-saudi-arabias-jazan-region",
+      "headline": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+      "reason": "batch-cross-source-duplicate-of-hiru-news-en (sim=1.00)"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/president-discusses-doctors%e2%80%99-allowances-vehicle-permits-with-gmoa",
-      "headline": "President AKD Meets GMOA",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/12/20/nearly-175-statements-recorded-in-sri-lanka%e2%80%99s-coal-import-probe",
+      "headline": "Nearly 175 Statements Recorded In Coal Probe",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/low-pressure-area-develops-southeast-of-sri-lanka-rough-seas-expected",
-      "headline": "Low-Pressure Area Develops Southeast Of Sri Lanka",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/12/20/sltb-deploys-150-extra-buses-for-festive-season",
+      "headline": "SLTB Deploys 150 Extra Buses For Festive Season",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/man-dies-in-house-fire-in-negombo",
-      "headline": "Man Dies In House Fire In Negombo",
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
@@ -50,10 +44,10 @@
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
+      "url": "https://newsfirst.lk/2026/12/20/legal-action-to-be-taken-against-vehicles-blocking-access-at-metro-bus-stops",
+      "headline": "Legal Action Over Vehicles Blocking Metro Bus Stop",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []

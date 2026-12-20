@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/04/landslides-disrupt-nanu-oyabadulla-train-services",
-    "contentHash": "6e147a9d08fa498103b7e7fc67876dd802986734de169b5b42c71741c536bdef",
-    "headline": "Landslides Disrupt Nanu Oya–Badulla Train Services",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-04T15:53:13.309Z",
-    "fbPostId": "1278802861974766_122131586337402039",
-    "category": "Sri Lanka",
-    "score": 72,
-    "addedAt": "2026-11-04T15:59:48.304Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/04/katugastota-warehouse-fire-brought-under-control",
-    "contentHash": "18226fe065dce88da032440810cbf63a563d83371008740a2d32e84e721e07d8",
-    "headline": "Katugastota Warehouse Fire Brought Under Control",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-04T15:53:13.311Z",
-    "fbPostId": "1278802861974766_122131586421402039",
-    "category": "Sri Lanka",
-    "score": 68,
-    "addedAt": "2026-11-04T15:59:53.408Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/05/education-ministry-issues-new-circular-on-school-timetables-under-new-education-reforms",
     "contentHash": "28104896ae5209215910997312ee269d4cd562bfd48514f645eb471a2dcca62f",
     "headline": "Education Ministry Issues New Circular",
@@ -2361,6 +2337,18 @@
     "category": "Sri Lanka",
     "score": 76,
     "addedAt": "2026-12-19T08:58:14.411Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/20/s-f-jagath-brought-back-from-dubai-72-hour-detention-order-obtained",
+    "contentHash": "4406504520d40abc13f9f529261e2f17f8c49937e39a69707ac1b99f6df56884",
+    "headline": "S.F. Jagath Brought Back From Dubai",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-20T05:46:12.207Z",
+    "fbPostId": "1278802861974766_122140554927402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-20T05:47:01.347Z",
     "isShadow": false
   }
 ]
