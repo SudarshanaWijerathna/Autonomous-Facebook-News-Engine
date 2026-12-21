@@ -1,13 +1,13 @@
 {
-  "runId": "6b1983eb",
-  "startedAt": "2026-12-21T13:24:43.990Z",
-  "finishedAt": "2026-12-21T13:26:23.074Z",
+  "runId": "60ec73db",
+  "startedAt": "2026-12-21T17:26:23.147Z",
+  "finishedAt": "2026-12-21T17:28:08.748Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 31,
+  "afterDedup": 30,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,33 +15,32 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2026/12/21/air-quality-at-unhealthy-levels-in-three-provinces-cea",
+      "headline": "Air Quality At Unhealthy Levels In Three Provinces",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/21/cse-updates-s-p-sl-20-three-companies-added-in-year-end-rebalance",
       "headline": "CSE Updates S&P SL 20",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/21/jaffna-entrepreneur-jekhan-aruliah-honoured-with-mbe-at-windsor-castle",
-      "headline": "Jekhan Aruliah Honoured With MBE At Windsor Castle",
-      "reason": "score-below-threshold (65 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2026/12/21/who-highlights-progress-in-sri-lanka%e2%80%99s-health-sector-in-2025",
-      "headline": "WHO Highlights Progress in Sri Lanka’s Health Sect",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "url": "https://newsfirst.lk/2026/12/21/developed-nawinna-public-sports-ground-to-be-opened-to-the-public-tomorrow",
+      "headline": "Nawinna Public Sports Ground to Be Opened",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/21/avish-silva-claims-back-to-back-podiums-at-iame-uae-bambino-cup",
-      "headline": "Avish Silva Claims Back-to-Back Podiums",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/21/four-seasons-singer-frankie-valli-has-died-aged-92",
-      "headline": "Four Seasons singer Frankie Valli has died aged 92",
-      "reason": "score-below-threshold (62 < 75)",
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],

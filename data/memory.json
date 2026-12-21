@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/06/red-notice-fugitive-kaivaru-muthu-arrested-at-bia-after-deportation",
-    "contentHash": "d1ea245c0ed27b64e07980815ccd6b39400f23e56cdccaa6d90b6f23b15924df",
-    "headline": "Red Notice Fugitive 'Kaivaru Muthu' Arrested",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-06T15:30:47.360Z",
-    "fbPostId": "1278802861974766_122131944975402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-11-06T15:31:49.219Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/06/540-polish-visitors-arrive-in-sri-lanka-in-a-single-day",
-    "contentHash": "1b7582911e27966d789fcb6389b693e683659291cb0886ac99689fc9760d663f",
-    "headline": "540 Polish Visitors Arrive in a Single Day",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-06T15:30:47.360Z",
-    "fbPostId": "1278802861974766_122131945083402039",
-    "category": "Business",
-    "score": 68,
-    "addedAt": "2026-11-06T15:31:55.395Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/06/traffic-grinds-to-a-halt-after-floodwaters-inundate-colombo-streets",
     "contentHash": "33373fa5caaecc56e4849960c91c29bac50562439373fe3e87451698d177575e",
     "headline": "Floodwaters Inundate Colombo Streets",
@@ -2313,6 +2289,30 @@
     "category": "Sri Lanka",
     "score": 85,
     "addedAt": "2026-12-21T13:26:23.072Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/21/who-highlights-progress-in-sri-lanka%e2%80%99s-health-sector-in-2025",
+    "contentHash": "139ca5b2580443dd605069e48b30698c94125d61e9de8c5ca297c874f0410cc2",
+    "headline": "WHO Highlights Progress in Sri Lanka’s Health Sect",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-21T17:26:54.614Z",
+    "fbPostId": "1278802861974766_122141065527402039",
+    "category": "Sri Lanka",
+    "score": 68,
+    "addedAt": "2026-12-21T17:28:03.774Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/21/avish-silva-claims-back-to-back-podiums-at-iame-uae-bambino-cup",
+    "contentHash": "da30b9d01f0569f3fce9ea91c09bf266a7314cbdb1c5a9e166822087bf69691b",
+    "headline": "Avish Silva Claims Back-to-Back Podiums",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-21T17:26:54.614Z",
+    "fbPostId": "1278802861974766_122141065641402039",
+    "category": "Sports",
+    "score": 68,
+    "addedAt": "2026-12-21T17:28:08.746Z",
     "isShadow": false
   }
 ]
