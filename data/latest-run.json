@@ -1,11 +1,11 @@
 {
-  "runId": "2ba5ba7f",
-  "startedAt": "2026-12-20T20:36:54.452Z",
-  "finishedAt": "2026-12-20T20:38:04.381Z",
+  "runId": "f30a118c",
+  "startedAt": "2026-12-21T10:12:44.396Z",
+  "finishedAt": "2026-12-21T10:14:09.315Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 29,
-  "scored": 6,
+  "afterDedup": 30,
+  "scored": 5,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -15,38 +15,15 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/20/red-marine-warning-issued-over-low-pressure-area-in-bay-of-bengal",
-      "headline": "Red Marine Warning Issued Over Bay Of Bengal",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://hirunews.lk/english/508698/china-detains-60-people-in-diseased-pork-scandal",
+      "headline": "China detains 60 people in diseased pork scandal",
+      "reason": "batch-cross-source-duplicate-of-news-first-en (sim=1.00)"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/20/army-lieutenant-colonel-arrested-over-alleged-links-to-easter-sunday-attacks",
-      "headline": "Lieutenant Colonel Arrested Over Easter Attack",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/20/police-name-6-parking-lots-to-save-time-in-colombo",
-      "headline": "Police Name 6 Parking Lots To Save Time In Colombo",
+      "url": "https://newsfirst.lk/2026/12/21/cse-updates-s-p-sl-20-three-companies-added-in-year-end-rebalance",
+      "headline": "CSE Updates S&P SL 20",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/20/three-indian-fishermen-held-with-over-two-tonnes-of-beedi-leaves",
-      "headline": "Indian Fishermen Held With Beedi Leaves",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/20/19-arrested-in-udawalawe-hotel-raid",
-      "headline": "19 Arrested In Udawalawe Hotel Raid",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
@@ -55,11 +32,29 @@
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/20/240-outstanding-a-l-students-honoured-in-north-central-province",
-      "headline": "240 Students Honoured In North Central Province",
-      "reason": "score-below-threshold (58 < 75)",
-      "score": 58
+      "url": "https://newsfirst.lk/2026/12/21/four-seasons-singer-frankie-valli-has-died-aged-92",
+      "headline": "Four Seasons singer Frankie Valli has died aged 92",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/21/israeli-pm-eisenkot-says-government-will-not-surrender-after-protests-turn-violent",
+      "headline": "Eisenkot says government 'will not surrender'",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/21/sri-lanka-and-unicef-discuss-strengthening-cooperation-on-child-welfare",
+      "headline": "Sri Lanka, UNICEF Discuss Child Welfare Ties",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/21/china-detains-60-people-in-diseased-pork-scandal",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
