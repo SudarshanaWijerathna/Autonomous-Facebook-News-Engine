@@ -1,13 +1,13 @@
 {
-  "runId": "bebde390",
-  "startedAt": "2026-12-21T21:26:08.015Z",
-  "finishedAt": "2026-12-21T21:27:50.446Z",
+  "runId": "f900897e",
+  "startedAt": "2026-12-21T22:41:07.497Z",
+  "finishedAt": "2026-12-21T22:42:17.489Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 28,
-  "scored": 5,
-  "selected": 1,
-  "published": 1,
+  "afterDedup": 27,
+  "scored": 6,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/21/who-highlights-progress-in-sri-lanka%e2%80%99s-health-sector-in-2025",
@@ -25,15 +25,20 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2026/12/21/supermoon-in-sri-lanka-after-eight-years",
+      "headline": "Supermoon in Sri Lanka After Eight Years",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/21/air-quality-at-unhealthy-levels-in-three-provinces-cea",
       "headline": "Air Quality At Unhealthy Levels In Three Provinces",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/21/jaffna-entrepreneur-jekhan-aruliah-honoured-with-mbe-at-windsor-castle",
-      "headline": "Jekhan Aruliah Honoured With MBE At Windsor Castle",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "url": "https://newsfirst.lk/2026/12/21/who-injects-lkr-40-million-to-supercharge-sri-lanka%e2%80%99s-hospital-labs-against-superbugs-and-future-pandemics",
+      "headline": "WHO Injects LKR 40 Million to SL Hospital Labs",
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
       "url": "https://newsfirst.lk/2026/12/21/cse-updates-s-p-sl-20-three-companies-added-in-year-end-rebalance",
@@ -42,23 +47,29 @@
       "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
-      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "url": "https://newsfirst.lk/2026/12/21/jaffna-entrepreneur-jekhan-aruliah-honoured-with-mbe-at-windsor-castle",
+      "headline": "Jekhan Aruliah Honoured With MBE At Windsor Castle",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/21/developed-nawinna-public-sports-ground-to-be-opened-to-the-public-tomorrow",
+      "headline": "Nawinna Public Sports Ground to Be Opened",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/21/foreign-minister-vijitha-herath-meets-minister-of-information-communication-technology-and-innovation-of-rwanda",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
