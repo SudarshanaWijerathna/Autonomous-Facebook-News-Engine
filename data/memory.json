@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/05/sri-lanka-delays-mandatory-tin-certificate-rule-until-april-2027",
-    "contentHash": "f9143ea1559d450ef0d9bd2b3794a505de23044de76891062dbc0fdf99bf9eb0",
-    "headline": "Sri Lanka Delays Mandatory TIN Certificate Rule",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-05T13:24:59.693Z",
-    "fbPostId": "1278802861974766_122131743021402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-05T13:26:47.959Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/05/rs-3-bn-drug-haul-proves-smugglers-can-no-longer-outsmart-sri-lanka-navy",
-    "contentHash": "ffb1411710ce1dbfec37a3f9049f0331df7109d325b7f8a21cd1f2eff40a1270",
-    "headline": "Smugglers Can No Longer Outsmart Sri Lanka Navy",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-05T13:24:59.694Z",
-    "fbPostId": "1278802861974766_122131743129402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-11-05T13:26:54.077Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/05/gsp-safe-for-now-eu-india-trade-deal-could-challenge-sri-lanka%e2%80%99s-export-edge",
-    "contentHash": "0606d37ed89c58fa01ed4be22a4c5a73f7a6b19013392ca1a4ea9c07c5d0a12f",
-    "headline": "EU-India Trade Deal Could Challenge Export Edge",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-05T18:09:52.029Z",
-    "fbPostId": "1278802861974766_122131787361402039",
-    "category": "Business",
-    "score": 75,
-    "addedAt": "2026-11-05T18:11:17.819Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/06/trust-amendment-bill-passed-mandating-oversight-of-over-500-trusts",
-    "contentHash": "62ecc7d71fb269418d1350dc27de8b792eecbff0fc13e64a7c55624a13dcfcb9",
-    "headline": "Trust Amendment Bill Passed",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-06T07:29:25.850Z",
-    "fbPostId": "1278802861974766_122131881873402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-11-06T07:30:20.407Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/06/over-200-additional-buses-for-deepavali-travel",
-    "contentHash": "20ddcae7e3284c71a498b55b4b7732b2dc56aa5dcca576dc2a11571e16860277",
-    "headline": "Over 200 Additional Buses for Deepavali Travel",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-06T07:29:25.850Z",
-    "fbPostId": "1278802861974766_122131881951402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-11-06T07:30:25.138Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/06/jordan-security-officer-killed-outside-sri-lankan-embassy-in-amman",
-    "contentHash": "a0816268530661c1e062df9bf42123a54a48e5cc7779a45c76108724ce9d67c6",
-    "headline": "Jordan Cop Killed Outside Sri Lankan Embassy",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-06T10:30:37.812Z",
-    "fbPostId": "1278802861974766_122131902081402039",
-    "category": "World",
-    "score": 75,
-    "addedAt": "2026-11-06T10:31:38.020Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/06/red-notice-fugitive-kaivaru-muthu-arrested-at-bia-after-deportation",
     "contentHash": "d1ea245c0ed27b64e07980815ccd6b39400f23e56cdccaa6d90b6f23b15924df",
     "headline": "Red Notice Fugitive 'Kaivaru Muthu' Arrested",
@@ -2373,6 +2301,18 @@
     "category": "Sri Lanka",
     "score": 81,
     "addedAt": "2026-12-20T11:01:28.484Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/21/air-quality-at-unhealthy-levels-in-three-provinces-cea",
+    "contentHash": "82dd139f0c3be73b3c8a156f0f304982502d2643d55c8d0addbef9bb815df3f8",
+    "headline": "Air Quality At Unhealthy Levels In Three Provinces",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-21T13:25:10.889Z",
+    "fbPostId": "1278802861974766_122141010261402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-21T13:26:23.072Z",
     "isShadow": false
   }
 ]
