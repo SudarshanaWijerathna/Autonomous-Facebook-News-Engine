@@ -1,13 +1,13 @@
 {
-  "runId": "bdf8bf4d",
-  "startedAt": "2026-12-22T07:08:34.425Z",
-  "finishedAt": "2026-12-22T07:10:24.245Z",
+  "runId": "79c3b501",
+  "startedAt": "2026-12-22T09:54:26.317Z",
+  "finishedAt": "2026-12-22T09:55:54.273Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 31,
-  "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "scored": 5,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,29 +15,35 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/22/india-wants-a-bridge-to-sri-lanka-but-colombo%e2%80%99s-final-decision-remains-unclear",
+      "headline": "Sri Lanka Agrees to Initial Study on India Bridge",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 82
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/22/india-flags-spy-ships-and-submarines-as-security-threats-in-waters-around-sri-lanka",
+      "headline": "India Flags Spy Ships and Submarines as Threats",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 81
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/22/vijitha-herath-meets-rwandan-sports-minister",
+      "headline": "Vijitha Herath Meets Rwandan Sports Minister",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
       "headline": "Crypto Thefts Soar Past $9bn to New High",
-      "reason": "max-posts-per-run-reached",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/22/vijitha-herath-meets-rwandan-sports-minister",
-      "headline": "Vijitha Herath Meets Rwandan Sports Minister",
-      "reason": "max-posts-per-run-reached",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/22/archaeological-advisory-council-to-inspect-damaged-deeghavapi-stupa",
-      "headline": "Council To Inspect Damaged Deeghavapi Stupa",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
