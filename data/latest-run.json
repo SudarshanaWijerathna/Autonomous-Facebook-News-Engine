@@ -1,11 +1,11 @@
 {
-  "runId": "c8723209",
-  "startedAt": "2026-12-22T19:48:14.332Z",
-  "finishedAt": "2026-12-22T19:49:43.368Z",
+  "runId": "79fb3e4b",
+  "startedAt": "2026-12-22T20:55:59.798Z",
+  "finishedAt": "2026-12-22T20:57:32.577Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 29,
-  "scored": 6,
+  "scored": 5,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -25,15 +25,15 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/22/tax-revenue-soars-past-rs-2-6-trillion-as-ird-beats-2026-target",
-      "headline": "Tax Revenue Soars Past Rs. 2.6 Trillion",
-      "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 83
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/22/india-flags-spy-ships-and-submarines-as-security-threats-in-waters-around-sri-lanka",
       "headline": "India Flags Spy Ships and Submarines as Threats",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 85
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/22/tax-revenue-soars-past-rs-2-6-trillion-as-ird-beats-2026-target",
+      "headline": "Tax Revenue Soars Past Rs. 2.6 Trillion",
+      "reason": "category-cap-reached (Business: 1/1 today)",
       "score": 81
     },
     {
@@ -43,23 +43,23 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/22/cabinet-approves-gazetting-of-national-transport-safety-commission-and-motor-traffic-amendment-bills",
-      "headline": "Cabinet Approves Transport Safety Bills",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/22/sri-lankan-leopard-cubs-born-in-uk-a-lot-more-active",
-      "headline": "Sri Lankan Leopard Cubs Born In UK 'More Active'",
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/22/india-bans-foreigners-from-joining-anti-government-protests",
-      "headline": "India Bans Foreigners From Joining Protests",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/22/katchatheevu-india-stands-by-agreements-recognising-sri-lanka%e2%80%99s-maritime-boundary",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
