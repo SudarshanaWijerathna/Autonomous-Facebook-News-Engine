@@ -1,65 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/07/over-100mm-of-rain-in-under-an-hour-triggers-flash-floods-in-colombo-met-chief-warns-of-intense-downpours-and-blocked-drains-worsening-flood-risks",
-    "contentHash": "03dfdb1e75ad6e3e5ba97e182c6ad33c8e17a58b91f3bbc5d11ae349901842f6",
-    "headline": "Over 100mm of Rain Triggers Flash Flooding in CMB",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-08T06:48:16.120Z",
-    "fbPostId": "1278802861974766_122132251089402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-08T06:49:13.205Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/07/pta-replacement-and-organised-crime-bills-won-t-be-rushed-through-parliament-president",
-    "contentHash": "f9c9f82339872a83b27b7ccbc03bfe1560cc5f367240461a69cc91b336c1835e",
-    "headline": "PTA and Organised Crime Bills Need Broad Consensus",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-08T06:48:16.120Z",
-    "fbPostId": "1278802861974766_122132251197402039",
-    "category": "Sri Lanka",
-    "score": 75,
-    "addedAt": "2026-11-08T06:49:17.717Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/07/paye-tax-relief-government-eyes-further-increase-in-tax-free-threshold",
-    "contentHash": "1cc89ae2cb1a9b8346f47407109718b3a690fe500da750e21564d5a162697d7b",
-    "headline": "PAYE Tax Relief Expected In Budget",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-08T09:57:06.697Z",
-    "fbPostId": "1278802861974766_122132277657402039",
-    "category": "Business",
-    "score": 81,
-    "addedAt": "2026-11-08T09:58:01.300Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/08/taavi-samaraweera-makes-history-with-sensational-double-gold-triumph",
-    "contentHash": "ea3b1f3b8549de2d9790fd3ffed5b081f7a5af2f797e85da232555a213e0bd58",
-    "headline": "Taavi Makes History with Double Gold Triumph",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-08T09:57:06.696Z",
-    "fbPostId": "1278802861974766_122132277741402039",
-    "category": "Sports",
-    "score": 76,
-    "addedAt": "2026-11-08T09:58:05.387Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/08/32-chinese-nationals-arrested-in-panadura-over-suspected-online-financial-fraud",
-    "contentHash": "bed5cb35ea8ab07f5b07c4f5e0825d2f8c5bbb20ad579ff1110f4fef95a21f1d",
-    "headline": "32 Arrested in Panadura Financial Fraud Bust",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-08T14:40:37.592Z",
-    "fbPostId": "1278802861974766_122132318715402039",
-    "category": "Sri Lanka",
-    "score": 78,
-    "addedAt": "2026-11-08T14:41:32.923Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/08/sri-lanka-to-launch-first-ever-passenger-drone-service",
     "contentHash": "0ac60dacfb285b4a0aeaef7cca4a2495c5f5cac8a456d5715b10e38f43d4ff99",
     "headline": "Sri Lanka Unveils Passenger Drones",
@@ -2337,6 +2277,30 @@
     "category": "Sri Lanka",
     "score": 75,
     "addedAt": "2026-12-23T06:43:48.430Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/23/2-000-traders-face-legal-action-over-festive-season-violations",
+    "contentHash": "fd3bc5d7ed1ed56fa7ef84870e9f55ba8260dda1104bf4d2142ce84562bbcfe1",
+    "headline": "2,000 Traders Face Legal Action",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-23T15:24:40.387Z",
+    "fbPostId": "1278802861974766_122141599761402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-23T15:25:52.471Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/23/rooftop-solar-systems-100-kw500-kw-to-be-temporarily-disconnected-for-christmas",
+    "contentHash": "c26c4cf78df141e74e2b949040137550a02b5101465eae16bdc7abf85f8ff3bc",
+    "headline": "Rooftop Solar Systems Temporarily Disconnected",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-23T15:24:40.388Z",
+    "fbPostId": "1278802861974766_122141599839402039",
+    "category": "Sri Lanka",
+    "score": 75,
+    "addedAt": "2026-12-23T15:25:57.165Z",
     "isShadow": false
   }
 ]
