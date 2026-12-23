@@ -1,7 +1,7 @@
 {
-  "runId": "52982ba9",
-  "startedAt": "2026-12-23T19:27:26.705Z",
-  "finishedAt": "2026-12-23T19:28:42.333Z",
+  "runId": "cab4f3c1",
+  "startedAt": "2026-12-23T20:49:39.016Z",
+  "finishedAt": "2026-12-23T20:50:53.043Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 29,
@@ -34,7 +34,7 @@
       "url": "https://newsfirst.lk/2026/12/23/prime-minister-calls-for-faster-housing-and-resettlement-for-ditwah-victims",
       "headline": "PM Calls For Faster Housing For Ditwah Victims",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/23/50-live-revolver-rounds-seized-in-kompannavidiya-suspect-arrested",
@@ -57,8 +57,8 @@
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     }
   ],
   "errors": []
