@@ -1,11 +1,11 @@
 {
-  "runId": "cab4f3c1",
-  "startedAt": "2026-12-23T20:49:39.016Z",
-  "finishedAt": "2026-12-23T20:50:53.043Z",
+  "runId": "ce512be4",
+  "startedAt": "2026-12-23T22:00:02.481Z",
+  "finishedAt": "2026-12-23T22:01:29.616Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 29,
-  "scored": 6,
+  "scored": 5,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -31,35 +31,35 @@
       "score": 78
     },
     {
-      "url": "https://newsfirst.lk/2026/12/23/prime-minister-calls-for-faster-housing-and-resettlement-for-ditwah-victims",
-      "headline": "PM Calls For Faster Housing For Ditwah Victims",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/23/50-live-revolver-rounds-seized-in-kompannavidiya-suspect-arrested",
       "headline": "50 Live Revolver Rounds Seized",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/23/sri-lanka-and-rwanda-sign-two-key-agreements-during-minister-vijitha-herath%e2%80%99s-historic-visit",
-      "headline": "Sri Lanka and Rwanda Sign Two Key Agreements",
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
       "reason": "score-below-threshold (65 < 75)",
       "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
-      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "url": "https://newsfirst.lk/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land",
+      "headline": "Bangladesh Ex-PM Hasina to Return Home, Via Land",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
+      "reason": "score-below-threshold (58 < 75)",
+      "score": 58
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/23/sri-lanka-and-rwanda-sign-two-key-agreements-during-minister-vijitha-herath%e2%80%99s-historic-visit",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
