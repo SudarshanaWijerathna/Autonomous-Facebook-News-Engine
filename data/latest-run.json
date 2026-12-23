@@ -1,13 +1,13 @@
 {
-  "runId": "2a76d7f3",
-  "startedAt": "2026-12-23T15:24:11.343Z",
-  "finishedAt": "2026-12-23T15:25:57.167Z",
+  "runId": "3b50b50b",
+  "startedAt": "2026-12-23T17:28:29.325Z",
+  "finishedAt": "2026-12-23T17:30:06.274Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 31,
-  "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "afterDedup": 29,
+  "scored": 5,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,29 +15,51 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/23/sri-lanka-and-rwanda-sign-two-key-agreements-during-minister-vijitha-herath%e2%80%99s-historic-visit",
-      "headline": "Sri Lanka and Rwanda Sign Two Key Agreements",
-      "reason": "max-posts-per-run-reached",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/23/2-000-traders-face-legal-action-over-festive-season-violations",
+      "headline": "2,000 Traders Face Legal Action",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/23/rooftop-solar-systems-100-kw500-kw-to-be-temporarily-disconnected-for-christmas",
+      "headline": "Rooftop Solar Systems Temporarily Disconnected",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/23/2026-o-l-results-to-be-released-before-sinhala-and-tamil-new-year",
+      "headline": "2026 O/L Results Before Sinhala And Tamil New Year",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/23/50-live-revolver-rounds-seized-in-kompannavidiya-suspect-arrested",
       "headline": "50 Live Revolver Rounds Seized",
-      "reason": "max-posts-per-run-reached",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/23/sri-lanka-and-rwanda-sign-two-key-agreements-during-minister-vijitha-herath%e2%80%99s-historic-visit",
+      "headline": "Sri Lanka and Rwanda Sign Two Key Agreements",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "reason": "score-below-threshold (62 < 65)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "max-posts-per-run-reached",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
-      "headline": "Crypto Thefts Soar Past $9bn to New High",
-      "reason": "max-posts-per-run-reached",
-      "score": 62
+      "reason": "score-below-threshold (52 < 65)",
+      "score": 52
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/23/prime-minister-calls-for-faster-housing-and-resettlement-for-ditwah-victims",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
