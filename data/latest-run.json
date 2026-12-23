@@ -1,18 +1,24 @@
 {
-  "runId": "1ab678ed",
-  "startedAt": "2026-12-23T06:42:07.184Z",
-  "finishedAt": "2026-12-23T06:43:48.432Z",
+  "runId": "34604f30",
+  "startedAt": "2026-12-23T12:34:16.538Z",
+  "finishedAt": "2026-12-23T12:36:02.218Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 31,
-  "scored": 5,
-  "selected": 1,
-  "published": 1,
+  "scored": 6,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
       "headline": "Sri Lanka Tourist Arrivals Hit Record in 2026",
       "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/23/rooftop-solar-systems-100-kw500-kw-to-be-temporarily-disconnected-for-christmas",
+      "headline": "Rooftop Solar Systems Temporarily Disconnected",
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
       "url": "https://newsfirst.lk/2026/12/23/sri-lanka-and-rwanda-sign-two-key-agreements-during-minister-vijitha-herath%e2%80%99s-historic-visit",
@@ -21,29 +27,29 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/23/committee-appointed-to-investigate-jaffna-museum-artifact-theft",
-      "headline": "Panel Appointed to Probe Jaffna Museum Theft",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/23/hollywood-legend-clint-eastwood-dies-at-96",
-      "headline": "Hollywood Legend Clint Eastwood Dies At 96",
+      "url": "https://newsfirst.lk/2026/12/23/50-live-revolver-rounds-seized-in-kompannavidiya-suspect-arrested",
+      "headline": "50 Live Revolver Rounds Seized",
       "reason": "score-below-threshold (65 < 75)",
       "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/23/trump-meets-israel%e2%80%99s-eisenkot-says-he-has-%e2%80%98no-immediate-plan%e2%80%99-on-iran",
+      "headline": "Trump meets Israel’s Eisenkot",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
       "headline": "Crypto Thefts Soar Past $9bn to New High",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/23/archaeologists-uncover-mosaic-at-site-where-aristotle-taught-alexander-the-great",
+      "headline": "Archaeologists Uncover Mosaic",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
