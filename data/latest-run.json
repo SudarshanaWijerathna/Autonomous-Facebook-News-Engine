@@ -1,13 +1,13 @@
 {
-  "runId": "ce512be4",
-  "startedAt": "2026-12-23T22:00:02.481Z",
-  "finishedAt": "2026-12-23T22:01:29.616Z",
+  "runId": "6a12fc44",
+  "startedAt": "2026-12-24T06:52:52.700Z",
+  "finishedAt": "2026-12-24T06:54:19.456Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 29,
-  "scored": 5,
-  "selected": 0,
-  "published": 0,
+  "afterDedup": 31,
+  "scored": 6,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,51 +15,35 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/23/2-000-traders-face-legal-action-over-festive-season-violations",
-      "headline": "2,000 Traders Face Legal Action",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/23/special-traffic-plan-for-colombo-during-christmas-and-new-year-celebrations",
+      "headline": "Special Traffic Plan for Colombo",
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/23/rooftop-solar-systems-100-kw500-kw-to-be-temporarily-disconnected-for-christmas",
-      "headline": "Rooftop Solar Systems Temporarily Disconnected",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/24/sri-lanka-and-pakistan-to-set-up-joint-security-group-to-fight-drugs-terrorism-and-cybercrime",
+      "headline": "Sri Lanka, Pakistan to Set Up Joint Security Group",
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-work-to-rule-action-over-pay-and-roster-disputes",
-      "headline": "SriLankan Airlines Cabin Crew Launch Work-to-Rule",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
+      "url": "https://newsfirst.lk/2026/12/24/islamabad-awaits-akd-pakistan-pm-looks-forward-to-welcoming-sri-lanka-president",
+      "headline": "Islamabad Awaits AKD",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
-      "url": "https://newsfirst.lk/2026/12/23/50-live-revolver-rounds-seized-in-kompannavidiya-suspect-arrested",
-      "headline": "50 Live Revolver Rounds Seized",
+      "url": "https://newsfirst.lk/2026/12/24/two-day-christmas-ceasefire-between-ukraine-and-russia-begins",
+      "headline": "Ceasefire Between Ukraine and Russia Begins",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
-      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "url": "https://newsfirst.lk/2026/12/24/fairly-heavy-rainfall-expected-in-parts-of-sri-lanka",
+      "headline": "Fairly Heavy Rainfall Expected in Parts of SL",
       "reason": "score-below-threshold (65 < 75)",
       "score": 65
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/23/bangladesh-ex-pm-hasina-to-return-home-saturday-via-land",
-      "headline": "Bangladesh Ex-PM Hasina to Return Home, Via Land",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (58 < 75)",
-      "score": 58
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/23/sri-lanka-and-rwanda-sign-two-key-agreements-during-minister-vijitha-herath%e2%80%99s-historic-visit",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }

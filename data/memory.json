@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/08/sri-lanka-to-launch-first-ever-passenger-drone-service",
-    "contentHash": "0ac60dacfb285b4a0aeaef7cca4a2495c5f5cac8a456d5715b10e38f43d4ff99",
-    "headline": "Sri Lanka Unveils Passenger Drones",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-08T18:13:41.412Z",
-    "fbPostId": "1278802861974766_122132345115402039",
-    "category": "AI & Tech",
-    "score": 78,
-    "addedAt": "2026-11-08T18:14:46.018Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/09/sixty-blocked-drains-identified-as-contributing-to-flash-floods-across-colombo",
     "contentHash": "0ff36e0857d7f0703df1bf3cccbf2c4d13ba1ecc0966873c50bd7ad1bff46ee4",
     "headline": "60 Blocked Drains Contribute to Floods in Col.",
@@ -2301,6 +2289,18 @@
     "category": "Sri Lanka",
     "score": 75,
     "addedAt": "2026-12-23T15:25:57.165Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/24/bridge-to-sri-lanka-tharoor-says-engineering-isn%e2%80%99t-the-problem-india-understands-sri-lanka%e2%80%99s-fears",
+    "contentHash": "7fb989bb3cdc3554ff955d708dfa3df48b7a4f7c397e7bdd7067ffed6f17a485",
+    "headline": "Bridge to SL: India Understands Colombo's Fears",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-24T06:53:18.720Z",
+    "fbPostId": "1278802861974766_122141783319402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-24T06:54:19.454Z",
     "isShadow": false
   }
 ]
