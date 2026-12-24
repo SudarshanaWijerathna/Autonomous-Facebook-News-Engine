@@ -1,13 +1,13 @@
 {
-  "runId": "8dff1d6e",
-  "startedAt": "2026-12-24T09:55:56.578Z",
-  "finishedAt": "2026-12-24T09:57:39.717Z",
+  "runId": "acbf4ac4",
+  "startedAt": "2026-12-24T12:42:21.113Z",
+  "finishedAt": "2026-12-24T12:43:44.139Z",
   "shadowMode": false,
   "discovered": 32,
-  "afterDedup": 31,
-  "scored": 5,
-  "selected": 2,
-  "published": 2,
+  "afterDedup": 30,
+  "scored": 6,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,29 +15,46 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/24/sri-lanka-and-pakistan-to-set-up-joint-security-group-to-fight-drugs-terrorism-and-cybercrime",
-      "headline": "Sri Lanka, Pakistan to Set Up Joint Security Group",
-      "reason": "max-posts-per-run-reached",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/12/24/president-issues-special-gazette-revising-ministry-responsibilities",
+      "headline": "Special Gazette Revising Ministry Responsibilities",
+      "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/24/fairly-heavy-rainfall-expected-in-parts-of-sri-lanka",
-      "headline": "Fairly Heavy Rainfall Expected in Parts of SL",
-      "reason": "max-posts-per-run-reached",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/24/sri-lanka-ready-for-christmas-as-police-deploy-extra-officers",
+      "headline": "SL Ready for Christmas: Extra Police Deployed",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
       "headline": "Crypto Thefts Soar Past $9bn to New High",
-      "reason": "max-posts-per-run-reached",
-      "score": 62
-    }
-  ],
-  "errors": [
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/24/sri-lanka-to-introduce-new-police-uniforms-next-june",
+      "headline": "New Police Uniforms Next June",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
+    },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/24/myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says",
+      "headline": "Myanmar Military to Stop Offensive for Two Days",
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/24/al-nassr-wins-saudi-super-cup-as-ronaldo-lifts-38th-trophy",
+      "headline": "Al-Nassr Wins Saudi Super Cup",
+      "reason": "score-below-threshold (45 < 75)",
+      "score": 45
     }
-  ]
+  ],
+  "errors": []
 }
