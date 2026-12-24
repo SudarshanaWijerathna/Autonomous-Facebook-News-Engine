@@ -1,11 +1,11 @@
 {
-  "runId": "0fd91e24",
-  "startedAt": "2026-12-24T17:22:48.772Z",
-  "finishedAt": "2026-12-24T17:24:15.749Z",
+  "runId": "9b42bf8a",
+  "startedAt": "2026-12-24T20:45:18.346Z",
+  "finishedAt": "2026-12-24T20:46:32.740Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 9,
-  "scored": 6,
+  "scored": 4,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -23,12 +23,6 @@
       "url": "https://newsfirst.lk/2026/12/24/president-issues-special-gazette-revising-ministry-responsibilities",
       "headline": "Special Gazette Revising Ministry Responsibilities",
       "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/24/india-seizes-rs-1-bn-worth-of-cocaine-destined-for-sri-lanka",
-      "headline": "India Seizes Cocaine Destined for Sri Lanka",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
     },
     {
       "url": "https://newsfirst.lk/2026/12/24/sri-lanka-ready-for-christmas-as-police-deploy-extra-officers",
@@ -49,17 +43,22 @@
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/24/al-nassr-wins-saudi-super-cup-as-ronaldo-lifts-38th-trophy",
-      "headline": "Al-Nassr Wins Saudi Super Cup",
+      "url": "https://newsfirst.lk/2026/12/24/myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says",
+      "headline": "Myanmar Military to Stop Offensive for Two Days",
       "reason": "score-below-threshold (52 < 75)",
       "score": 52
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/24/india-seizes-rs-1-bn-worth-of-cocaine-destined-for-sri-lanka",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/24/al-nassr-wins-saudi-super-cup-as-ronaldo-lifts-38th-trophy",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
