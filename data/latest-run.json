@@ -1,13 +1,13 @@
 {
-  "runId": "6a12fc44",
-  "startedAt": "2026-12-24T06:52:52.700Z",
-  "finishedAt": "2026-12-24T06:54:19.456Z",
+  "runId": "8dff1d6e",
+  "startedAt": "2026-12-24T09:55:56.578Z",
+  "finishedAt": "2026-12-24T09:57:39.717Z",
   "shadowMode": false,
   "discovered": 32,
   "afterDedup": 31,
-  "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "scored": 5,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,35 +15,29 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/23/special-traffic-plan-for-colombo-during-christmas-and-new-year-celebrations",
-      "headline": "Special Traffic Plan for Colombo",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/24/sri-lanka-and-pakistan-to-set-up-joint-security-group-to-fight-drugs-terrorism-and-cybercrime",
       "headline": "Sri Lanka, Pakistan to Set Up Joint Security Group",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/24/islamabad-awaits-akd-pakistan-pm-looks-forward-to-welcoming-sri-lanka-president",
-      "headline": "Islamabad Awaits AKD",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/24/two-day-christmas-ceasefire-between-ukraine-and-russia-begins",
-      "headline": "Ceasefire Between Ukraine and Russia Begins",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "max-posts-per-run-reached",
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/24/fairly-heavy-rainfall-expected-in-parts-of-sri-lanka",
       "headline": "Fairly Heavy Rainfall Expected in Parts of SL",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "max-posts-per-run-reached",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
