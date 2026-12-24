@@ -1,13 +1,13 @@
 {
-  "runId": "acbf4ac4",
-  "startedAt": "2026-12-24T12:42:21.113Z",
-  "finishedAt": "2026-12-24T12:43:44.139Z",
+  "runId": "21ac5e4f",
+  "startedAt": "2026-12-24T15:17:55.568Z",
+  "finishedAt": "2026-12-24T15:19:25.604Z",
   "shadowMode": false,
-  "discovered": 32,
-  "afterDedup": 30,
+  "discovered": 12,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -20,40 +20,34 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/24/sri-lanka-ready-for-christmas-as-police-deploy-extra-officers",
-      "headline": "SL Ready for Christmas: Extra Police Deployed",
+      "url": "https://newsfirst.lk/2026/12/24/india-seizes-rs-1-bn-worth-of-cocaine-destined-for-sri-lanka",
+      "headline": "India Seizes Cocaine Destined for Sri Lanka",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
       "headline": "Crypto Thefts Soar Past $9bn to New High",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/24/sri-lanka-to-introduce-new-police-uniforms-next-june",
       "headline": "New Police Uniforms Next June",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/24/myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says",
       "headline": "Myanmar Military to Stop Offensive for Two Days",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
+      "reason": "score-below-threshold (58 < 75)",
+      "score": 58
     },
     {
       "url": "https://newsfirst.lk/2026/12/24/al-nassr-wins-saudi-super-cup-as-ronaldo-lifts-38th-trophy",
       "headline": "Al-Nassr Wins Saudi Super Cup",
-      "reason": "score-below-threshold (45 < 75)",
-      "score": 45
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     }
   ],
   "errors": []

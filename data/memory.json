@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/09/former-president-gotabaya-rajapaksa-summoned-to-ccib",
-    "contentHash": "e0d1c4cf4ea53f0f53508504df5593a12bc86a4dd2e50de1e1bb5eb63ec2ebc0",
-    "headline": "Fmr. President Gotabaya Rajapaksa Summoned to CCIB",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-09T11:02:05.976Z",
-    "fbPostId": "1278802861974766_122132460675402039",
-    "category": "Sri Lanka",
-    "score": 88,
-    "addedAt": "2026-11-09T11:03:05.891Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/10/dengue-cases-surge-several-colombo-zones-at-high-risk",
     "contentHash": "da44dc840d8aa3affde5afb00b42f985cc1ced3415b93cba1e7a37d764037317",
     "headline": "Dengue Cases Surge,Several Colombo Zones At Risk",
@@ -2301,6 +2289,18 @@
     "category": "Sri Lanka",
     "score": 76,
     "addedAt": "2026-12-24T09:57:39.715Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/24/over-12-000-social-media-accounts-hacked-in-sri-lanka-this-year-cert-reveals",
+    "contentHash": "4a090395890f888c0e3aab8fc108a28e8509a9392453033c4c6735218f4e6727",
+    "headline": "Over 12,000 Social Media Accounts Hacked",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-24T15:18:24.244Z",
+    "fbPostId": "1278802861974766_122141846631402039",
+    "category": "AI & Tech",
+    "score": 78,
+    "addedAt": "2026-12-24T15:19:25.603Z",
     "isShadow": false
   }
 ]
