@@ -1,7 +1,7 @@
 {
-  "runId": "1ca859ee",
-  "startedAt": "2026-12-25T19:11:05.481Z",
-  "finishedAt": "2026-12-25T19:12:20.397Z",
+  "runId": "0e885651",
+  "startedAt": "2026-12-25T20:43:47.018Z",
+  "finishedAt": "2026-12-25T20:44:54.418Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
@@ -20,16 +20,22 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/25/sri-lanka-welcomes-over-2-3-million-tourists-so-far-in-2026",
-      "headline": "SL Welcomes Over 2.3 Million Tourists So Far",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/12/25/court-order-leads-to-removal-of-fence-at-disputed-arisimale-land-in-pulmudei",
+      "headline": "Fence at Disputed Arisimale Land, Removed",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/motorists-urged-to-collect-unclaimed-number-plates-before-january-31",
       "headline": "Motorists Urged To Collect Unclaimed Number Plates",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/25/winter-fiesta-brings-festive-entertainment-to-nuwara-eliya",
+      "headline": "Winter Fiesta Comes to Nuwara Eliya",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/special-bus-and-train-services-continue-for-christmas-season-travel",
@@ -44,16 +50,10 @@
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/25/winter-fiesta-brings-festive-entertainment-to-nuwara-eliya",
-      "headline": "Winter Fiesta Comes to Nuwara Eliya",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/25/traffic-returns-to-normal-on-colombokandy-road-after-accident-near-bogamuwa",
-      "headline": "Traffic Returns To Normal On Colombo–Kandy Road",
-      "reason": "score-below-threshold (45 < 75)",
-      "score": 45
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (58 < 75)",
+      "score": 58
     }
   ],
   "errors": []
