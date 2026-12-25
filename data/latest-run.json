@@ -1,13 +1,13 @@
 {
-  "runId": "9b42bf8a",
-  "startedAt": "2026-12-24T20:45:18.346Z",
-  "finishedAt": "2026-12-24T20:46:32.740Z",
+  "runId": "41d4570a",
+  "startedAt": "2026-12-25T07:10:46.485Z",
+  "finishedAt": "2026-12-25T07:12:13.080Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 9,
-  "scored": 4,
-  "selected": 0,
-  "published": 0,
+  "afterDedup": 11,
+  "scored": 6,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,20 +15,16 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/24/over-12-000-social-media-accounts-hacked-in-sri-lanka-this-year-cert-reveals",
-      "headline": "Over 12,000 Social Media Accounts Hacked",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/25/jesus-christ%e2%80%99s-teachings-inspire-compassion-and-hope-says-pm",
+      "headline": "Prime Minister's Christmas Day Message",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2026/12/24/president-issues-special-gazette-revising-ministry-responsibilities",
-      "headline": "Special Gazette Revising Ministry Responsibilities",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/24/sri-lanka-ready-for-christmas-as-police-deploy-extra-officers",
-      "headline": "SL Ready for Christmas: Extra Police Deployed",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
+      "url": "https://newsfirst.lk/2026/12/24/no-parking-means-no-parking-police-warn-motorists",
+      "headline": "No Parking Means No Parking! Police Warn Motorists",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
@@ -37,28 +33,17 @@
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/24/sri-lanka-to-introduce-new-police-uniforms-next-june",
-      "headline": "New Police Uniforms Next June",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (58 < 75)",
+      "score": 58
     },
     {
-      "url": "https://newsfirst.lk/2026/12/24/myanmar-military-to-stop-offensive-for-two-days-for-christmas-army-backed-leader-says",
-      "headline": "Myanmar Military to Stop Offensive for Two Days",
+      "url": "https://newsfirst.lk/2026/12/24/bombing-at-funeral-in-northwest-pakistan-kills-at-least-19-police-say",
+      "headline": "Bombing at funeral in northwest Pakistan",
       "reason": "score-below-threshold (52 < 75)",
       "score": 52
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/24/india-seizes-rs-1-bn-worth-of-cocaine-destined-for-sri-lanka",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/24/al-nassr-wins-saudi-super-cup-as-ronaldo-lifts-38th-trophy",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
