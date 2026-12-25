@@ -1,13 +1,13 @@
 {
-  "runId": "7947de5e",
-  "startedAt": "2026-12-25T17:17:18.426Z",
-  "finishedAt": "2026-12-25T17:18:43.601Z",
+  "runId": "1ca859ee",
+  "startedAt": "2026-12-25T19:11:05.481Z",
+  "finishedAt": "2026-12-25T19:12:20.397Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 11,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,34 +15,45 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/25/motorists-urged-to-collect-unclaimed-number-plates-before-january-31",
-      "headline": "Motorists Urged To Collect Unclaimed Number Plates",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+      "headline": "Crypto Thefts Soar Past $9bn to New High",
+      "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/25/87-inmates-released-in-view-of-christmas",
-      "headline": "87 Inmates Released in view of Christmas",
+      "url": "https://newsfirst.lk/2026/12/25/sri-lanka-welcomes-over-2-3-million-tourists-so-far-in-2026",
+      "headline": "SL Welcomes Over 2.3 Million Tourists So Far",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/25/motorists-urged-to-collect-unclaimed-number-plates-before-january-31",
+      "headline": "Motorists Urged To Collect Unclaimed Number Plates",
+      "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/special-bus-and-train-services-continue-for-christmas-season-travel",
       "headline": "Special Bus Services Continue For Christmas",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 65
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/25/court-order-leads-to-removal-of-fence-at-disputed-arisimale-land-in-pulmudei",
-      "headline": "Fence at Disputed Arisimale Land, Removed",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 65
+      "url": "https://newsfirst.lk/2026/12/25/87-inmates-released-in-view-of-christmas",
+      "headline": "87 Inmates Released in view of Christmas",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/winter-fiesta-brings-festive-entertainment-to-nuwara-eliya",
       "headline": "Winter Fiesta Comes to Nuwara Eliya",
-      "reason": "score-below-threshold (62 < 65)",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/25/traffic-returns-to-normal-on-colombokandy-road-after-accident-near-bogamuwa",
+      "headline": "Traffic Returns To Normal On Colombo–Kandy Road",
+      "reason": "score-below-threshold (45 < 75)",
+      "score": 45
     }
   ],
   "errors": []
