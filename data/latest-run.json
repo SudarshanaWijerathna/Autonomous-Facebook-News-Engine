@@ -1,13 +1,13 @@
 {
-  "runId": "41d4570a",
-  "startedAt": "2026-12-25T07:10:46.485Z",
-  "finishedAt": "2026-12-25T07:12:13.080Z",
+  "runId": "5fb085e1",
+  "startedAt": "2026-12-25T09:58:13.352Z",
+  "finishedAt": "2026-12-25T09:59:42.874Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 11,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,34 +15,33 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2026/12/25/president-calls-for-a-united-world-embracing-peace-love-and-harmony-in-his-christmas-message",
+      "headline": "President's Christmas Day Message",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/25/court-order-leads-to-removal-of-fence-at-disputed-arisimale-land-in-pulmudei",
+      "headline": "Fence at Disputed Arisimale Land, Removed",
+      "reason": "max-posts-per-run-reached",
+      "score": 68
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/25/jesus-christ%e2%80%99s-teachings-inspire-compassion-and-hope-says-pm",
       "headline": "Prime Minister's Christmas Day Message",
-      "reason": "score-below-threshold (65 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2026/12/24/no-parking-means-no-parking-police-warn-motorists",
-      "headline": "No Parking Means No Parking! Police Warn Motorists",
-      "reason": "score-below-threshold (62 < 75)",
+      "url": "https://newsfirst.lk/2026/12/25/motorists-urged-to-collect-unclaimed-number-plates-before-january-31",
+      "headline": "Motorists Urged To Collect Unclaimed Number Plates",
+      "reason": "max-posts-per-run-reached",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/25/87-inmates-released-in-view-of-christmas",
+      "headline": "87 Inmates Released in view of Christmas",
+      "reason": "max-posts-per-run-reached",
       "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
-      "headline": "Crypto Thefts Soar Past $9bn to New High",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (58 < 75)",
-      "score": 58
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/24/bombing-at-funeral-in-northwest-pakistan-kills-at-least-19-police-say",
-      "headline": "Bombing at funeral in northwest Pakistan",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
     }
   ],
   "errors": []
