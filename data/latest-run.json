@@ -1,13 +1,13 @@
 {
-  "runId": "5d924b60",
-  "startedAt": "2026-12-25T15:22:47.244Z",
-  "finishedAt": "2026-12-25T15:24:09.404Z",
+  "runId": "7947de5e",
+  "startedAt": "2026-12-25T17:17:18.426Z",
+  "finishedAt": "2026-12-25T17:18:43.601Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 11,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,39 +15,33 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/25/court-order-leads-to-removal-of-fence-at-disputed-arisimale-land-in-pulmudei",
-      "headline": "Fence at Disputed Arisimale Land, Removed",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
-      "headline": "Crypto Thefts Soar Past $9bn to New High",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/25/motorists-urged-to-collect-unclaimed-number-plates-before-january-31",
       "headline": "Motorists Urged To Collect Unclaimed Number Plates",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/25/special-bus-and-train-services-continue-for-christmas-season-travel",
-      "headline": "Special Bus Services Continue For Christmas",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/87-inmates-released-in-view-of-christmas",
       "headline": "87 Inmates Released in view of Christmas",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
+      "url": "https://newsfirst.lk/2026/12/25/special-bus-and-train-services-continue-for-christmas-season-travel",
+      "headline": "Special Bus Services Continue For Christmas",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/25/court-order-leads-to-removal-of-fence-at-disputed-arisimale-land-in-pulmudei",
+      "headline": "Fence at Disputed Arisimale Land, Removed",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/25/winter-fiesta-brings-festive-entertainment-to-nuwara-eliya",
+      "headline": "Winter Fiesta Comes to Nuwara Eliya",
+      "reason": "score-below-threshold (62 < 65)",
       "score": 62
     }
   ],

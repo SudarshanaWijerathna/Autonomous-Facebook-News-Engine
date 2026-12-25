@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/10/chinese-nationals-caught-collecting-rare-creatures-in-sinharaja",
-    "contentHash": "e428703473745143e71264031a5b212368c72e7de1c0c69a9672b7f1147278b7",
-    "headline": "Chinese Nationals Caught Collecting Rare Creatures",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-10T10:51:28.302Z",
-    "fbPostId": "1278802861974766_122132630985402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-10T10:52:39.273Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/10/rs-30-billion-owed-to-state-by-lecturers-who-breached-study-agreements",
-    "contentHash": "2459f02db8e032d7d04f1c51847653e4f9e9e8cf5058e4bdebd01908ff18e48e",
-    "headline": "Rs. 30 Billion Owed to State by Lecturers",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-10T10:51:28.303Z",
-    "fbPostId": "1278802861974766_122132631063402039",
-    "category": "Sri Lanka",
-    "score": 81,
-    "addedAt": "2026-11-10T10:52:44.502Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/10/india-to-fund-100-fully-equipped-ambulances-for-suwa-seriya",
     "contentHash": "8d5b41230274db070ec520e04eac90538dd1a0b4f433390a8cb958b9bb6f8d07",
     "headline": "India to Fund 100 Ambulances for Suwa Seriya",
@@ -2325,6 +2301,18 @@
     "category": "Sri Lanka",
     "score": 76,
     "addedAt": "2026-12-25T09:59:42.873Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/18/crypto-thefts-soar-past-9bn-to-new-high-researchers-say",
+    "contentHash": "0403101aa7071de93fd147280620e10f506719914e7d64139edc8cf500d9d987",
+    "headline": "Crypto Thefts Soar Past $9bn to New High",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-25T17:17:44.552Z",
+    "fbPostId": "1278802861974766_122142121899402039",
+    "category": "Business",
+    "score": 65,
+    "addedAt": "2026-12-25T17:18:43.599Z",
     "isShadow": false
   }
 ]
