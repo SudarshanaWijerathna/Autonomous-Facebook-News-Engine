@@ -1,13 +1,13 @@
 {
-  "runId": "bdc13a58",
-  "startedAt": "2026-12-26T14:35:55.923Z",
-  "finishedAt": "2026-12-26T14:37:22.038Z",
+  "runId": "d0f9ea95",
+  "startedAt": "2026-12-26T16:32:00.492Z",
+  "finishedAt": "2026-12-26T16:33:37.188Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 11,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,34 +15,33 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/25/two-women-arrested-over-israel-job-scam",
-      "headline": "Two Women Arrested Over Israel Job Scam",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/26/legal-action-against-5-012-shops-over-food-safety-violations",
+      "headline": "5,012 Shops Face Legal Action Over Food Safety",
+      "reason": "exact-duplicate-in-memory"
     },
     {
       "url": "https://newsfirst.lk/2026/12/26/special-transport-services-for-those-travelling-back-to-colombo-after-christmas",
       "headline": "Special Transport Services for Post-Christmas",
-      "reason": "score-below-threshold (65 < 75)",
+      "reason": "max-posts-per-run-reached",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/26/three-country-crackdown-on-myanmar-scam-networks-478-arrested",
+      "headline": "Three-Country Crackdown On Myanmar Scam Networks",
+      "reason": "max-posts-per-run-reached",
       "score": 65
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/two-arrested-over-illegal-high-powered-motorcycle-racket",
       "headline": "2 Arrested Over Illegal Motorcycle Racket",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
       "headline": "Sheikh Hasina to return to Bangladesh on Dec 28",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (58 < 75)",
-      "score": 58
     }
   ],
   "errors": []
