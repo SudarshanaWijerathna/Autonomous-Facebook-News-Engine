@@ -1,11 +1,11 @@
 {
-  "runId": "77968bc0",
-  "startedAt": "2026-12-26T17:54:56.340Z",
-  "finishedAt": "2026-12-26T17:56:11.998Z",
+  "runId": "ba86c78f",
+  "startedAt": "2026-12-26T19:31:21.376Z",
+  "finishedAt": "2026-12-26T19:32:27.270Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 8,
-  "scored": 5,
+  "scored": 6,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -32,18 +32,18 @@
     {
       "url": "https://newsfirst.lk/2026/12/26/special-transport-services-for-those-travelling-back-to-colombo-after-christmas",
       "headline": "Special Transport Services for Post-Christmas",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/25/two-arrested-over-illegal-high-powered-motorcycle-racket",
-      "headline": "2 Arrested Over Illegal Motorcycle Racket",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/26/three-country-crackdown-on-myanmar-scam-networks-478-arrested",
       "headline": "Three-Country Crackdown On Myanmar Scam Networks",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/25/two-arrested-over-illegal-high-powered-motorcycle-racket",
+      "headline": "2 Arrested Over Illegal Motorcycle Racket",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
@@ -54,17 +54,17 @@
       "score": 62
     },
     {
+      "url": "https://newsfirst.lk/2026/12/26/four-arrested-while-excavating-land-in-search-of-antiquities-in-welioya",
+      "headline": "Four Arrested While Excavating Land In Welioya",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
       "reason": "score-below-threshold (52 < 75)",
       "score": 52
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/26/20-day-old-baby-from-laos-survives-complex-10-hour-heart-operation",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
