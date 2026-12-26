@@ -1,7 +1,7 @@
 {
-  "runId": "ba86c78f",
-  "startedAt": "2026-12-26T19:31:21.376Z",
-  "finishedAt": "2026-12-26T19:32:27.270Z",
+  "runId": "b7cf6fc8",
+  "startedAt": "2026-12-26T20:59:37.070Z",
+  "finishedAt": "2026-12-26T21:00:52.923Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 8,
@@ -36,12 +36,6 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/26/three-country-crackdown-on-myanmar-scam-networks-478-arrested",
-      "headline": "Three-Country Crackdown On Myanmar Scam Networks",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/25/two-arrested-over-illegal-high-powered-motorcycle-racket",
       "headline": "2 Arrested Over Illegal Motorcycle Racket",
       "reason": "score-below-threshold (62 < 75)",
@@ -54,6 +48,12 @@
       "score": 62
     },
     {
+      "url": "https://newsfirst.lk/2026/12/26/three-country-crackdown-on-myanmar-scam-networks-478-arrested",
+      "headline": "Three-Country Crackdown On Myanmar Scam Networks",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/26/four-arrested-while-excavating-land-in-search-of-antiquities-in-welioya",
       "headline": "Four Arrested While Excavating Land In Welioya",
       "reason": "score-below-threshold (62 < 75)",
@@ -62,8 +62,8 @@
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
+      "reason": "score-below-threshold (60 < 75)",
+      "score": 60
     }
   ],
   "errors": []
