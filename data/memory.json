@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/10/india-to-fund-100-fully-equipped-ambulances-for-suwa-seriya",
-    "contentHash": "8d5b41230274db070ec520e04eac90538dd1a0b4f433390a8cb958b9bb6f8d07",
-    "headline": "India to Fund 100 Ambulances for Suwa Seriya",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-11T07:19:43.182Z",
-    "fbPostId": "1278802861974766_122132909403402039",
-    "category": "Sri Lanka",
-    "score": 82,
-    "addedAt": "2026-11-11T07:20:53.089Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/10/weapons-cache-linked-to-%e2%80%98bus-lalith%e2%80%99-unearthed",
-    "contentHash": "cf70471b1e06878dce52275991e707aa3b8728343fbc243bf1b90072923528c7",
-    "headline": "Weapons Cache Linked to ‘Bus Lalith’ Unearthed",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-11T07:19:43.182Z",
-    "fbPostId": "1278802861974766_122132909505402039",
-    "category": "Sri Lanka",
-    "score": 78,
-    "addedAt": "2026-11-11T07:20:58.780Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/11/japan-grants-1-billion-yen-to-strengthen-sri-lanka-navy%e2%80%99s-maritime-security",
-    "contentHash": "0d4db270193467971423f08a3d8a6fc737468d70d51182279147f8512600d5ae",
-    "headline": "Japan Grants 1 Billion Yen",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-11T10:28:29.714Z",
-    "fbPostId": "1278802861974766_122132929401402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-11-11T10:29:49.137Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/11/court-freezes-use-of-12-vehicles-in-rs-5-bn-matara-co-op-fraud-probe",
     "contentHash": "676075cc5209ec90e7b1e48eeb564f51250e335ab4792dac27252e7eb9c65680",
     "headline": "Luxury Vehicle Trail Deepens in Massive Probe",
@@ -2325,6 +2289,18 @@
     "category": "Business",
     "score": 78,
     "addedAt": "2026-12-26T06:52:30.127Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/26/legal-action-against-5-012-shops-over-food-safety-violations",
+    "contentHash": "0dd1a3a534c1cfaa0dc910f3351c4629695651cf0a7b136a59285408c3b4dd10",
+    "headline": "5,012 Shops Face Legal Action Over Food Safety",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-26T14:36:22.296Z",
+    "fbPostId": "1278802861974766_122142351309402039",
+    "category": "Sri Lanka",
+    "score": 78,
+    "addedAt": "2026-12-26T14:37:22.036Z",
     "isShadow": false
   }
 ]

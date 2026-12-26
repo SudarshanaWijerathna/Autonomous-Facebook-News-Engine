@@ -1,30 +1,18 @@
 {
-  "runId": "7532d6a4",
-  "startedAt": "2026-12-26T09:30:50.016Z",
-  "finishedAt": "2026-12-26T09:32:05.492Z",
+  "runId": "bdc13a58",
+  "startedAt": "2026-12-26T14:35:55.923Z",
+  "finishedAt": "2026-12-26T14:37:22.038Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 11,
-  "scored": 5,
-  "selected": 0,
-  "published": 0,
+  "scored": 6,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
       "headline": "Sri Lanka Tourist Arrivals Hit Record in 2026",
       "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/25/sri-lanka-celebrates-christmas-across-the-island",
-      "headline": "Sri Lanka Celebrates Christmas Across the Island",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/25/rs-239-7-million-earned-from-expressways-in-four-days",
-      "headline": "Rs.239.7 Million Earned From Expressways In 4 Days",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/two-women-arrested-over-israel-job-scam",
@@ -33,23 +21,29 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/26/three-country-crackdown-on-myanmar-scam-networks-478-arrested",
-      "headline": "Three-Country Crackdown On Myanmar Scam Networks",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/26/special-transport-services-for-those-travelling-back-to-colombo-after-christmas",
+      "headline": "Special Transport Services for Post-Christmas",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/two-arrested-over-illegal-high-powered-motorcycle-racket",
       "headline": "2 Arrested Over Illegal Motorcycle Racket",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
-    }
-  ],
-  "errors": [
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
+      "headline": "Sheikh Hasina to return to Bangladesh on Dec 28",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (58 < 75)",
+      "score": 58
     }
-  ]
+  ],
+  "errors": []
 }
