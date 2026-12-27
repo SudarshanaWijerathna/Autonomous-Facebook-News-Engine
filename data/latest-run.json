@@ -1,10 +1,10 @@
 {
-  "runId": "e82f0665",
-  "startedAt": "2026-12-27T09:54:30.831Z",
-  "finishedAt": "2026-12-27T09:55:40.806Z",
+  "runId": "6728994d",
+  "startedAt": "2026-12-27T11:57:35.390Z",
+  "finishedAt": "2026-12-27T11:58:43.583Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 10,
+  "afterDedup": 11,
   "scored": 6,
   "selected": 0,
   "published": 0,
@@ -15,15 +15,22 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/26/sri-lanka-marks-22-years-since-devastating-2004-tsunami",
-      "headline": "Sri Lanka Marks 22 Years Since Devastating Tsunami",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/26/tsunami-remembrance-ceremony-held-at-peraliya",
-      "headline": "Tsunami Remembrance Ceremony Held at Peraliya",
+      "url": "https://newsfirst.lk/2026/12/27/train-derailment-near-bothale-disrupts-main-line-services",
+      "headline": "Train Derailment Disrupts Main Line Services",
       "reason": "score-below-threshold (74 < 75)",
       "score": 74
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/27/fire-at-military-police-regimental-centre-in-polhengoda-brought-under-control",
+      "headline": "Polhengoda Military Centre Fire Contained",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/26/kowsalya-narenthiran-summoned-before-privileges-committee-on-january-5",
+      "headline": "Kowsalya Narenthiran Summoned On January 5",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/27/battery-energy-storage-project-set-to-begin-in-january",
@@ -38,22 +45,10 @@
       "score": 67
     },
     {
-      "url": "https://newsfirst.lk/2026/12/26/kowsalya-narenthiran-summoned-before-privileges-committee-on-january-5",
-      "headline": "Kowsalya Narenthiran Summoned On January 5",
+      "url": "https://newsfirst.lk/2026/12/27/us-warship-seen-near-cuba-after-trump%e2%80%99s-latest-threat",
+      "headline": "US Warship Seen Near Cuba",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/26/four-arrested-while-excavating-land-in-search-of-antiquities-in-welioya",
-      "headline": "Four Arrested While Excavating Land In Welioya",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
     }
   ],
   "errors": []
