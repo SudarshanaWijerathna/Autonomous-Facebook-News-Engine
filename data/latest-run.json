@@ -1,13 +1,13 @@
 {
-  "runId": "50df5777",
-  "startedAt": "2026-12-27T06:42:40.211Z",
-  "finishedAt": "2026-12-27T06:44:15.090Z",
+  "runId": "e82f0665",
+  "startedAt": "2026-12-27T09:54:30.831Z",
+  "finishedAt": "2026-12-27T09:55:40.806Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 9,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,37 +15,44 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/26/legal-action-against-5-012-shops-over-food-safety-violations",
-      "headline": "5,012 Shops Face Legal Action Over Food Safety",
+      "url": "https://newsfirst.lk/2026/12/26/sri-lanka-marks-22-years-since-devastating-2004-tsunami",
+      "headline": "Sri Lanka Marks 22 Years Since Devastating Tsunami",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/25/two-women-arrested-over-israel-job-scam",
-      "headline": "Two Women Arrested Over Israel Job Scam",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/26/tsunami-remembrance-ceremony-held-at-peraliya",
+      "headline": "Tsunami Remembrance Ceremony Held at Peraliya",
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/26/special-transport-services-for-those-travelling-back-to-colombo-after-christmas",
-      "headline": "Special Transport Services for Post-Christmas",
-      "reason": "max-posts-per-run-reached",
-      "score": 67
+      "url": "https://newsfirst.lk/2026/12/27/battery-energy-storage-project-set-to-begin-in-january",
+      "headline": "Battery Energy Storage Project Set To Begin In Jan",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
       "headline": "Sheikh Hasina to return to Bangladesh on Dec 28",
-      "reason": "max-posts-per-run-reached",
-      "score": 65
+      "reason": "score-below-threshold (67 < 75)",
+      "score": 67
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/26/kowsalya-narenthiran-summoned-before-privileges-committee-on-january-5",
+      "headline": "Kowsalya Narenthiran Summoned On January 5",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/26/four-arrested-while-excavating-land-in-search-of-antiquities-in-welioya",
       "headline": "Four Arrested While Excavating Land In Welioya",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (52 < 75)",
       "score": 52
     }
   ],
