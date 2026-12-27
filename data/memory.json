@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/11/court-freezes-use-of-12-vehicles-in-rs-5-bn-matara-co-op-fraud-probe",
-    "contentHash": "676075cc5209ec90e7b1e48eeb564f51250e335ab4792dac27252e7eb9c65680",
-    "headline": "Luxury Vehicle Trail Deepens in Massive Probe",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-12T07:50:14.095Z",
-    "fbPostId": "1278802861974766_122133070569402039",
-    "category": "Sri Lanka",
-    "score": 78,
-    "addedAt": "2026-11-12T07:51:24.665Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/11/court-rules-elephants-are-public-property-in-kavantissa-shooting-case",
-    "contentHash": "f64fde3ad89370a83727a2fd7428c502ad7cb6029de12e53bcac3ead2fdf60a1",
-    "headline": "Elephants Are Public Property in Kavantissa Case",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-12T07:50:14.096Z",
-    "fbPostId": "1278802861974766_122133070731402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-11-12T07:51:29.748Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/12/president-to-present-transformation-budget-today",
-    "contentHash": "b165801aeedb180bed4751e02483f1b7fe7c25dee81e2c5ca7108534ecf47213",
-    "headline": "President to Present 'Transformation Budget' Today",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-12T10:45:00.401Z",
-    "fbPostId": "1278802861974766_122133089925402039",
-    "category": "Sri Lanka",
-    "score": 90,
-    "addedAt": "2026-11-12T10:45:53.317Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/12/us-backed-plan-targets-ai-cloud-and-cyber-security",
-    "contentHash": "2e7218ff8a3df793f1f2e805ec5e5b3198466f63e05f7779a6e868d45666af16",
-    "headline": "US-Backed Plan Targets AI, Cloud and Cyber Safety",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-12T16:29:06.403Z",
-    "fbPostId": "1278802861974766_122133143007402039",
-    "category": "AI & Tech",
-    "score": 75,
-    "addedAt": "2026-11-12T16:32:15.100Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/12/budget-pumps-billions-into-dairy-poultry-and-livestock",
     "contentHash": "53c63156dba7c4edc396b433ed877e44b50010212fa366000cc64538e58a7f80",
     "headline": "Budget Pumps Billions into Dairy and Livestock",
@@ -2349,6 +2301,30 @@
     "category": "Sri Lanka",
     "score": 75,
     "addedAt": "2026-12-27T06:44:15.089Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/27/injured-chameera-and-fernando-ruled-out-of-final-t20i-against-india",
+    "contentHash": "69d0b42e5e5ec47673bec51349e0409eee7c6bc52ba763e0c9c776d76b803aef",
+    "headline": "Chameera and Fernando ruled out of final T20I",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-27T17:01:37.399Z",
+    "fbPostId": "1278802861974766_122142679989402039",
+    "category": "Sports",
+    "score": 68,
+    "addedAt": "2026-12-27T17:02:32.589Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
+    "contentHash": "73d36619c29645c41dacce264ddb9676b74bfbe685b4019a87f07df9080f31f4",
+    "headline": "Sheikh Hasina to return to Bangladesh on Dec 28",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-27T17:01:37.398Z",
+    "fbPostId": "1278802861974766_122142680049402039",
+    "category": "World",
+    "score": 68,
+    "addedAt": "2026-12-27T17:02:36.516Z",
     "isShadow": false
   }
 ]

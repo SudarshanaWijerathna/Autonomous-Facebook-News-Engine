@@ -1,13 +1,13 @@
 {
-  "runId": "bec11947",
-  "startedAt": "2026-12-27T14:58:19.104Z",
-  "finishedAt": "2026-12-27T14:59:33.095Z",
+  "runId": "9fab16e9",
+  "startedAt": "2026-12-27T17:01:11.719Z",
+  "finishedAt": "2026-12-27T17:02:36.518Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 11,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
@@ -15,40 +15,28 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/27/battery-energy-storage-project-set-to-begin-in-january",
-      "headline": "Battery Energy Storage Project Set To Begin In Jan",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/27/train-derailment-near-bothale-disrupts-main-line-services",
-      "headline": "Train Derailment Disrupts Main Line Services",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/27/fire-at-military-police-regimental-centre-in-polhengoda-brought-under-control",
-      "headline": "Polhengoda Military Centre Fire Contained",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/27/vehicle-owners-urged-to-collect-pending-number-plates-before-january-31",
-      "headline": "Vehicle Owners Urged to Collect Number Plates",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/27/uae-travelers-show-growing-interest-in-sri-lanka-as-holiday-destination",
-      "headline": "UAE Travelers Show Growing Interest in Sri Lanka",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/27/cop-shoots-cop-after-heated-dispute-in-kalawana",
+      "headline": "Cop shoots Cop After Heated Dispute in Kalawana",
+      "reason": "max-posts-per-run-reached",
+      "score": 67
     },
     {
       "url": "https://newsfirst.lk/2026/12/27/former-sri-lankan-cricket-coach-oshadee-weerasinghe-passes-away-at-63",
       "headline": "SL Cricket Coach Oshadee Weerasinghe Passes Away",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
+      "reason": "max-posts-per-run-reached",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/27/train-services-back-to-normal-on-main-line-after-derailment",
+      "headline": "Train Services Back to Normal on Main Line",
+      "reason": "max-posts-per-run-reached",
+      "score": 65
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/27/woman-released-on-bail-over-dispute-with-ududumbara-divisional-secretary",
+      "headline": "Woman Bailed Over Dispute With Ududumbara DS",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     }
   ],
   "errors": []
