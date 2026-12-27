@@ -1,42 +1,58 @@
 {
-  "runId": "9fab16e9",
-  "startedAt": "2026-12-27T17:01:11.719Z",
-  "finishedAt": "2026-12-27T17:02:36.518Z",
+  "runId": "c8b1494a",
+  "startedAt": "2026-12-27T18:20:24.384Z",
+  "finishedAt": "2026-12-27T18:21:38.514Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 11,
+  "afterDedup": 9,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 1,
+  "published": 1,
   "skipped": [
+    {
+      "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
+      "headline": "Sheikh Hasina to return to Bangladesh on Dec 28",
+      "reason": "exact-duplicate-in-memory"
+    },
     {
       "url": "https://newsfirst.lk/2026/12/18/sri-lanka-tourist-arrivals-hit-record-2-2-million-in-2026",
       "headline": "Sri Lanka Tourist Arrivals Hit Record in 2026",
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/27/cop-shoots-cop-after-heated-dispute-in-kalawana",
-      "headline": "Cop shoots Cop After Heated Dispute in Kalawana",
-      "reason": "max-posts-per-run-reached",
-      "score": 67
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/27/former-sri-lankan-cricket-coach-oshadee-weerasinghe-passes-away-at-63",
-      "headline": "SL Cricket Coach Oshadee Weerasinghe Passes Away",
-      "reason": "max-posts-per-run-reached",
-      "score": 65
+      "url": "https://newsfirst.lk/2026/12/27/injured-chameera-and-fernando-ruled-out-of-final-t20i-against-india",
+      "headline": "Chameera and Fernando ruled out of final T20I",
+      "reason": "exact-duplicate-in-memory"
     },
     {
       "url": "https://newsfirst.lk/2026/12/27/train-services-back-to-normal-on-main-line-after-derailment",
       "headline": "Train Services Back to Normal on Main Line",
-      "reason": "max-posts-per-run-reached",
-      "score": 65
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/27/former-sri-lankan-cricket-coach-oshadee-weerasinghe-passes-away-at-63",
+      "headline": "SL Cricket Coach Oshadee Weerasinghe Passes Away",
+      "reason": "score-below-threshold (67 < 75)",
+      "score": 67
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/27/cop-shoots-cop-after-heated-dispute-in-kalawana",
+      "headline": "Cop shoots Cop After Heated Dispute in Kalawana",
+      "reason": "score-below-threshold (67 < 75)",
+      "score": 67
     },
     {
       "url": "https://newsfirst.lk/2026/12/27/woman-released-on-bail-over-dispute-with-ududumbara-divisional-secretary",
       "headline": "Woman Bailed Over Dispute With Ududumbara DS",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (48 < 75)",
+      "score": 48
     }
   ],
   "errors": []
