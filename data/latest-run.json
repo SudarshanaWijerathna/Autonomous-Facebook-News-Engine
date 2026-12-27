@@ -1,7 +1,7 @@
 {
-  "runId": "86822eb2",
-  "startedAt": "2026-12-27T19:54:45.783Z",
-  "finishedAt": "2026-12-27T19:56:01.897Z",
+  "runId": "eabe1035",
+  "startedAt": "2026-12-27T21:29:48.383Z",
+  "finishedAt": "2026-12-27T21:31:01.479Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 8,
@@ -30,14 +30,14 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/27/former-sri-lankan-cricket-coach-oshadee-weerasinghe-passes-away-at-63",
-      "headline": "SL Cricket Coach Oshadee Weerasinghe Passes Away",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/27/cop-shoots-cop-after-heated-dispute-in-kalawana",
       "headline": "Cop shoots Cop After Heated Dispute in Kalawana",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/27/former-sri-lankan-cricket-coach-oshadee-weerasinghe-passes-away-at-63",
+      "headline": "SL Cricket Coach Oshadee Weerasinghe Passes Away",
       "reason": "score-below-threshold (67 < 75)",
       "score": 67
     },
@@ -62,8 +62,8 @@
     {
       "url": "https://newsfirst.lk/2026/12/27/helicopter-crash-on-a-nepal-mountain-kills-all-4-aboard",
       "headline": "Helicopter Crash on a Nepal Kills All 4 Abroad",
-      "reason": "score-below-threshold (45 < 75)",
-      "score": 45
+      "reason": "score-below-threshold (48 < 75)",
+      "score": 48
     }
   ],
   "errors": []
