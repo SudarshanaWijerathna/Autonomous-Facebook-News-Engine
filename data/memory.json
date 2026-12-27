@@ -2326,5 +2326,29 @@
     "score": 68,
     "addedAt": "2026-12-26T16:33:37.186Z",
     "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/26/rough-seas-and-strong-winds-expected-around-sri-lanka",
+    "contentHash": "1152403023c64a6893fe40816222a0d3cfe416deb298181a832879e9d1ec1965",
+    "headline": "Rough Seas and Strong Winds Expected",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-27T06:43:06.284Z",
+    "fbPostId": "1278802861974766_122142459987402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-27T06:44:10.284Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/26/sri-lanka-marks-22-years-since-devastating-2004-tsunami",
+    "contentHash": "fdd5efd418e1fefa849413da947db513efa7e8908c66189b32e3742dd72317cc",
+    "headline": "Sri Lanka Marks 22 Years Since Devastating Tsunami",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-27T06:43:06.283Z",
+    "fbPostId": "1278802861974766_122142460089402039",
+    "category": "Sri Lanka",
+    "score": 75,
+    "addedAt": "2026-12-27T06:44:15.089Z",
+    "isShadow": false
   }
 ]
