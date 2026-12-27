@@ -1,7 +1,7 @@
 {
-  "runId": "6728994d",
-  "startedAt": "2026-12-27T11:57:35.390Z",
-  "finishedAt": "2026-12-27T11:58:43.583Z",
+  "runId": "bec11947",
+  "startedAt": "2026-12-27T14:58:19.104Z",
+  "finishedAt": "2026-12-27T14:59:33.095Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 11,
@@ -15,10 +15,16 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2026/12/27/battery-energy-storage-project-set-to-begin-in-january",
+      "headline": "Battery Energy Storage Project Set To Begin In Jan",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/27/train-derailment-near-bothale-disrupts-main-line-services",
       "headline": "Train Derailment Disrupts Main Line Services",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/27/fire-at-military-police-regimental-centre-in-polhengoda-brought-under-control",
@@ -27,28 +33,22 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/26/kowsalya-narenthiran-summoned-before-privileges-committee-on-january-5",
-      "headline": "Kowsalya Narenthiran Summoned On January 5",
+      "url": "https://newsfirst.lk/2026/12/27/vehicle-owners-urged-to-collect-pending-number-plates-before-january-31",
+      "headline": "Vehicle Owners Urged to Collect Number Plates",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/27/battery-energy-storage-project-set-to-begin-in-january",
-      "headline": "Battery Energy Storage Project Set To Begin In Jan",
+      "url": "https://newsfirst.lk/2026/12/27/uae-travelers-show-growing-interest-in-sri-lanka-as-holiday-destination",
+      "headline": "UAE Travelers Show Growing Interest in Sri Lanka",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
-      "headline": "Sheikh Hasina to return to Bangladesh on Dec 28",
+      "url": "https://newsfirst.lk/2026/12/27/former-sri-lankan-cricket-coach-oshadee-weerasinghe-passes-away-at-63",
+      "headline": "SL Cricket Coach Oshadee Weerasinghe Passes Away",
       "reason": "score-below-threshold (67 < 75)",
       "score": 67
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/27/us-warship-seen-near-cuba-after-trump%e2%80%99s-latest-threat",
-      "headline": "US Warship Seen Near Cuba",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
     }
   ],
   "errors": []
