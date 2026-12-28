@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/13/special-commodity-levy-on-several-essential-goods-revised-starting-today",
-    "contentHash": "dd196c7f789a7f9685f7eec212eb6f33be656c853e68d9e125160db1cb847b3b",
-    "headline": "Levy Revisions on Essential Goods Take Effect",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-13T10:40:33.123Z",
-    "fbPostId": "1278802861974766_122133271647402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-13T10:41:28.737Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/13/%e2%80%9cthey-built-a-criminal-state-we-are-changing-it%e2%80%9d-president",
     "contentHash": "cb165b00bcad6e0c0af1a3bea619567d016f79b78e26962a128ec106c733d775",
     "headline": "“They Built a Criminal State; We Are Changing It”",
@@ -2325,6 +2313,18 @@
     "category": "Sri Lanka",
     "score": 75,
     "addedAt": "2026-12-28T07:35:15.310Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/28/education-reforms-for-grades-2-and-6-to-begin-january-4",
+    "contentHash": "32c99b7ba71741c606b914a240c877f7946491b1b696ddfb9a24a4a19f7e4534",
+    "headline": "Education Reforms For Grades 2 and 6",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-28T10:58:05.148Z",
+    "fbPostId": "1278802861974766_122142783111402039",
+    "category": "Sri Lanka",
+    "score": 78,
+    "addedAt": "2026-12-28T10:59:00.233Z",
     "isShadow": false
   }
 ]

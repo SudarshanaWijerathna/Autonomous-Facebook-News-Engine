@@ -1,13 +1,13 @@
 {
-  "runId": "07bce876",
-  "startedAt": "2026-12-28T07:33:39.708Z",
-  "finishedAt": "2026-12-28T07:35:15.311Z",
+  "runId": "a4e13cd8",
+  "startedAt": "2026-12-28T10:57:36.904Z",
+  "finishedAt": "2026-12-28T10:59:00.235Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
-  "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "scored": 5,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -20,29 +20,35 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/28/galle-railway-station-shooting-suspect-remanded",
-      "headline": "Railway Station Shooting Suspect Remanded",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/28/police-arrest-over-300-suspects-in-special-island-wide-operation",
+      "headline": "Police Arrest Over 300 Suspects",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/28/i-will-return-sheikh-hasina-vows-to-return-to-bangladesh-despite-punishment",
+      "headline": "\"I Will Return\": Sheikh Hasina Vows To Return",
+      "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/27/75th-anniversary-national-lifesaving-championships-2026-sri-lanka%e2%80%99s-top-lifesavers-compete-for-podium-honours",
-      "headline": "SL Lifesavers Compete in National Championships",
-      "reason": "max-posts-per-run-reached",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/28/three-indian-nationals-arrested-for-working-on-tourist-visas-in-unawatuna",
-      "headline": "Three Indian Nationals Arrested",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/28/sri-lankan-designer-creates-official-logo-for-75-years-of-japan-sri-lanka-diplomatic-relations",
+      "headline": "75 Years of Japan-Sri Lanka Ties Captured in Logo",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/28/dehiwala-shooting-victim-was-allegedly-selling-drugs-for-notorious-drug-dealer",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
