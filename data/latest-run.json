@@ -1,17 +1,22 @@
 {
-  "runId": "0923c135",
-  "startedAt": "2026-12-28T20:57:24.433Z",
-  "finishedAt": "2026-12-28T20:58:45.727Z",
+  "runId": "60d677e2",
+  "startedAt": "2026-12-28T23:11:07.566Z",
+  "finishedAt": "2026-12-28T23:12:12.725Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 8,
+  "afterDedup": 7,
   "scored": 6,
-  "selected": 1,
-  "published": 1,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/28/sri-lanka-s-export-earnings-hit-us-17-billion-in-first-11-months-of-2026",
       "headline": "Sri Lanka's Export Earnings Hit US$17 Billion",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/28/sri-lanka-breaks-all-time-tourism-record-as-arrivals-surpass-2-36-million",
+      "headline": "Sri Lanka Breaks All-Time Tourism Record",
       "reason": "exact-duplicate-in-memory"
     },
     {
@@ -33,13 +38,13 @@
       "url": "https://newsfirst.lk/2026/12/28/central-bank-warns-of-cybercrime-and-digital-payment-scams-in-sri-lanka",
       "headline": "Central Bank Warns of Cybercrime, Payment Scams",
       "reason": "category-cap-reached (Sri Lanka: 4/3 today)",
-      "score": 76
+      "score": 78
     },
     {
       "url": "https://newsfirst.lk/2026/12/28/ganemulla-sanjeewa-murder-gampaha-osmand-makes-confidential-statement",
       "headline": "Gampaha Osmand Makes Confidential Statement",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/12/28/customs-warns-importers-over-mandatory-digital-signatures",
@@ -50,14 +55,20 @@
     {
       "url": "https://newsfirst.lk/2026/12/28/dehiwala-shooting-victim-was-allegedly-selling-drugs-for-notorious-drug-dealer",
       "headline": "Dehiwala Shooting: Victim Allegedly Sold Drugs",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/28/lorry-collides-with-safety-barrier-on-southern-expressway",
+      "headline": "Lorry Collides With Safety Barrier On Expressway",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
