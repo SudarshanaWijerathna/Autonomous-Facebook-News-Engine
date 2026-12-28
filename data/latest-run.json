@@ -1,19 +1,14 @@
 {
-  "runId": "eabe1035",
-  "startedAt": "2026-12-27T21:29:48.383Z",
-  "finishedAt": "2026-12-27T21:31:01.479Z",
+  "runId": "07bce876",
+  "startedAt": "2026-12-28T07:33:39.708Z",
+  "finishedAt": "2026-12-28T07:35:15.311Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 8,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/12/27/cbsl-issues-guidelines-on-disclosure-and-pricing-transparency-of-fees-and-charges",
-      "headline": "CBSL Issues Guidelines on Disclosure of Fees",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
       "headline": "Sheikh Hasina to return to Bangladesh on Dec 28",
@@ -25,45 +20,28 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/27/injured-chameera-and-fernando-ruled-out-of-final-t20i-against-india",
-      "headline": "Chameera and Fernando ruled out of final T20I",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/27/cop-shoots-cop-after-heated-dispute-in-kalawana",
-      "headline": "Cop shoots Cop After Heated Dispute in Kalawana",
-      "reason": "score-below-threshold (68 < 75)",
+      "url": "https://newsfirst.lk/2026/12/28/galle-railway-station-shooting-suspect-remanded",
+      "headline": "Railway Station Shooting Suspect Remanded",
+      "reason": "max-posts-per-run-reached",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/27/former-sri-lankan-cricket-coach-oshadee-weerasinghe-passes-away-at-63",
-      "headline": "SL Cricket Coach Oshadee Weerasinghe Passes Away",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
+      "url": "https://newsfirst.lk/2026/12/27/75th-anniversary-national-lifesaving-championships-2026-sri-lanka%e2%80%99s-top-lifesavers-compete-for-podium-honours",
+      "headline": "SL Lifesavers Compete in National Championships",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/27/train-services-back-to-normal-on-main-line-after-derailment",
-      "headline": "Train Services Back to Normal on Main Line",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "url": "https://newsfirst.lk/2026/12/28/three-indian-nationals-arrested-for-working-on-tourist-visas-in-unawatuna",
+      "headline": "Three Indian Nationals Arrested",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/27/woman-released-on-bail-over-dispute-with-ududumbara-divisional-secretary",
-      "headline": "Woman Bailed Over Dispute With Ududumbara DS",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/27/helicopter-crash-on-a-nepal-mountain-kills-all-4-aboard",
-      "headline": "Helicopter Crash on a Nepal Kills All 4 Abroad",
-      "reason": "score-below-threshold (48 < 75)",
-      "score": 48
     }
   ],
   "errors": []

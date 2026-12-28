@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/12/budget-pumps-billions-into-dairy-poultry-and-livestock",
-    "contentHash": "53c63156dba7c4edc396b433ed877e44b50010212fa366000cc64538e58a7f80",
-    "headline": "Budget Pumps Billions into Dairy and Livestock",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-12T18:28:46.720Z",
-    "fbPostId": "1278802861974766_122133151131402039",
-    "category": "Business",
-    "score": 78,
-    "addedAt": "2026-11-12T18:30:44.683Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/12/monthly-tax-free-income-raised-to-rs-162-500",
-    "contentHash": "81456c3a4138a10cd27e1379ae755750f1d6603ca2289f6ee4ab60e60fd35f2f",
-    "headline": "Monthly Tax-Free Income Raised to Rs. 162,500/-",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-13T07:27:34.128Z",
-    "fbPostId": "1278802861974766_122133227583402039",
-    "category": "Sri Lanka",
-    "score": 90,
-    "addedAt": "2026-11-13T07:28:26.688Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/12/free-dual-citizenship-for-future-generations",
-    "contentHash": "c436637409e1ba6f5016b365d2f52e17e466446950bcb0dfb3f83e0494c1912a",
-    "headline": "Free Dual Citizenship for Future Generations",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-13T07:27:34.127Z",
-    "fbPostId": "1278802861974766_122133227649402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-13T07:28:29.998Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/13/special-commodity-levy-on-several-essential-goods-revised-starting-today",
     "contentHash": "dd196c7f789a7f9685f7eec212eb6f33be656c853e68d9e125160db1cb847b3b",
     "headline": "Levy Revisions on Essential Goods Take Effect",
@@ -2337,6 +2301,30 @@
     "category": "Business",
     "score": 78,
     "addedAt": "2026-12-27T18:21:38.512Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/28/growing-dengue-threat-in-kalmunai-warn-of-immediate-action-to-contain-the-spread-of-dengue",
+    "contentHash": "cf6a49c66895970f92b3cadba18fc79c8308de82f50ec802fbed1a285f669e96",
+    "headline": "Growing Dengue Threat in Kalmunai",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-28T07:34:05.130Z",
+    "fbPostId": "1278802861974766_122142756363402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2026-12-28T07:35:10.294Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/28/next-steps-after-imf-extended-fund-facility-programme-currently-being-assessed-says-minister",
+    "contentHash": "afbd23eafccb93390417f81c218761784c3a0f605853c95eb907d9f3c9ef1ce8",
+    "headline": "Next Steps With IMF Under Review",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-28T07:34:05.131Z",
+    "fbPostId": "1278802861974766_122142756459402039",
+    "category": "Sri Lanka",
+    "score": 75,
+    "addedAt": "2026-12-28T07:35:15.310Z",
     "isShadow": false
   }
 ]
