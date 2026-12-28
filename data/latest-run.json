@@ -1,13 +1,13 @@
 {
-  "runId": "cca172ce",
-  "startedAt": "2026-12-28T14:42:14.201Z",
-  "finishedAt": "2026-12-28T14:43:38.352Z",
+  "runId": "3bc55a3d",
+  "startedAt": "2026-12-28T18:22:26.723Z",
+  "finishedAt": "2026-12-28T18:24:09.556Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 9,
-  "scored": 4,
-  "selected": 0,
-  "published": 0,
+  "scored": 5,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -25,38 +25,33 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/28/sri-lanka-breaks-all-time-tourism-record-as-arrivals-surpass-2-36-million",
-      "headline": "Sri Lanka Breaks All-Time Tourism Record",
+      "url": "https://newsfirst.lk/2026/12/28/ganemulla-sanjeewa-murder-gampaha-osmand-makes-confidential-statement",
+      "headline": "Gampaha Osmand Makes Confidential Statement",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 88
+      "score": 74
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/28/customs-warns-importers-over-mandatory-digital-signatures",
+      "headline": "Customs Warns Importers Over Mandatory Signature",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/28/dehiwala-shooting-victim-was-allegedly-selling-drugs-for-notorious-drug-dealer",
       "headline": "Dehiwala Shooting: Victim Allegedly Sold Drugs",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/28/47-year-old-man-killed-in-assault-in-chilaw",
-      "headline": "47-Year-Old Man Killed In Assault In Chilaw",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 65
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "score-below-threshold (62 < 65)",
       "score": 62
     }
   ],
   "errors": [
     {
-      "url": "https://newsfirst.lk/2026/12/28/sri-lankan-designer-creates-official-logo-for-75-years-of-japan-sri-lanka-diplomatic-relations",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/28/customs-warns-importers-over-mandatory-digital-signatures",
+      "url": "https://newsfirst.lk/2026/12/28/sri-lanka-breaks-all-time-tourism-record-as-arrivals-surpass-2-36-million",
       "stage": "score",
       "message": "Gemini scoring failed after retries"
     }
