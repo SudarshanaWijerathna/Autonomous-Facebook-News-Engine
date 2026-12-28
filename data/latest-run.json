@@ -1,13 +1,13 @@
 {
-  "runId": "a4e13cd8",
-  "startedAt": "2026-12-28T10:57:36.904Z",
-  "finishedAt": "2026-12-28T10:59:00.235Z",
+  "runId": "cca172ce",
+  "startedAt": "2026-12-28T14:42:14.201Z",
+  "finishedAt": "2026-12-28T14:43:38.352Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 10,
-  "scored": 5,
-  "selected": 1,
-  "published": 1,
+  "afterDedup": 9,
+  "scored": 4,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -20,20 +20,25 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/28/police-arrest-over-300-suspects-in-special-island-wide-operation",
-      "headline": "Police Arrest Over 300 Suspects",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/12/28/education-reforms-for-grades-2-and-6-to-begin-january-4",
+      "headline": "Education Reforms For Grades 2 and 6",
+      "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/28/i-will-return-sheikh-hasina-vows-to-return-to-bangladesh-despite-punishment",
-      "headline": "\"I Will Return\": Sheikh Hasina Vows To Return",
+      "url": "https://newsfirst.lk/2026/12/28/sri-lanka-breaks-all-time-tourism-record-as-arrivals-surpass-2-36-million",
+      "headline": "Sri Lanka Breaks All-Time Tourism Record",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 88
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/28/dehiwala-shooting-victim-was-allegedly-selling-drugs-for-notorious-drug-dealer",
+      "headline": "Dehiwala Shooting: Victim Allegedly Sold Drugs",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/28/sri-lankan-designer-creates-official-logo-for-75-years-of-japan-sri-lanka-diplomatic-relations",
-      "headline": "75 Years of Japan-Sri Lanka Ties Captured in Logo",
+      "url": "https://newsfirst.lk/2026/12/28/47-year-old-man-killed-in-assault-in-chilaw",
+      "headline": "47-Year-Old Man Killed In Assault In Chilaw",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
@@ -46,7 +51,12 @@
   ],
   "errors": [
     {
-      "url": "https://newsfirst.lk/2026/12/28/dehiwala-shooting-victim-was-allegedly-selling-drugs-for-notorious-drug-dealer",
+      "url": "https://newsfirst.lk/2026/12/28/sri-lankan-designer-creates-official-logo-for-75-years-of-japan-sri-lanka-diplomatic-relations",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/28/customs-warns-importers-over-mandatory-digital-signatures",
       "stage": "score",
       "message": "Gemini scoring failed after retries"
     }
