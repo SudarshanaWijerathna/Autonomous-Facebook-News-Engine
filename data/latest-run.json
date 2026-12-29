@@ -1,11 +1,11 @@
 {
-  "runId": "fded62b5",
-  "startedAt": "2026-12-29T20:37:01.819Z",
-  "finishedAt": "2026-12-29T20:38:39.850Z",
+  "runId": "0833c665",
+  "startedAt": "2026-12-29T21:52:50.444Z",
+  "finishedAt": "2026-12-29T21:54:10.629Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
-  "scored": 6,
+  "scored": 5,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -32,29 +32,29 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/29/ganemulla-sanjeewa-murder-case-eight-suspects-further-remanded-until-january-8",
-      "headline": "Eight Ganemulla Sanjeewa Murder Suspects Remanded",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/29/iranian-and-chinese-ambassadors-meet-in-colombo-as-both-countries-reaffirm-close-ties",
       "headline": "Iranian and Chinese Ambassadors Meet in Colombo",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/29/construction-begins-on-two-new-oil-storage-tanks-at-kolonnawa-terminal",
       "headline": "Two New Oil Tanks Under Construction at Kolonnawa",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "score-below-threshold (67 < 75)",
+      "score": 67
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
+      "url": "https://newsfirst.lk/2026/12/29/%e2%80%98our-friendship-is-one-of-our-most-valuable-assets%e2%80%99-nalinda-remembers-khaleda-zia-calls-for-stronger-cooperation",
+      "headline": "Our Friendship Is One of Our Most Valuable Assets",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/29/ganemulla-sanjeewa-murder-case-eight-suspects-further-remanded-until-january-8",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
