@@ -1,29 +1,14 @@
 {
-  "runId": "70ddbff8",
-  "startedAt": "2026-12-29T01:10:10.469Z",
-  "finishedAt": "2026-12-29T01:11:33.832Z",
+  "runId": "afe989f2",
+  "startedAt": "2026-12-29T10:32:36.427Z",
+  "finishedAt": "2026-12-29T10:33:51.402Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 6,
-  "scored": 6,
+  "afterDedup": 10,
+  "scored": 5,
   "selected": 0,
   "published": 0,
   "skipped": [
-    {
-      "url": "https://newsfirst.lk/2026/12/28/central-bank-warns-of-cybercrime-and-digital-payment-scams-in-sri-lanka",
-      "headline": "Central Bank Warns of Cybercrime, Payment Scams",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/28/sri-lanka-s-export-earnings-hit-us-17-billion-in-first-11-months-of-2026",
-      "headline": "Sri Lanka's Export Earnings Hit US$17 Billion",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/28/sri-lanka-breaks-all-time-tourism-record-as-arrivals-surpass-2-36-million",
-      "headline": "Sri Lanka Breaks All-Time Tourism Record",
-      "reason": "exact-duplicate-in-memory"
-    },
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
       "headline": "Sheikh Hasina to return to Bangladesh on Dec 28",
@@ -35,46 +20,41 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/28/education-reforms-for-grades-2-and-6-to-begin-january-4",
-      "headline": "Education Reforms For Grades 2 and 6",
-      "reason": "exact-duplicate-in-memory"
+      "url": "https://newsfirst.lk/2026/12/29/suspect-arrested-over-rs-11-million-telegram-online-job-scam",
+      "headline": "Telegram Job Scam Suspect Arrested",
+      "reason": "score-below-threshold (73 < 75)",
+      "score": 73
     },
     {
-      "url": "https://newsfirst.lk/2026/12/28/ganemulla-sanjeewa-murder-gampaha-osmand-makes-confidential-statement",
-      "headline": "Gampaha Osmand Makes Confidential Statement",
-      "reason": "score-below-threshold (72 < 75)",
-      "score": 72
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/28/customs-warns-importers-over-mandatory-digital-signatures",
-      "headline": "Customs Warns Importers Over Mandatory Signature",
+      "url": "https://newsfirst.lk/2026/12/29/sri-lanka-targets-bigger-garment-industry-growth",
+      "headline": "Sri Lanka Targets Bigger Garment Industry Growth",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/28/dehiwala-shooting-victim-was-allegedly-selling-drugs-for-notorious-drug-dealer",
-      "headline": "Dehiwala Shooting: Victim Allegedly Sold Drugs",
+      "url": "https://newsfirst.lk/2026/12/29/rs-100-million-worth-of-machinery-distributed-to-empower-cooperatives-and-boost-exports",
+      "headline": "Rs. 100M Machinery for Cooperatives",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/29/dengue-cases-surge-in-kalmunai-2-617-reported-this-year",
+      "headline": "Dengue Cases Surge In Kalmunai",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/28/lorry-collides-with-safety-barrier-on-southern-expressway",
-      "headline": "Lorry Collides With Safety Barrier On Expressway",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/28/sirasa-tv-shakthi-tv-and-news-1st-sweep-honors-at-people%e2%80%99s-excellency-awards-2026",
-      "headline": "Sirasa TV, Shakthi TV, and News 1st Sweep Honors",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/29/police-reveal-overseas-criminal-unakure-shantha-masterminded-eheliyagoda-robbery-attempt",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
