@@ -1,7 +1,7 @@
 {
-  "runId": "ff6f2364",
-  "startedAt": "2026-12-29T13:49:38.413Z",
-  "finishedAt": "2026-12-29T13:51:09.927Z",
+  "runId": "fded62b5",
+  "startedAt": "2026-12-29T20:37:01.819Z",
+  "finishedAt": "2026-12-29T20:38:39.850Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
@@ -22,8 +22,8 @@
     {
       "url": "https://newsfirst.lk/2026/12/29/dengue-cases-surge-in-kalmunai-2-617-reported-this-year",
       "headline": "Dengue Cases Surge In Kalmunai",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/12/29/milinda-moragoda-meets-india%e2%80%99s-jaishankar-presents-sinhala-translation-of-his-latest-book",
@@ -32,28 +32,28 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/29/police-sergeant-remanded-until-january-8-over-shooting-of-constable-in-kalawana",
-      "headline": "Police Sergeant Remanded Until January 8",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2026/12/29/ganemulla-sanjeewa-murder-case-eight-suspects-further-remanded-until-january-8",
+      "headline": "Eight Ganemulla Sanjeewa Murder Suspects Remanded",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
       "url": "https://newsfirst.lk/2026/12/29/iranian-and-chinese-ambassadors-meet-in-colombo-as-both-countries-reaffirm-close-ties",
       "headline": "Iranian and Chinese Ambassadors Meet in Colombo",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2026/12/29/galle-to-get-metro-bus-service-in-2027",
-      "headline": "Galle to Get Metro Bus Service in 2027",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
+      "url": "https://newsfirst.lk/2026/12/29/construction-begins-on-two-new-oil-storage-tanks-at-kolonnawa-terminal",
+      "headline": "Two New Oil Tanks Under Construction at Kolonnawa",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
