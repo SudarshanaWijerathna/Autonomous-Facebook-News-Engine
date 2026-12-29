@@ -1,13 +1,13 @@
 {
-  "runId": "60d677e2",
-  "startedAt": "2026-12-28T23:11:07.566Z",
-  "finishedAt": "2026-12-28T23:12:12.725Z",
+  "runId": "5dedb088",
+  "startedAt": "2026-12-29T00:15:05.365Z",
+  "finishedAt": "2026-12-29T00:16:25.103Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 7,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/28/sri-lanka-s-export-earnings-hit-us-17-billion-in-first-11-months-of-2026",
@@ -35,12 +35,6 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/28/central-bank-warns-of-cybercrime-and-digital-payment-scams-in-sri-lanka",
-      "headline": "Central Bank Warns of Cybercrime, Payment Scams",
-      "reason": "category-cap-reached (Sri Lanka: 4/3 today)",
-      "score": 78
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/28/ganemulla-sanjeewa-murder-gampaha-osmand-makes-confidential-statement",
       "headline": "Gampaha Osmand Makes Confidential Statement",
       "reason": "score-below-threshold (72 < 75)",
@@ -59,16 +53,16 @@
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/28/lorry-collides-with-safety-barrier-on-southern-expressway",
       "headline": "Lorry Collides With Safety Barrier On Expressway",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     }
   ],
   "errors": []
