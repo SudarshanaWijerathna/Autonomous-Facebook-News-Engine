@@ -1,11 +1,11 @@
 {
-  "runId": "afe989f2",
-  "startedAt": "2026-12-29T10:32:36.427Z",
-  "finishedAt": "2026-12-29T10:33:51.402Z",
+  "runId": "ff6f2364",
+  "startedAt": "2026-12-29T13:49:38.413Z",
+  "finishedAt": "2026-12-29T13:51:09.927Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
-  "scored": 5,
+  "scored": 6,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -20,41 +20,41 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/29/suspect-arrested-over-rs-11-million-telegram-online-job-scam",
-      "headline": "Telegram Job Scam Suspect Arrested",
-      "reason": "score-below-threshold (73 < 75)",
-      "score": 73
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/29/sri-lanka-targets-bigger-garment-industry-growth",
-      "headline": "Sri Lanka Targets Bigger Garment Industry Growth",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/29/rs-100-million-worth-of-machinery-distributed-to-empower-cooperatives-and-boost-exports",
-      "headline": "Rs. 100M Machinery for Cooperatives",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/29/dengue-cases-surge-in-kalmunai-2-617-reported-this-year",
       "headline": "Dengue Cases Surge In Kalmunai",
       "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
+      "url": "https://newsfirst.lk/2026/12/29/milinda-moragoda-meets-india%e2%80%99s-jaishankar-presents-sinhala-translation-of-his-latest-book",
+      "headline": "Milinda Moragoda Meets India’s Jaishankar",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/29/police-sergeant-remanded-until-january-8-over-shooting-of-constable-in-kalawana",
+      "headline": "Police Sergeant Remanded Until January 8",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/29/iranian-and-chinese-ambassadors-meet-in-colombo-as-both-countries-reaffirm-close-ties",
+      "headline": "Iranian and Chinese Ambassadors Meet in Colombo",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/29/galle-to-get-metro-bus-service-in-2027",
+      "headline": "Galle to Get Metro Bus Service in 2027",
+      "reason": "score-below-threshold (67 < 75)",
+      "score": 67
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/29/police-reveal-overseas-criminal-unakure-shantha-masterminded-eheliyagoda-robbery-attempt",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
