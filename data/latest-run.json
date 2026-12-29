@@ -1,11 +1,11 @@
 {
-  "runId": "0833c665",
-  "startedAt": "2026-12-29T21:52:50.444Z",
-  "finishedAt": "2026-12-29T21:54:10.629Z",
+  "runId": "c8038013",
+  "startedAt": "2026-12-29T22:45:22.029Z",
+  "finishedAt": "2026-12-29T22:46:39.680Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
-  "scored": 5,
+  "scored": 6,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -34,14 +34,20 @@
     {
       "url": "https://newsfirst.lk/2026/12/29/iranian-and-chinese-ambassadors-meet-in-colombo-as-both-countries-reaffirm-close-ties",
       "headline": "Iranian and Chinese Ambassadors Meet in Colombo",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2026/12/29/construction-begins-on-two-new-oil-storage-tanks-at-kolonnawa-terminal",
-      "headline": "Two New Oil Tanks Under Construction at Kolonnawa",
-      "reason": "score-below-threshold (67 < 75)",
-      "score": 67
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/29/ganemulla-sanjeewa-murder-case-eight-suspects-further-remanded-until-january-8",
+      "headline": "Eight Ganemulla Sanjeewa Murder Suspects Remanded",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/29/%e2%80%98our-friendship-is-one-of-our-most-valuable-assets%e2%80%99-nalinda-remembers-khaleda-zia-calls-for-stronger-cooperation",
@@ -50,11 +56,5 @@
       "score": 62
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/29/ganemulla-sanjeewa-murder-case-eight-suspects-further-remanded-until-january-8",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
