@@ -1,7 +1,7 @@
 {
-  "runId": "828ba716",
-  "startedAt": "2026-12-30T17:51:31.426Z",
-  "finishedAt": "2026-12-30T17:53:08.690Z",
+  "runId": "daf86645",
+  "startedAt": "2026-12-30T20:02:25.942Z",
+  "finishedAt": "2026-12-30T20:03:54.308Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 8,
@@ -33,25 +33,19 @@
       "url": "https://newsfirst.lk/2026/12/30/over-100-chinese-arrested-in-katunayake-raids-over-suspected-cyberscams",
       "headline": "Over 100 Chinese Arrested in Katunayake Raids",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/four-fake-companies-used-in-79-2-mn-dollar-scam-suspect-remanded",
-      "headline": "$79.2 Mn Scam: Suspect Remanded",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
+      "score": 81
     },
     {
       "url": "https://newsfirst.lk/2026/12/30/rs-1-27-bn-worth-of-cigarettes-disguised-as-cleaning-liquids-seized-by-sri-lanka-customs",
       "headline": "Rs. 1.27 Bn Worth of Cigarettes Seized by Customs",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/30/laugfs-gas-offers-hambantota-terminal-facilities-to-litro",
       "headline": "Laugfs Gas Offers Terminal Facilities To Litro",
       "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 76
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/30/d-v-chanaka-s-elder-brother-arrested-over-unlicensed-explosives-storage",
@@ -64,6 +58,12 @@
       "headline": "Rs. 443 Mn Assets Linked to Drug Suspect Frozen",
       "reason": "score-below-threshold (74 < 75)",
       "score": 74
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "score-below-threshold (52 < 75)",
+      "score": 52
     }
   ],
   "errors": []
