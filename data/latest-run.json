@@ -1,11 +1,11 @@
 {
-  "runId": "a86438c7",
-  "startedAt": "2026-12-30T13:00:59.497Z",
-  "finishedAt": "2026-12-30T13:02:49.173Z",
+  "runId": "fd72ce6f",
+  "startedAt": "2026-12-30T15:47:19.057Z",
+  "finishedAt": "2026-12-30T15:48:55.424Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 10,
-  "scored": 6,
+  "afterDedup": 9,
+  "scored": 4,
   "selected": 2,
   "published": 2,
   "skipped": [
@@ -20,29 +20,33 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/30/air-vice-marshal-l-h-sumanaweera-named-sri-lanka%e2%80%99s-21st-air-force-commander",
-      "headline": "L.H. Sumanaweera Named Sri Lanka’s New Air Chief",
-      "reason": "max-posts-per-run-reached",
-      "score": 85
+      "url": "https://newsfirst.lk/2026/12/30/sri-lankan-drug-kingpin-%e2%80%98badovita-asanka%e2%80%99-arrested-in-dubai",
+      "headline": "Sri Lankan Drug Kingpin ‘Badovita Asanka’ Arrested",
+      "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/30/kaduwela-mayor-ranjan-jayalal-resigns-from-office",
-      "headline": "Kaduwela Mayor Ranjan Jayalal Resigns From Office",
+      "url": "https://newsfirst.lk/2026/12/30/rs-443-mn-property-empire-linked-to-jaffna-drug-suspect-frozen",
+      "headline": "Rs. 443 Mn Assets Linked to Drug Suspect Frozen",
       "reason": "max-posts-per-run-reached",
-      "score": 68
+      "score": 74
     },
     {
-      "url": "https://newsfirst.lk/2026/12/30/tourists-join-beach-clean-up-around-galle-fort",
-      "headline": "Tourists Join Beach Clean-Up Around Galle Fort",
-      "reason": "max-posts-per-run-reached",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say",
-      "headline": "Trump Briefed on Alleged Cuban Drone Threat",
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
       "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/30/are-sri-lankans-in-cuba-safe-cuban-ambassador-gives-update",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/30/laugfs-gas-offers-hambantota-terminal-facilities-to-litro",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
