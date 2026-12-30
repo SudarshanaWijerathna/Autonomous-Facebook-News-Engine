@@ -1,101 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/13/%e2%80%9cthey-built-a-criminal-state-we-are-changing-it%e2%80%9d-president",
-    "contentHash": "cb165b00bcad6e0c0af1a3bea619567d016f79b78e26962a128ec106c733d775",
-    "headline": "“They Built a Criminal State; We Are Changing It”",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-14T12:23:51.523Z",
-    "fbPostId": "1278802861974766_122133581013402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-14T12:24:48.166Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/13/laugfs-gas-announces-steep-price-hike",
-    "contentHash": "2d06bfc839ebd30f9905b31984796abca543c7a81a58aef6a608d6b3e963640a",
-    "headline": "Laugfs Gas Announces Steep Price Hike",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-14T12:23:51.523Z",
-    "fbPostId": "1278802861974766_122133581139402039",
-    "category": "Business",
-    "score": 85,
-    "addedAt": "2026-11-14T12:24:54.408Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/14/15-of-sri-lankan-adults-affected-by-diabetes",
-    "contentHash": "94204416836d44e8503fa4afe16d63d03387a4910c466ada9f3087818a70c922",
-    "headline": "15% of Sri Lankan Adults Affected by Diabetes",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-14T14:41:11.677Z",
-    "fbPostId": "1278802861974766_122133598551402039",
-    "category": "Sri Lanka",
-    "score": 82,
-    "addedAt": "2026-11-14T14:42:09.268Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/14/state-jobs-for-graduates-to-match-annual-university-output",
-    "contentHash": "f1e682f560282f7279d037ab9b60c6874469ea46396863d86897d958cbdd5931",
-    "headline": "State Jobs to Match Annual Graduate Output",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-14T16:40:16.892Z",
-    "fbPostId": "1278802861974766_122133613869402039",
-    "category": "Sri Lanka",
-    "score": 82,
-    "addedAt": "2026-11-14T16:41:12.207Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/15/42-903-potential-dengue-mosquito-breeding-sites-found-in-13-districts",
-    "contentHash": "f987628001b74688104ca58b7c3b1bb4b3c30d33edd9cd5e1a28c974504b2bf6",
-    "headline": "42,903 Dengue Breeding Sites Found in 13 Districts",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-15T07:19:27.513Z",
-    "fbPostId": "1278802861974766_122133706497402039",
-    "category": "Sri Lanka",
-    "score": 84,
-    "addedAt": "2026-11-15T07:20:25.808Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/15/laugfs-gas-officials-summoned-before-consumer-affairs-authority",
-    "contentHash": "94559dc1c9da34896500378aabb4af5efde6b32800f7f5125414084da29d33c4",
-    "headline": "LAUGFS Gas Officials Summoned by CAA",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-15T07:19:27.513Z",
-    "fbPostId": "1278802861974766_122133706587402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-11-15T07:20:31.152Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/15/aswesuma-payments-for-new-beneficiaries-to-begin-on-november-27",
-    "contentHash": "ed083f28703f9ec5d9a2ccb74d2299d261cddab474e0e23ce4e74cdbe80e4527",
-    "headline": "New Aswesuma Payments Begin Nov. 27",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-15T10:30:08.556Z",
-    "fbPostId": "1278802861974766_122133732645402039",
-    "category": "Sri Lanka",
-    "score": 78,
-    "addedAt": "2026-11-15T10:31:05.972Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/15/five-year-plan-launched-to-return-srilankan-airlines-to-profitability-and-expand-fleet",
-    "contentHash": "a9dbf3363d5add54fa6d5f8bfacc30791832302ae482369a36a62d0090b19288",
-    "headline": "5-Year Turnaround Plan for SriLankan Airlines",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-15T10:30:08.556Z",
-    "fbPostId": "1278802861974766_122133732723402039",
-    "category": "Business",
-    "score": 75,
-    "addedAt": "2026-11-15T10:31:12.515Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/15/cyclonic-storm-expected-to-develop-in-bay-of-bengal-by-tomorrow-16th",
     "contentHash": "176c0a952f8762f973ab6cb5c5db2f47e7175954fcbdda78dc85204026ba26de",
     "headline": "Cyclonic Storm Expected to Develop by Tomorrow",
@@ -2361,6 +2265,30 @@
     "category": "Sri Lanka",
     "score": 76,
     "addedAt": "2026-12-29T00:16:25.101Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/30/court-confirms-homagama-police-cell-death-was-caused-by-assault",
+    "contentHash": "d1b7d77a3d9346d24aafdf2d7b7c1b76edb0dd078cb8a31d50a7f379a4a03c28",
+    "headline": "Court Confirms Homagama Police Cell Death",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-30T13:01:28.930Z",
+    "fbPostId": "1278802861974766_122143491903402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-30T13:02:44.363Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/30/sri-lankan-drug-kingpin-%e2%80%98badovita-asanka%e2%80%99-arrested-in-dubai",
+    "contentHash": "8950728cf6bf16519c9a012c6e32892e23f2d5faf0cab5a5bac1d1487d9b959f",
+    "headline": "Sri Lankan Drug Kingpin ‘Badovita Asanka’ Arrested",
+    "sourceId": "news-first-en",
+    "publishedAt": "2026-12-30T13:01:28.929Z",
+    "fbPostId": "1278802861974766_122143491969402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2026-12-30T13:02:49.172Z",
     "isShadow": false
   }
 ]

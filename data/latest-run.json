@@ -1,13 +1,13 @@
 {
-  "runId": "aa686267",
-  "startedAt": "2026-12-30T10:24:34.886Z",
-  "finishedAt": "2026-12-30T10:26:06.238Z",
+  "runId": "a86438c7",
+  "startedAt": "2026-12-30T13:00:59.497Z",
+  "finishedAt": "2026-12-30T13:02:49.173Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
-  "scored": 5,
-  "selected": 0,
-  "published": 0,
+  "scored": 6,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -20,41 +20,29 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/30/presidential-public-relations-unit-goes-digital",
-      "headline": "Presidential Public Relations Unit Goes Digital",
-      "reason": "score-below-threshold (68 < 75)",
+      "url": "https://newsfirst.lk/2026/12/30/air-vice-marshal-l-h-sumanaweera-named-sri-lanka%e2%80%99s-21st-air-force-commander",
+      "headline": "L.H. Sumanaweera Named Sri Lanka’s New Air Chief",
+      "reason": "max-posts-per-run-reached",
+      "score": 85
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/30/kaduwela-mayor-ranjan-jayalal-resigns-from-office",
+      "headline": "Kaduwela Mayor Ranjan Jayalal Resigns From Office",
+      "reason": "max-posts-per-run-reached",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/30/10-indian-fishermen-arrested-for-poaching-in-sea-of-sri-lanka",
-      "headline": "Fishermen Arrested for Poaching in Sea of SL",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/sri-lanka-name-15-member-odi-squad-for-new-zealand-tour",
-      "headline": "Sri Lanka Name 15-Member ODI Squad for NZ Tour",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/sri-lanka-launches-new-digital-portal-to-make-cinnamon-gap-certification-easier",
-      "headline": "Sri Lanka Takes Its Famous Cinnamon to Next Level",
-      "reason": "score-below-threshold (62 < 75)",
+      "url": "https://newsfirst.lk/2026/12/30/tourists-join-beach-clean-up-around-galle-fort",
+      "headline": "Tourists Join Beach Clean-Up Around Galle Fort",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
+      "url": "https://newsfirst.lk/2026/12/30/trump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threat-sources-say",
+      "headline": "Trump Briefed on Alleged Cuban Drone Threat",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],
-  "errors": [
-    {
-      "url": "https://newsfirst.lk/2026/12/30/colombo-parking-rules-change-from-january-1-new-fees-fines-and-free-parking-hours",
-      "stage": "score",
-      "message": "Gemini scoring failed after retries"
-    }
-  ]
+  "errors": []
 }
