@@ -1,13 +1,13 @@
 {
-  "runId": "9039d8c0",
-  "startedAt": "2026-12-30T22:50:16.252Z",
-  "finishedAt": "2026-12-30T22:51:41.153Z",
+  "runId": "3b427d5e",
+  "startedAt": "2026-12-31T07:31:33.175Z",
+  "finishedAt": "2026-12-31T07:33:05.535Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 8,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -20,50 +20,28 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/30/sri-lankan-drug-kingpin-%e2%80%98badovita-asanka%e2%80%99-arrested-in-dubai",
-      "headline": "Sri Lankan Drug Kingpin ‘Badovita Asanka’ Arrested",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/air-vice-marshal-l-h-sumanaweera-named-sri-lanka%e2%80%99s-21st-air-force-commander",
-      "headline": "L.H. Sumanaweera Named Sri Lanka’s New Air Chief",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/over-100-chinese-arrested-in-katunayake-raids-over-suspected-cyberscams",
-      "headline": "Over 100 Chinese Arrested in Katunayake Raids",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 84
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/four-fake-companies-used-in-79-2-mn-dollar-scam-suspect-remanded",
-      "headline": "$79.2 Mn Scam: Suspect Remanded",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
+      "url": "https://newsfirst.lk/2026/12/30/rs-443-mn-property-empire-linked-to-jaffna-drug-suspect-frozen",
+      "headline": "Rs. 443 Mn Assets Linked to Drug Suspect Frozen",
+      "reason": "max-posts-per-run-reached",
+      "score": 75
     },
     {
       "url": "https://newsfirst.lk/2026/12/30/rs-1-27-bn-worth-of-cigarettes-disguised-as-cleaning-liquids-seized-by-sri-lanka-customs",
       "headline": "Rs. 1.27 Bn Worth of Cigarettes Seized by Customs",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 78
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/laugfs-gas-offers-hambantota-terminal-facilities-to-litro",
-      "headline": "Laugfs Gas Offers Terminal Facilities To Litro",
-      "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 76
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/d-v-chanaka-s-elder-brother-arrested-over-unlicensed-explosives-storage",
-      "headline": "D.V. Chanaka's Elder Brother Arrested",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "reason": "max-posts-per-run-reached",
       "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2026/12/30/rs-443-mn-property-empire-linked-to-jaffna-drug-suspect-frozen",
-      "headline": "Rs. 443 Mn Assets Linked to Drug Suspect Frozen",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
+      "url": "https://newsfirst.lk/2026/12/30/61-year-old-woman-killed-in-galle-shooting-getaway-driver-arrested",
+      "headline": "61-Year-Old Woman Killed in Galle Shooting",
+      "reason": "max-posts-per-run-reached",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "headline": "Cat Named Donut Sets Guinness World Record",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     }
   ],
   "errors": []
