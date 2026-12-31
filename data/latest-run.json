@@ -1,13 +1,13 @@
 {
-  "runId": "e8c65ab7",
-  "startedAt": "2026-12-31T10:20:16.151Z",
-  "finishedAt": "2026-12-31T10:21:49.061Z",
+  "runId": "a73ebeea",
+  "startedAt": "2026-12-31T13:21:52.952Z",
+  "finishedAt": "2026-12-31T13:23:12.157Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 0,
+  "published": 0,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -20,27 +20,39 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/31/over-200-chinese-suspects-netted-in-katunayake-and-negombo-raids",
-      "headline": "Over 200 Chinese Suspects Netted in Raids",
+      "url": "https://newsfirst.lk/2026/12/31/sri-lanka%e2%80%99s-first-narco-pill-factory-discovered-in-kotte-13-arrested-in-major-police-raid",
+      "headline": "Sri Lanka’s First Narco Pill Factory Discovered",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 82
+      "score": 90
     },
     {
-      "url": "https://newsfirst.lk/2026/12/30/61-year-old-woman-killed-in-galle-shooting-getaway-driver-arrested",
-      "headline": "61-Year-Old Woman Killed in Galle Shooting",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/31/sri-lanka-fuel-prices-to-remain-unchanged-throughout-january",
+      "headline": "Sri Lanka Fuel Prices to Remain Unchanged",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/31/rs-100-mn-worth-of-dematagoda-ruwan%e2%80%99s-property-frozen-by-cid",
+      "headline": "Rs. 100 Mn Worth of Dematagoda Ruwan’s Property Fr",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 75
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/31/%e2%80%9cfreedom-of-speech-does-not-mean-freedom-to-spread-hate%e2%80%9d-minister",
+      "headline": "“Freedom of Speech Is Not Freedom to Spread Hate\"",
+      "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2026/12/31/no-water-tariff-revision-for-first-half-of-2027-next-review-set-for-june-30",
-      "headline": "No Water Tariff Revision for First Half of 2027",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2026/12/31/moragoda-takes-sri-lanka%e2%80%99s-historic-landmine-clearance-story-to-india",
+      "headline": "Sri Lanka’s Historic Landmine Clearance Story",
+      "reason": "score-below-threshold (68 < 75)",
       "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (52 < 75)",
       "score": 52
     }
   ],
