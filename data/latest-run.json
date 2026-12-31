@@ -1,7 +1,7 @@
 {
-  "runId": "a73ebeea",
-  "startedAt": "2026-12-31T13:21:52.952Z",
-  "finishedAt": "2026-12-31T13:23:12.157Z",
+  "runId": "916ee185",
+  "startedAt": "2026-12-31T15:54:02.341Z",
+  "finishedAt": "2026-12-31T15:55:21.054Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
@@ -20,28 +20,22 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/31/sri-lanka%e2%80%99s-first-narco-pill-factory-discovered-in-kotte-13-arrested-in-major-police-raid",
-      "headline": "Sri Lanka’s First Narco Pill Factory Discovered",
+      "url": "https://newsfirst.lk/2026/12/31/luxury-homes-hiding-sri-lanka%e2%80%99s-drug-trade-police-seize-135-kg-of-ice-in-mattegoda",
+      "headline": "Luxury Homes Hiding Sri Lanka’s Drug Trade?",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 90
+      "score": 82
     },
     {
       "url": "https://newsfirst.lk/2026/12/31/sri-lanka-fuel-prices-to-remain-unchanged-throughout-january",
       "headline": "Sri Lanka Fuel Prices to Remain Unchanged",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/31/rs-100-mn-worth-of-dematagoda-ruwan%e2%80%99s-property-frozen-by-cid",
-      "headline": "Rs. 100 Mn Worth of Dematagoda Ruwan’s Property Fr",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/31/%e2%80%9cfreedom-of-speech-does-not-mean-freedom-to-spread-hate%e2%80%9d-minister",
       "headline": "“Freedom of Speech Is Not Freedom to Spread Hate\"",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/12/31/moragoda-takes-sri-lanka%e2%80%99s-historic-landmine-clearance-story-to-india",
@@ -50,10 +44,16 @@
       "score": 68
     },
     {
+      "url": "https://newsfirst.lk/2026/12/31/gun-licence-renewal-deadline-extended-to-january-31-2027",
+      "headline": "Gun Licence Renewal Deadline Extended",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
-      "score": 52
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     }
   ],
   "errors": []
