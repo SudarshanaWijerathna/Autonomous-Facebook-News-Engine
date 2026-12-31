@@ -1,7 +1,7 @@
 {
-  "runId": "3b427d5e",
-  "startedAt": "2026-12-31T07:31:33.175Z",
-  "finishedAt": "2026-12-31T07:33:05.535Z",
+  "runId": "e8c65ab7",
+  "startedAt": "2026-12-31T10:20:16.151Z",
+  "finishedAt": "2026-12-31T10:21:49.061Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
@@ -20,16 +20,10 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/30/rs-443-mn-property-empire-linked-to-jaffna-drug-suspect-frozen",
-      "headline": "Rs. 443 Mn Assets Linked to Drug Suspect Frozen",
-      "reason": "max-posts-per-run-reached",
-      "score": 75
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/30/rs-1-27-bn-worth-of-cigarettes-disguised-as-cleaning-liquids-seized-by-sri-lanka-customs",
-      "headline": "Rs. 1.27 Bn Worth of Cigarettes Seized by Customs",
-      "reason": "max-posts-per-run-reached",
-      "score": 75
+      "url": "https://newsfirst.lk/2026/12/31/over-200-chinese-suspects-netted-in-katunayake-and-negombo-raids",
+      "headline": "Over 200 Chinese Suspects Netted in Raids",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 82
     },
     {
       "url": "https://newsfirst.lk/2026/12/30/61-year-old-woman-killed-in-galle-shooting-getaway-driver-arrested",
@@ -38,10 +32,16 @@
       "score": 68
     },
     {
+      "url": "https://newsfirst.lk/2026/12/31/no-water-tariff-revision-for-first-half-of-2027-next-review-set-for-june-30",
+      "headline": "No Water Tariff Revision for First Half of 2027",
+      "reason": "max-posts-per-run-reached",
+      "score": 68
+    },
+    {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
       "reason": "max-posts-per-run-reached",
-      "score": 62
+      "score": 52
     }
   ],
   "errors": []
