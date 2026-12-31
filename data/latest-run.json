@@ -1,11 +1,11 @@
 {
-  "runId": "916ee185",
-  "startedAt": "2026-12-31T15:54:02.341Z",
-  "finishedAt": "2026-12-31T15:55:21.054Z",
+  "runId": "19af481c",
+  "startedAt": "2026-12-31T17:59:03.469Z",
+  "finishedAt": "2026-12-31T18:00:18.414Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
-  "scored": 6,
+  "scored": 5,
   "selected": 0,
   "published": 0,
   "skipped": [
@@ -23,7 +23,7 @@
       "url": "https://newsfirst.lk/2026/12/31/luxury-homes-hiding-sri-lanka%e2%80%99s-drug-trade-police-seize-135-kg-of-ice-in-mattegoda",
       "headline": "Luxury Homes Hiding Sri Lanka’s Drug Trade?",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 82
+      "score": 85
     },
     {
       "url": "https://newsfirst.lk/2026/12/31/sri-lanka-fuel-prices-to-remain-unchanged-throughout-january",
@@ -38,23 +38,23 @@
       "score": 72
     },
     {
-      "url": "https://newsfirst.lk/2026/12/31/moragoda-takes-sri-lanka%e2%80%99s-historic-landmine-clearance-story-to-india",
-      "headline": "Sri Lanka’s Historic Landmine Clearance Story",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
-    },
-    {
       "url": "https://newsfirst.lk/2026/12/31/gun-licence-renewal-deadline-extended-to-january-31-2027",
       "headline": "Gun Licence Renewal Deadline Extended",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
     },
     {
-      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
-      "headline": "Cat Named Donut Sets Guinness World Record",
+      "url": "https://newsfirst.lk/2026/12/31/sri-lanka-extends-deadline-for-2027-liquor-licences",
+      "headline": "SL Extends Deadline for 2027 Liquor Licences",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }
