@@ -1,7 +1,7 @@
 {
-  "runId": "53837ae4",
-  "startedAt": "2026-12-31T20:23:52.987Z",
-  "finishedAt": "2026-12-31T20:25:08.096Z",
+  "runId": "da57175c",
+  "startedAt": "2026-12-31T21:28:10.952Z",
+  "finishedAt": "2026-12-31T21:29:21.250Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
@@ -29,29 +29,29 @@
       "url": "https://newsfirst.lk/2026/12/31/sri-lanka-fuel-prices-to-remain-unchanged-throughout-january",
       "headline": "Sri Lanka Fuel Prices to Remain Unchanged",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/31/%e2%80%9cfreedom-of-speech-does-not-mean-freedom-to-spread-hate%e2%80%9d-minister",
-      "headline": "“Freedom of Speech Is Not Freedom to Spread Hate\"",
-      "reason": "score-below-threshold (74 < 75)",
-      "score": 74
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/31/jaffna-drug-trafficker-remanded-after-rs-443-mn-asset-freeze",
-      "headline": "Jaffna Drug Trafficker Remanded",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "score": 76
     },
     {
       "url": "https://newsfirst.lk/2026/12/31/d-v-chanaka%e2%80%99s-elder-brother-remanded-over-4-000-detonators-supplied-without-proper-authorisation",
       "headline": "D.V. Chanaka’s Elder Brother Remanded",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "reason": "score-below-threshold (74 < 75)",
+      "score": 74
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/31/%e2%80%9cfreedom-of-speech-does-not-mean-freedom-to-spread-hate%e2%80%9d-minister",
+      "headline": "“Freedom of Speech Is Not Freedom to Spread Hate\"",
+      "reason": "score-below-threshold (72 < 75)",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/12/31/sri-lanka-extends-deadline-for-2027-liquor-licences",
       "headline": "SL Extends Deadline for 2027 Liquor Licences",
+      "reason": "score-below-threshold (62 < 75)",
+      "score": 62
+    },
+    {
+      "url": "https://newsfirst.lk/2026/12/31/gun-licence-renewal-deadline-extended-to-january-31-2027",
+      "headline": "Gun Licence Renewal Deadline Extended",
       "reason": "score-below-threshold (62 < 75)",
       "score": 62
     }
