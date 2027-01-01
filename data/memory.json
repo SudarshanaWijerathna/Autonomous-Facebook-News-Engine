@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/16/fbi-steps-in-to-help-hunt-down-scam-centres-operating-in-sri-lanka",
-    "contentHash": "e8cb2c3737098d5cd6db62469e0a749e54d4777c874765f820f7e17e3aadd612",
-    "headline": "FBI Steps In to Help Hunt Down Scam Centres",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-17T08:38:51.632Z",
-    "fbPostId": "1278802861974766_122134093731402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-17T08:39:59.834Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/17/cyclonic-storm-akvan-intensifies-over-bay-of-bengal",
-    "contentHash": "eed518772ee7d8240db192a2633bd51b106e9c13ce716e979cb176c398cf3590",
-    "headline": "Cyclonic Storm 'Akvan' Intensifies",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-17T08:38:51.630Z",
-    "fbPostId": "1278802861974766_122134093827402039",
-    "category": "Sri Lanka",
-    "score": 85,
-    "addedAt": "2026-11-17T08:40:04.790Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/17/sri-lanka-hits-tax-revenue-target-weeks-ahead-of-schedule",
     "contentHash": "413eda65871d666442e0289ba65d8f1cc3cf7937b0966a04a4949f54f581e784",
     "headline": "IRD Crosses Annual Revenue Target Before Year-End",
@@ -2313,6 +2289,30 @@
     "category": "Sri Lanka",
     "score": 85,
     "addedAt": "2027-01-01T07:46:15.786Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2027/01/01/sri-lanka-inflation-eases-to-9-in-december-food-inflation-drops-from-11-4-to-9-9",
+    "contentHash": "06b431bf6bdbd2334c7aafa006c41acf62f43b06fe4c14f9e13eaee0856052fe",
+    "headline": "Sri Lanka Inflation Eases to 9% in December",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-01T10:47:13.611Z",
+    "fbPostId": "1278802861974766_122143860189402039",
+    "category": "Business",
+    "score": 85,
+    "addedAt": "2027-01-01T10:48:14.297Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2027/01/01/new-bill-gazetted-to-amend-sri-lanka-cricket-act",
+    "contentHash": "347f25c520c4b50858a1aa4f52a8864e562c952b0f05d3302e6d9d6bd96f7d66",
+    "headline": "New Bill Gazetted to Amend Sri Lanka Cricket Act",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-01T10:47:13.611Z",
+    "fbPostId": "1278802861974766_122143860267402039",
+    "category": "Sports",
+    "score": 76,
+    "addedAt": "2027-01-01T10:48:19.322Z",
     "isShadow": false
   }
 ]

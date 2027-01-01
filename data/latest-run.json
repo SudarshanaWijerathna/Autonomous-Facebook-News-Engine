@@ -1,7 +1,7 @@
 {
-  "runId": "73a5901c",
-  "startedAt": "2027-01-01T07:44:57.574Z",
-  "finishedAt": "2027-01-01T07:46:15.787Z",
+  "runId": "79f66361",
+  "startedAt": "2027-01-01T10:46:44.633Z",
+  "finishedAt": "2027-01-01T10:48:19.324Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
@@ -20,28 +20,28 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2026/12/31/sri-lanka-remands-214-foreigners-including-chinese-accused-of-blackmailing-us-women",
-      "headline": "Foreign Suspects Accused of Blackmailing US Women",
-      "reason": "max-posts-per-run-reached",
-      "score": 84
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/31/sex-blackmail-and-millions-inside-sri-lanka%e2%80%99s-growing-chinese-crime-network",
-      "headline": "Inside Sri Lanka’s Growing Chinese Crime Network",
-      "reason": "max-posts-per-run-reached",
-      "score": 81
-    },
-    {
-      "url": "https://newsfirst.lk/2027/01/01/colombo-port-makes-history-with-over-9-million-containers-handled-in-2026",
-      "headline": "Colombo Port Handles Over 9M Containers in 2026",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2027/01/01/fuel-import-expenditure-surges-58-3-in-11-months",
+      "headline": "Fuel Import Expenditure Surges 58.3% In 11 Months",
+      "reason": "category-cap-reached (Business: 1/1 today)",
       "score": 78
+    },
+    {
+      "url": "https://newsfirst.lk/2027/01/01/sri-lankan-born-navaratnam-ramanan-receives-obe-in-king-s-new-year-honours-list",
+      "headline": "Navaratnam Ramanan Receives OBE in King's Honours",
+      "reason": "max-posts-per-run-reached",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2027/01/01/woman-arrested-at-bia-with-foreign-cigarettes-worth-over-rs-3-5-million",
+      "headline": "Woman Arrested at BIA with Foreign Cigarettes",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
       "reason": "max-posts-per-run-reached",
-      "score": 62
+      "score": 52
     }
   ],
   "errors": []
