@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/17/sri-lanka-hits-tax-revenue-target-weeks-ahead-of-schedule",
-    "contentHash": "413eda65871d666442e0289ba65d8f1cc3cf7937b0966a04a4949f54f581e784",
-    "headline": "IRD Crosses Annual Revenue Target Before Year-End",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-17T14:45:57.160Z",
-    "fbPostId": "1278802861974766_122134134717402039",
-    "category": "Business",
-    "score": 81,
-    "addedAt": "2026-11-17T14:50:33.124Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/17/india-crowned-champions-of-2026-saff-championship",
     "contentHash": "d3d44bcc7a3523627675cb554570e99f90a71a719584c5cc13c9a7b463e9dc83",
     "headline": "India Crowned Champions Of 2026 SAFF Championship",
@@ -2325,6 +2313,18 @@
     "category": "Sri Lanka",
     "score": 90,
     "addedAt": "2027-01-01T13:53:42.989Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2027/01/01/rdmns-railway-network-reports-cyberattack-on-user-portal-volunteer-data-exposed",
+    "contentHash": "5246b2e1d76a0d0b251752e7eac58094d72f0a219de1f78e432147635edae920",
+    "headline": "RDMNS User Portal Hit By Cyberattack",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-01T16:16:00.682Z",
+    "fbPostId": "1278802861974766_122143908405402039",
+    "category": "AI & Tech",
+    "score": 78,
+    "addedAt": "2027-01-01T16:16:55.646Z",
     "isShadow": false
   }
 ]

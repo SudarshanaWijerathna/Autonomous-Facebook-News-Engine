@@ -1,10 +1,10 @@
 {
-  "runId": "84ea84db",
-  "startedAt": "2027-01-01T13:52:17.608Z",
-  "finishedAt": "2027-01-01T13:53:42.990Z",
+  "runId": "599b9c91",
+  "startedAt": "2027-01-01T16:15:36.609Z",
+  "finishedAt": "2027-01-01T16:16:55.648Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 10,
+  "afterDedup": 9,
   "scored": 6,
   "selected": 1,
   "published": 1,
@@ -20,22 +20,27 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
+      "url": "https://newsfirst.lk/2027/01/01/sri-lanka-records-highest-ever-tourist-arrivals-in-the-country-s-history",
+      "headline": "Sri Lanka Records Highest-Ever Tourist Arrivals",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
       "url": "https://newsfirst.lk/2027/01/01/cid-probes-transfer-of-4-000-detonators-over-suspected-terror-link",
       "headline": "CID Probes Transfer of 4,000 Detonators",
       "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
       "score": 88
     },
     {
-      "url": "https://newsfirst.lk/2027/01/01/sri-lankan-born-navaratnam-ramanan-receives-obe-in-king-s-new-year-honours-list",
-      "headline": "Navaratnam Ramanan Receives OBE in King's Honours",
-      "reason": "score-below-threshold (65 < 75)",
-      "score": 65
-    },
-    {
       "url": "https://newsfirst.lk/2027/01/01/24-year-old-killed-in-payagala-clash-no-arrests-yet",
       "headline": "24-Year-Old Killed In Payagala Clash",
-      "reason": "score-below-threshold (64 < 75)",
-      "score": 64
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
+    },
+    {
+      "url": "https://newsfirst.lk/2027/01/01/former-mp-buddhika-pathirana-chief-inspector-waruni-bogahawatte-and-others-further-remanded",
+      "headline": "Buddhika Pathirana and Others Further Remanded",
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
       "url": "https://newsfirst.lk/2027/01/01/chinese-ambassador-extends-new-year-wishes-reaffirms-commitment-to-strengthening-ties-with-sri-lanka",
