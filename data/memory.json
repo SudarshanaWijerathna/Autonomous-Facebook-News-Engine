@@ -1,53 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/16/five-killed-in-rambewa-collision-involving-three-buses",
-    "contentHash": "24722dd804521f11780c2b8969a57f057117ddaad0c8283e12037001858ccf98",
-    "headline": "05 Killed in Rambewa Collision Involving 03 Buses",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-16T13:53:59.940Z",
-    "fbPostId": "1278802861974766_122133927387402039",
-    "category": "Sri Lanka",
-    "score": 82,
-    "addedAt": "2026-11-16T13:55:06.753Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/16/sri-lanka-moves-to-regulate-crypto-rules-out-digital-assets-as-a-payment-method",
-    "contentHash": "26159661effead94af0a769ad1f59351e8274740a56429da6773918875997b27",
-    "headline": "Sri Lanka Moves to Regulate Crypto",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-16T13:53:59.940Z",
-    "fbPostId": "1278802861974766_122133927501402039",
-    "category": "Business",
-    "score": 76,
-    "addedAt": "2026-11-16T13:55:13.356Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/16/deep-depression-in-the-bay-of-bengal-to-develop-into-cyclone",
-    "contentHash": "06fbf1f4c55f2215168817051a70b8fd4f22fe76270d4ec67551afbeaaf2f20f",
-    "headline": "Deep Depression Develops Into Cyclone Today",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-17T00:54:04.049Z",
-    "fbPostId": "1278802861974766_122134033059402039",
-    "category": "Breaking",
-    "score": 88,
-    "addedAt": "2026-11-17T00:55:44.637Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/16/2-676-people-affected-by-adverse-rainy-weather",
-    "contentHash": "216281d39217d19fc5410f44f9a23257e70ebb6d3f3dc7147c1143036ca73437",
-    "headline": "2,676 People Affected by Adverse Rainy Weather",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-17T00:54:04.049Z",
-    "fbPostId": "1278802861974766_122134033143402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-11-17T00:55:51.107Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/16/fbi-steps-in-to-help-hunt-down-scam-centres-operating-in-sri-lanka",
     "contentHash": "e8cb2c3737098d5cd6db62469e0a749e54d4777c874765f820f7e17e3aadd612",
     "headline": "FBI Steps In to Help Hunt Down Scam Centres",
@@ -2337,6 +2289,30 @@
     "category": "AI & Tech",
     "score": 75,
     "addedAt": "2026-12-31T10:21:49.059Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/31/vehicle-taxes-new-rates-for-cars-suvs-vans-and-electric-vehicles",
+    "contentHash": "162a21ab843f23918dc6e3bebf06f401f4bd07e95aa1c6a7f13559803243068c",
+    "headline": "Vehicle Taxes: New Rates for Cars, SUVs, Vans",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-01T07:45:23.143Z",
+    "fbPostId": "1278802861974766_122143797387402039",
+    "category": "Sri Lanka",
+    "score": 90,
+    "addedAt": "2027-01-01T07:46:11.500Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2026/12/31/food-import-taxes-from-january-1-sri-lanka-sets-rates-on-58-commodity-categories",
+    "contentHash": "a2b33dd2329745148814efbf7e22fed3edafb3840d73c08eae3b8073e01cc5fc",
+    "headline": "Food Import Taxes from January 1",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-01T07:45:23.144Z",
+    "fbPostId": "1278802861974766_122143797447402039",
+    "category": "Sri Lanka",
+    "score": 85,
+    "addedAt": "2027-01-01T07:46:15.786Z",
     "isShadow": false
   }
 ]

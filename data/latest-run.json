@@ -1,13 +1,13 @@
 {
-  "runId": "067eb3cb",
-  "startedAt": "2026-12-31T22:44:13.839Z",
-  "finishedAt": "2026-12-31T22:45:19.420Z",
+  "runId": "73a5901c",
+  "startedAt": "2027-01-01T07:44:57.574Z",
+  "finishedAt": "2027-01-01T07:46:15.787Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -22,37 +22,25 @@
     {
       "url": "https://newsfirst.lk/2026/12/31/sri-lanka-remands-214-foreigners-including-chinese-accused-of-blackmailing-us-women",
       "headline": "Foreign Suspects Accused of Blackmailing US Women",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 85
+      "reason": "max-posts-per-run-reached",
+      "score": 84
     },
     {
-      "url": "https://newsfirst.lk/2026/12/31/luxury-homes-hiding-sri-lanka%e2%80%99s-drug-trade-police-seize-135-kg-of-ice-in-mattegoda",
-      "headline": "Luxury Homes Hiding Sri Lanka’s Drug Trade?",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "url": "https://newsfirst.lk/2026/12/31/sex-blackmail-and-millions-inside-sri-lanka%e2%80%99s-growing-chinese-crime-network",
+      "headline": "Inside Sri Lanka’s Growing Chinese Crime Network",
+      "reason": "max-posts-per-run-reached",
       "score": 81
     },
     {
-      "url": "https://newsfirst.lk/2026/12/31/%e2%80%9cfreedom-of-speech-does-not-mean-freedom-to-spread-hate%e2%80%9d-minister",
-      "headline": "“Freedom of Speech Is Not Freedom to Spread Hate\"",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/31/sri-lanka-fuel-prices-to-remain-unchanged-throughout-january",
-      "headline": "Sri Lanka Fuel Prices to Remain Unchanged",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 75
+      "url": "https://newsfirst.lk/2027/01/01/colombo-port-makes-history-with-over-9-million-containers-handled-in-2026",
+      "headline": "Colombo Port Handles Over 9M Containers in 2026",
+      "reason": "max-posts-per-run-reached",
+      "score": 78
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2026/12/31/sri-lanka-extends-deadline-for-2027-liquor-licences",
-      "headline": "SL Extends Deadline for 2027 Liquor Licences",
-      "reason": "score-below-threshold (62 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 62
     }
   ],
