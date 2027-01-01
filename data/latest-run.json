@@ -1,13 +1,13 @@
 {
-  "runId": "79f66361",
-  "startedAt": "2027-01-01T10:46:44.633Z",
-  "finishedAt": "2027-01-01T10:48:19.324Z",
+  "runId": "84ea84db",
+  "startedAt": "2027-01-01T13:52:17.608Z",
+  "finishedAt": "2027-01-01T13:53:42.990Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
   "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -20,27 +20,33 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2027/01/01/fuel-import-expenditure-surges-58-3-in-11-months",
-      "headline": "Fuel Import Expenditure Surges 58.3% In 11 Months",
-      "reason": "category-cap-reached (Business: 1/1 today)",
-      "score": 78
+      "url": "https://newsfirst.lk/2027/01/01/cid-probes-transfer-of-4-000-detonators-over-suspected-terror-link",
+      "headline": "CID Probes Transfer of 4,000 Detonators",
+      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "score": 88
     },
     {
       "url": "https://newsfirst.lk/2027/01/01/sri-lankan-born-navaratnam-ramanan-receives-obe-in-king-s-new-year-honours-list",
       "headline": "Navaratnam Ramanan Receives OBE in King's Honours",
-      "reason": "max-posts-per-run-reached",
-      "score": 68
+      "reason": "score-below-threshold (65 < 75)",
+      "score": 65
     },
     {
-      "url": "https://newsfirst.lk/2027/01/01/woman-arrested-at-bia-with-foreign-cigarettes-worth-over-rs-3-5-million",
-      "headline": "Woman Arrested at BIA with Foreign Cigarettes",
-      "reason": "max-posts-per-run-reached",
+      "url": "https://newsfirst.lk/2027/01/01/24-year-old-killed-in-payagala-clash-no-arrests-yet",
+      "headline": "24-Year-Old Killed In Payagala Clash",
+      "reason": "score-below-threshold (64 < 75)",
+      "score": 64
+    },
+    {
+      "url": "https://newsfirst.lk/2027/01/01/chinese-ambassador-extends-new-year-wishes-reaffirms-commitment-to-strengthening-ties-with-sri-lanka",
+      "headline": "Chinese Ambassador Extends New Year Wishes To SL",
+      "reason": "score-below-threshold (62 < 75)",
       "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (52 < 75)",
       "score": 52
     }
   ],
