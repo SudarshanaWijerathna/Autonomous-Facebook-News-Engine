@@ -1,13 +1,13 @@
 {
-  "runId": "1051c02c",
-  "startedAt": "2027-01-02T14:58:37.875Z",
-  "finishedAt": "2027-01-02T15:00:15.040Z",
+  "runId": "516e7af2",
+  "startedAt": "2027-01-02T16:58:46.295Z",
+  "finishedAt": "2027-01-02T17:00:33.991Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 10,
+  "afterDedup": 9,
   "scored": 5,
-  "selected": 1,
-  "published": 1,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -20,33 +20,32 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2027/01/02/us-israel-launch-renewed-attacks-on-iran-explosions-reported-across-several-cities",
-      "headline": "US, Israel Launch Renewed Attacks on Iran",
-      "reason": "score-below-threshold (68 < 75)",
+      "url": "https://newsfirst.lk/2027/01/02/srilankan-airlines-cancels-all-middle-east-flights-amid-rising-tensions",
+      "headline": "SriLankan Airlines Cancels All Middle East Flights",
+      "reason": "exact-duplicate-in-memory"
+    },
+    {
+      "url": "https://newsfirst.lk/2027/01/02/police-stf-arrests-three-suspects-for-aiding-and-abetting-two-shootings-in-dehiwala",
+      "headline": "STF Arrests 3 Suspects for Aiding and Abetting",
+      "reason": "max-posts-per-run-reached",
       "score": 68
     },
     {
-      "url": "https://newsfirst.lk/2027/01/02/two-arrested-over-kohuwala-homicide",
-      "headline": "Two Arrested, Over Kohuwala Homicide",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2027/01/02/us-raises-uae-travel-warning-to-level-4-urges-americans-not-to-travel",
+      "headline": "US Raises UAE Travel Warning to Level 4",
+      "reason": "max-posts-per-run-reached",
+      "score": 62
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 52
-    },
-    {
-      "url": "https://newsfirst.lk/2027/01/02/ministry-of-environment-introduces-2027-environmental-calendar-to-boost-public-awareness",
-      "headline": "Ministry of Environment Unveils 2027 Calendar",
-      "reason": "score-below-threshold (48 < 75)",
-      "score": 48
     }
   ],
   "errors": [
     {
-      "url": "https://newsfirst.lk/2027/01/02/sri-lanka-customs-records-highest-ever-annual-revenue-of-rs-2-802-billion-in-2026",
+      "url": "https://newsfirst.lk/2027/01/02/no-elections-planned-for-this-year-says-environment-minister-dr-dammika-patabendi",
       "stage": "score",
       "message": "Gemini scoring failed after retries"
     }

@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/18/court-warns-elephant-protection-cannot-be-ignored",
-    "contentHash": "57042811e6bfe625cf28f3c98abd9f8c21715a2a757890ae1978d797ea41ed7c",
-    "headline": "Court Warns Elephant Protection Cannot Be Ignored",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-18T16:51:21.599Z",
-    "fbPostId": "1278802861974766_122134365009402039",
-    "category": "Sri Lanka",
-    "score": 72,
-    "addedAt": "2026-11-18T16:53:24.596Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/18/supreme-court-upholds-two-year-prison-sentence-for-shashi-weerawansa",
     "contentHash": "d7b3f01b1732c50564b2449806344e0e435af1896a97958384848b243f31700d",
     "headline": "Shashi Weerawansa’s Two-Year Sentence Upheld",
@@ -2325,6 +2313,30 @@
     "category": "Breaking",
     "score": 93,
     "addedAt": "2027-01-02T15:00:15.038Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2027/01/02/us-israel-launch-renewed-attacks-on-iran-explosions-reported-across-several-cities",
+    "contentHash": "b0a35641c235193f9ef7a49a8c491e89f759754f05c21bdd63b2875d63cde418",
+    "headline": "US, Israel Launch Renewed Attacks on Iran",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-02T16:59:13.085Z",
+    "fbPostId": "1278802861974766_122144133825402039",
+    "category": "World",
+    "score": 68,
+    "addedAt": "2027-01-02T17:00:28.716Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2027/01/02/two-arrested-over-kohuwala-homicide",
+    "contentHash": "54ce7d309c5bf820a40bd56bf63e788d158d50d0719a7c26fc7f7c2bdee6959a",
+    "headline": "Two Arrested, Over Kohuwala Homicide",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-02T16:59:13.085Z",
+    "fbPostId": "1278802861974766_122144133903402039",
+    "category": "Sri Lanka",
+    "score": 68,
+    "addedAt": "2027-01-02T17:00:33.989Z",
     "isShadow": false
   }
 ]
