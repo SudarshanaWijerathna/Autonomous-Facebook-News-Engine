@@ -1,17 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/17/india-crowned-champions-of-2026-saff-championship",
-    "contentHash": "d3d44bcc7a3523627675cb554570e99f90a71a719584c5cc13c9a7b463e9dc83",
-    "headline": "India Crowned Champions Of 2026 SAFF Championship",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-17T17:16:27.559Z",
-    "fbPostId": "1278802861974766_122134154067402039",
-    "category": "Sports",
-    "score": 75,
-    "addedAt": "2026-11-17T17:17:58.550Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/18/tourist-arrivals-in-sri-lanka-close-to-2-million",
     "contentHash": "b0784ffddf5e2aee4db61cc381dd607872e1a280979959ae5b02b3aa285ed168",
     "headline": "Tourist Arrivals In Sri Lanka Close to 2 Million",
@@ -2325,6 +2313,30 @@
     "category": "AI & Tech",
     "score": 78,
     "addedAt": "2027-01-01T16:16:55.646Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2027/01/02/central-bank-issues-special-warning-on-unauthorized-finance-businesses-identifies-17-violators-and-restricts-travel-for-20-more",
+    "contentHash": "572b98601af7e69fe5391d79ec5268fdfcc2c0172bbcd42a641729cf094453eb",
+    "headline": "CBSL Warns Against 17 Illegal Finance Firms",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-02T07:20:20.472Z",
+    "fbPostId": "1278802861974766_122144057979402039",
+    "category": "Sri Lanka",
+    "score": 81,
+    "addedAt": "2027-01-02T07:21:11.002Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2027/01/01/dozens-of-sri-lankans-arrested-in-malaysia",
+    "contentHash": "c1c0034d1d3628c817c9c84954d610e8f43760f86bfefcdd31f7284fb4e944a6",
+    "headline": "Dozens Of Sri Lankans Arrested in Malaysia",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-02T07:20:20.473Z",
+    "fbPostId": "1278802861974766_122144058057402039",
+    "category": "Sri Lanka",
+    "score": 76,
+    "addedAt": "2027-01-02T07:21:16.183Z",
     "isShadow": false
   }
 ]

@@ -1,13 +1,13 @@
 {
-  "runId": "aa437a7a",
-  "startedAt": "2027-01-01T22:48:59.325Z",
-  "finishedAt": "2027-01-01T22:50:19.363Z",
+  "runId": "638fc65a",
+  "startedAt": "2027-01-02T07:19:55.848Z",
+  "finishedAt": "2027-01-02T07:21:16.184Z",
   "shadowMode": false,
   "discovered": 12,
-  "afterDedup": 8,
+  "afterDedup": 10,
   "scored": 6,
-  "selected": 0,
-  "published": 0,
+  "selected": 2,
+  "published": 2,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -20,49 +20,27 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2027/01/01/rdmns-railway-network-reports-cyberattack-on-user-portal-volunteer-data-exposed",
-      "headline": "RDMNS User Portal Hit By Cyberattack",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2027/01/01/sri-lanka-records-highest-ever-tourist-arrivals-in-the-country-s-history",
-      "headline": "Sri Lanka Records Highest-Ever Tourist Arrivals",
-      "reason": "exact-duplicate-in-memory"
-    },
-    {
-      "url": "https://newsfirst.lk/2027/01/01/dozens-of-sri-lankans-arrested-in-malaysia",
-      "headline": "Dozens Of Sri Lankans Arrested in Malaysia",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
-      "score": 76
-    },
-    {
-      "url": "https://newsfirst.lk/2027/01/01/air-marshal-lasitha-sumanaweera-assumes-duties-as-the-new-commander-of-the-sri-lanka-air-force",
-      "headline": "Air Marshal Lasitha Sumanaweera Assumes Duties",
-      "reason": "category-cap-reached (Sri Lanka: 3/3 today)",
+      "url": "https://newsfirst.lk/2027/01/01/alleged-large-scale-sand-smuggling-operation-at-port-city-opposition-claims-up-to-3-000-cubes-transported-daily",
+      "headline": "Alleged Large-Scale Sand Smuggle of port city?",
+      "reason": "max-posts-per-run-reached",
       "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2027/01/01/inmate-injured-in-clash-between-two-groups-at-magazine-prison",
-      "headline": "Inmate Injured in Clash at Magazine Prison",
-      "reason": "score-below-threshold (68 < 75)",
-      "score": 68
+      "url": "https://newsfirst.lk/2027/01/01/pavan-rathnayake-named-captain-for-new-zealand-t20i-series",
+      "headline": "Pavan Rathnayake Named Captain For NZ T20I Series",
+      "reason": "max-posts-per-run-reached",
+      "score": 75
     },
     {
-      "url": "https://newsfirst.lk/2027/01/01/chinese-ambassador-extends-new-year-wishes-reaffirms-commitment-to-strengthening-ties-with-sri-lanka",
-      "headline": "Chinese Ambassador Extends New Year Wishes To SL",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
-    },
-    {
-      "url": "https://newsfirst.lk/2027/01/01/woman-arrested-at-bia-with-foreign-cigarettes-worth-over-rs-3-5-million",
-      "headline": "Woman Arrested at BIA with Foreign Cigarettes",
-      "reason": "score-below-threshold (62 < 75)",
-      "score": 62
+      "url": "https://newsfirst.lk/2027/01/02/two-arrested-over-kohuwala-homicide",
+      "headline": "Two Arrested, Over Kohuwala Homicide",
+      "reason": "max-posts-per-run-reached",
+      "score": 72
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "score-below-threshold (52 < 75)",
+      "reason": "max-posts-per-run-reached",
       "score": 52
     }
   ],
