@@ -1,13 +1,13 @@
 {
-  "runId": "638fc65a",
-  "startedAt": "2027-01-02T07:19:55.848Z",
-  "finishedAt": "2027-01-02T07:21:16.184Z",
+  "runId": "1051c02c",
+  "startedAt": "2027-01-02T14:58:37.875Z",
+  "finishedAt": "2027-01-02T15:00:15.040Z",
   "shadowMode": false,
   "discovered": 12,
   "afterDedup": 10,
-  "scored": 6,
-  "selected": 2,
-  "published": 2,
+  "scored": 5,
+  "selected": 1,
+  "published": 1,
   "skipped": [
     {
       "url": "https://newsfirst.lk/2026/12/25/sheikh-hasina-to-return-to-bangladesh-on-december-28",
@@ -20,29 +20,35 @@
       "reason": "exact-duplicate-in-memory"
     },
     {
-      "url": "https://newsfirst.lk/2027/01/01/alleged-large-scale-sand-smuggling-operation-at-port-city-opposition-claims-up-to-3-000-cubes-transported-daily",
-      "headline": "Alleged Large-Scale Sand Smuggle of port city?",
-      "reason": "max-posts-per-run-reached",
-      "score": 75
-    },
-    {
-      "url": "https://newsfirst.lk/2027/01/01/pavan-rathnayake-named-captain-for-new-zealand-t20i-series",
-      "headline": "Pavan Rathnayake Named Captain For NZ T20I Series",
-      "reason": "max-posts-per-run-reached",
-      "score": 75
+      "url": "https://newsfirst.lk/2027/01/02/us-israel-launch-renewed-attacks-on-iran-explosions-reported-across-several-cities",
+      "headline": "US, Israel Launch Renewed Attacks on Iran",
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2027/01/02/two-arrested-over-kohuwala-homicide",
       "headline": "Two Arrested, Over Kohuwala Homicide",
-      "reason": "max-posts-per-run-reached",
-      "score": 72
+      "reason": "score-below-threshold (68 < 75)",
+      "score": 68
     },
     {
       "url": "https://newsfirst.lk/2026/12/19/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-world-s-loudest-cat",
       "headline": "Cat Named Donut Sets Guinness World Record",
-      "reason": "max-posts-per-run-reached",
+      "reason": "score-below-threshold (52 < 75)",
       "score": 52
+    },
+    {
+      "url": "https://newsfirst.lk/2027/01/02/ministry-of-environment-introduces-2027-environmental-calendar-to-boost-public-awareness",
+      "headline": "Ministry of Environment Unveils 2027 Calendar",
+      "reason": "score-below-threshold (48 < 75)",
+      "score": 48
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "url": "https://newsfirst.lk/2027/01/02/sri-lanka-customs-records-highest-ever-annual-revenue-of-rs-2-802-billion-in-2026",
+      "stage": "score",
+      "message": "Gemini scoring failed after retries"
+    }
+  ]
 }

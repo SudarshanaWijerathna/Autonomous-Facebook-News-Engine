@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://newsfirst.lk/2026/11/18/tourist-arrivals-in-sri-lanka-close-to-2-million",
-    "contentHash": "b0784ffddf5e2aee4db61cc381dd607872e1a280979959ae5b02b3aa285ed168",
-    "headline": "Tourist Arrivals In Sri Lanka Close to 2 Million",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-18T11:17:18.477Z",
-    "fbPostId": "1278802861974766_122134303467402039",
-    "category": "Business",
-    "score": 81,
-    "addedAt": "2026-11-18T11:18:17.025Z",
-    "isShadow": false
-  },
-  {
-    "url": "https://newsfirst.lk/2026/11/18/digital-transformation-and-economic-growth-top-agenda-at-pm%e2%80%99s-meeting-with-world-bank",
-    "contentHash": "9d6fa7b54899ea7e41bbdcaa1560ae62643c24481c45d6b28bd863345337f924",
-    "headline": "World Bank, PM Harini Discuss Sri Lanka’s Recovery",
-    "sourceId": "news-first-en",
-    "publishedAt": "2026-11-18T11:17:18.477Z",
-    "fbPostId": "1278802861974766_122134303527402039",
-    "category": "Sri Lanka",
-    "score": 76,
-    "addedAt": "2026-11-18T11:18:22.213Z",
-    "isShadow": false
-  },
-  {
     "url": "https://newsfirst.lk/2026/11/18/court-warns-elephant-protection-cannot-be-ignored",
     "contentHash": "57042811e6bfe625cf28f3c98abd9f8c21715a2a757890ae1978d797ea41ed7c",
     "headline": "Court Warns Elephant Protection Cannot Be Ignored",
@@ -2337,6 +2313,18 @@
     "category": "Sri Lanka",
     "score": 76,
     "addedAt": "2027-01-02T07:21:16.183Z",
+    "isShadow": false
+  },
+  {
+    "url": "https://newsfirst.lk/2027/01/02/srilankan-airlines-cancels-all-middle-east-flights-amid-rising-tensions",
+    "contentHash": "2283e57317addc780113210763fffb343a43746fabded37b6c86571ea242427b",
+    "headline": "SriLankan Airlines Cancels All Middle East Flights",
+    "sourceId": "news-first-en",
+    "publishedAt": "2027-01-02T14:59:04.458Z",
+    "fbPostId": "1278802861974766_122144118483402039",
+    "category": "Breaking",
+    "score": 93,
+    "addedAt": "2027-01-02T15:00:15.038Z",
     "isShadow": false
   }
 ]
